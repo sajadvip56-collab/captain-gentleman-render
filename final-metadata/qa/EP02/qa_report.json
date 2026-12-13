@@ -1,15 +1,21 @@
 {
  "id": "EP02",
- "expected_duration_s": 951.9,
- "duration_min": 15.87,
+ "expected_duration_s": {
+  "ar": 894.333,
+  "en": 736.067
+ },
+ "duration_min": {
+  "ar": 14.91,
+  "en": 12.27
+ },
  "files": {
   "EP02_longform_AR.mp4": {
-   "duration_s": 951.9,
-   "video": "h264 1920x1080 30/1 frames=28557",
+   "duration_s": 894.333,
+   "video": "h264 1920x1080 30/1 frames=26830",
    "I_LUFS": -14.0,
-   "TP_dBTP": -2.9,
-   "LRA": 2.7,
-   "peak_dBFS": -2.878879,
+   "TP_dBTP": -3.1,
+   "LRA": 2.0,
+   "peak_dBFS": -3.148513,
    "checks": {
     "h264": true,
     "1920x1080": true,
@@ -22,12 +28,12 @@
    }
   },
   "EP02_longform_EN.mp4": {
-   "duration_s": 951.9,
-   "video": "h264 1920x1080 30/1 frames=28557",
+   "duration_s": 736.067,
+   "video": "h264 1920x1080 30/1 frames=22082",
    "I_LUFS": -14.0,
    "TP_dBTP": -2.3,
-   "LRA": 19.3,
-   "peak_dBFS": -2.697997,
+   "LRA": 2.7,
+   "peak_dBFS": -2.699805,
    "checks": {
     "h264": true,
     "1920x1080": true,
@@ -40,36 +46,49 @@
    }
   }
  },
- "duration_13_16_min": true,
+ "duration_gate": {
+  "ar": {
+   "duration_s": 894.33,
+   "silence_s": 0,
+   "speech_coverage": 1.0,
+   "pass": true
+  },
+  "en": {
+   "duration_s": 736.07,
+   "silence_s": 0,
+   "speech_coverage": 1.0,
+   "pass": true
+  }
+ },
  "stems": {
   "ar": {
    "voice": {
     "I": -14.1,
     "TP": -0.9,
-    "LRA": 2.4
+    "LRA": 2.1
    },
    "sfx": {
-    "I": -26.1,
-    "TP": -6.9,
-    "LRA": 12.7
+    "I": -26.2,
+    "TP": -7.9,
+    "LRA": 11.7
    },
    "music_ducked": {
     "I": -37.1,
-    "TP": -15.7,
-    "LRA": 11.9
+    "TP": -14.6,
+    "LRA": 6.6
    },
    "final": {
     "I": -14.0,
-    "TP": -2.8,
-    "LRA": 2.7
+    "TP": -3.1,
+    "LRA": 2.0
    },
    "final_astats": {
-    "peak_dbfs": -2.808529,
+    "peak_dbfs": -3.147929,
     "flat_factor": 0.0,
     "peak_count": 2.0,
     "clipped": false
    },
-   "sfx_rel_to_voice_dB": -12.0,
+   "sfx_rel_to_voice_dB": -12.1,
    "music_rel_to_voice_dB": -23.0,
    "sfx_ok": true,
    "music_ok": true
@@ -78,30 +97,30 @@
    "voice": {
     "I": -14.1,
     "TP": -1.0,
-    "LRA": 4.3
+    "LRA": 2.7
    },
    "sfx": {
-    "I": -26.1,
-    "TP": -6.9,
-    "LRA": 12.7
+    "I": -26.2,
+    "TP": -7.9,
+    "LRA": 11.7
    },
    "music_ducked": {
     "I": -37.1,
-    "TP": -18.7,
-    "LRA": 13.0
+    "TP": -15.1,
+    "LRA": 6.8
    },
    "final": {
     "I": -14.0,
     "TP": -2.3,
-    "LRA": 19.3
+    "LRA": 2.7
    },
    "final_astats": {
-    "peak_dbfs": -2.697801,
+    "peak_dbfs": -2.70233,
     "flat_factor": 0.0,
     "peak_count": 2.0,
     "clipped": false
    },
-   "sfx_rel_to_voice_dB": -12.0,
+   "sfx_rel_to_voice_dB": -12.1,
    "music_rel_to_voice_dB": -23.0,
    "sfx_ok": true,
    "music_ok": true
@@ -110,19 +129,19 @@
  "xray_check": {
   "stats": {
    "xray_even_f30": {
-    "subject_cyan": 145.5,
-    "bg_cyan": -8.3
+    "subject_cyan": 145.4,
+    "bg_cyan": -8.4
    },
    "xray_odd_f31": {
     "subject_cyan": -41.6,
-    "bg_cyan": -6.7
+    "bg_cyan": -6.8
    },
    "after_f106": {
     "subject_cyan": -56.7,
     "bg_cyan": -15.8
    },
    "after_f107": {
-    "subject_cyan": -57.4,
+    "subject_cyan": -57.5,
     "bg_cyan": -16.9
    }
   },

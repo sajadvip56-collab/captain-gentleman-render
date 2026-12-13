@@ -1,30 +1,33 @@
 {
- "n_frames": 28557,
- "tl_hash": "83b3db009ad50a111d06f9c19bd3b488",
+ "n_frames": {
+  "ar": 26830,
+  "en": 22082
+ },
+ "tl_hash": "a84947b5932d6809a6ee4b0dff2cccb7",
  "stems": {
   "ar": {
    "voice": {
     "I": -14.1,
     "TP": -0.9,
-    "LRA": 2.4
+    "LRA": 2.1
    },
    "sfx": {
-    "I": -26.1,
-    "TP": -6.9,
-    "LRA": 12.7
+    "I": -26.2,
+    "TP": -7.9,
+    "LRA": 11.7
    },
    "music_ducked": {
     "I": -37.1,
-    "TP": -15.7,
-    "LRA": 11.9
+    "TP": -14.6,
+    "LRA": 6.6
    },
    "final": {
     "I": -14.0,
-    "TP": -2.8,
-    "LRA": 2.7
+    "TP": -3.1,
+    "LRA": 2.0
    },
    "final_astats": {
-    "peak_dbfs": -2.808529,
+    "peak_dbfs": -3.147929,
     "flat_factor": 0.0,
     "peak_count": 2.0,
     "clipped": false
@@ -34,25 +37,25 @@
    "voice": {
     "I": -14.1,
     "TP": -1.0,
-    "LRA": 4.3
+    "LRA": 2.7
    },
    "sfx": {
-    "I": -26.1,
-    "TP": -6.9,
-    "LRA": 12.7
+    "I": -26.2,
+    "TP": -7.9,
+    "LRA": 11.7
    },
    "music_ducked": {
     "I": -37.1,
-    "TP": -18.7,
-    "LRA": 13.0
+    "TP": -15.1,
+    "LRA": 6.8
    },
    "final": {
     "I": -14.0,
     "TP": -2.3,
-    "LRA": 19.3
+    "LRA": 2.7
    },
    "final_astats": {
-    "peak_dbfs": -2.697801,
+    "peak_dbfs": -2.70233,
     "flat_factor": 0.0,
     "peak_count": 2.0,
     "clipped": false
