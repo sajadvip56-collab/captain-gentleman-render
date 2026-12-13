@@ -26,6 +26,11 @@ on:
         description: "Optional: regenerate cached voice groups, e.g. en:0 or ar:2,en:3 (each costs 1 request)"
         required: false
         default: ""
+      render_langs:
+        description: "full stage: which languages to (re)render; the other one is reused from release <episode>-work"
+        type: choice
+        options: [both, ar, en]
+        default: both
 
 permissions:
   contents: write
@@ -188,7 +193,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        lang: [ar, en]
+        lang: ${{ fromJSON(inputs.render_langs == 'both' && '["ar","en"]' || format('["{0}"]', inputs.render_langs)) }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5

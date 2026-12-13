@@ -206,8 +206,8 @@ const Formula: React.FC<{ c: any; lang: "ar" | "en" }> = ({ c, lang }) => {
 };
 const Agenda: React.FC<{ c: any; lang: "ar" | "en" }> = ({ c, lang }) => {
   const frame = useCurrentFrame();
-  // EN-only: English chapter titles wrap to 2 lines, so rows are compacted to fit all 7 chapters inside the panel (AR layout unchanged)
-  const en = lang === "en";
+  // compact rows when titles wrap to 2 lines (always for EN; for AR when a title is longer than 24 chars, e.g. EP02), so all 7 chapters fit the panel
+  const en = lang === "en" || c.items.some((it: string) => pick(it, "ar").length > 24);
   return (<div dir={lang === "ar" ? "rtl" : "ltr"} style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: en ? 14 : 24, marginTop: en ? 12 : 20 }}>
     {c.items.map((it: string, i: number) => { const g = ease(frame, 10 + i * 9, 26 + i * 9); return (<div key={i} style={{ display: "flex", alignItems: "center", gap: 18, borderRadius: RADIUS, padding: en ? "14px 24px" : "26px 24px", background: "rgba(255,255,255,0.06)", border: "1px solid rgba(242,196,109,0.35)", opacity: g, transform: "scale(" + (0.9 + 0.1 * g) + ")" }}>
       <div style={{ minWidth: 54, height: 54, borderRadius: RADIUS, background: AMBER, color: "#111", fontWeight: 900, fontSize: 32, display: "flex", alignItems: "center", justifyContent: "center" }}>{i + 1}</div>
