@@ -213,5 +213,5 @@ _tr = os.path.join(wd, "tts_report.json"); _tr = json.load(open(_tr)) if os.path
 qa["voice"] = {"voices": doc.get("voices"), "voice_status": doc.get("voice_status"), "tts_model": _tr.get("model"), "tts_voice": _tr.get("voice")}
 qa["auto_pass"] = bool(ok); qa["visual_review"] = "pending (agent must view PNGs in " + qa_dir + ")"
 json.dump(qa, open(os.path.join(qa_dir, "qa_report.json"), "w"), ensure_ascii=False, indent=1)
-log(f"done auto_pass={ok} dur_ar={TL['ar']['dur']:.2f}s dur_en={TL['en']['dur']:.2f}s")
+log(f"done auto_pass={ok} dur_ar={TL['ar']['dur']:.2f}s dur_en={TL['en']['dur']:.2f}s cov_ar={qa['duration_gate']['ar']['speech_coverage']:.3f} cov_en={qa['duration_gate']['en']['speech_coverage']:.3f}")
 print(json.dumps({"outs": outs, "duration_s": {l: round(TL[l]["dur"], 2) for l in TL}, "auto_pass": bool(ok), "qa": os.path.join(qa_dir, "qa_report.json")}))
