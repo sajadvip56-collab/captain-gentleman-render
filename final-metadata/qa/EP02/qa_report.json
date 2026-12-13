@@ -1,0 +1,179 @@
+{
+ "id": "EP02",
+ "expected_duration_s": 951.9,
+ "duration_min": 15.87,
+ "files": {
+  "EP02_longform_AR.mp4": {
+   "duration_s": 951.9,
+   "video": "h264 1920x1080 30/1 frames=28557",
+   "I_LUFS": -14.0,
+   "TP_dBTP": -2.9,
+   "LRA": 2.7,
+   "peak_dBFS": -2.878879,
+   "checks": {
+    "h264": true,
+    "1920x1080": true,
+    "30fps": true,
+    "aac": true,
+    "duration": true,
+    "loudness_-14": true,
+    "truepeak_<=-1": true,
+    "no_clip": true
+   }
+  },
+  "EP02_longform_EN.mp4": {
+   "duration_s": 951.9,
+   "video": "h264 1920x1080 30/1 frames=28557",
+   "I_LUFS": -14.0,
+   "TP_dBTP": -2.3,
+   "LRA": 19.3,
+   "peak_dBFS": -2.697997,
+   "checks": {
+    "h264": true,
+    "1920x1080": true,
+    "30fps": true,
+    "aac": true,
+    "duration": true,
+    "loudness_-14": true,
+    "truepeak_<=-1": true,
+    "no_clip": true
+   }
+  }
+ },
+ "duration_13_16_min": true,
+ "stems": {
+  "ar": {
+   "voice": {
+    "I": -14.1,
+    "TP": -0.9,
+    "LRA": 2.4
+   },
+   "sfx": {
+    "I": -26.1,
+    "TP": -6.9,
+    "LRA": 12.7
+   },
+   "music_ducked": {
+    "I": -37.1,
+    "TP": -15.7,
+    "LRA": 11.9
+   },
+   "final": {
+    "I": -14.0,
+    "TP": -2.8,
+    "LRA": 2.7
+   },
+   "final_astats": {
+    "peak_dbfs": -2.808529,
+    "flat_factor": 0.0,
+    "peak_count": 2.0,
+    "clipped": false
+   },
+   "sfx_rel_to_voice_dB": -12.0,
+   "music_rel_to_voice_dB": -23.0,
+   "sfx_ok": true,
+   "music_ok": true
+  },
+  "en": {
+   "voice": {
+    "I": -14.1,
+    "TP": -1.0,
+    "LRA": 4.3
+   },
+   "sfx": {
+    "I": -26.1,
+    "TP": -6.9,
+    "LRA": 12.7
+   },
+   "music_ducked": {
+    "I": -37.1,
+    "TP": -18.7,
+    "LRA": 13.0
+   },
+   "final": {
+    "I": -14.0,
+    "TP": -2.3,
+    "LRA": 19.3
+   },
+   "final_astats": {
+    "peak_dbfs": -2.697801,
+    "flat_factor": 0.0,
+    "peak_count": 2.0,
+    "clipped": false
+   },
+   "sfx_rel_to_voice_dB": -12.0,
+   "music_rel_to_voice_dB": -23.0,
+   "sfx_ok": true,
+   "music_ok": true
+  }
+ },
+ "xray_check": {
+  "stats": {
+   "xray_even_f30": {
+    "subject_cyan": 145.5,
+    "bg_cyan": -8.3
+   },
+   "xray_odd_f31": {
+    "subject_cyan": -41.6,
+    "bg_cyan": -6.7
+   },
+   "after_f106": {
+    "subject_cyan": -56.7,
+    "bg_cyan": -15.8
+   },
+   "after_f107": {
+    "subject_cyan": -57.4,
+    "bg_cyan": -16.9
+   }
+  },
+  "pass": true
+ },
+ "clips_used": [
+  "ZI1",
+  "ZI2",
+  "ZI3",
+  "ZI4",
+  "ZI5",
+  "ZO1",
+  "ZO2",
+  "ZO3",
+  "ZO4",
+  "ZO5"
+ ],
+ "scene_mix": {
+  "char": 30,
+  "full_motion_graphics": 20
+ },
+ "lighting_day": {
+  "day": 2,
+  "corners_rgb": [
+   255,
+   40,
+   50
+  ],
+  "background_rgb": [
+   0,
+   220,
+   200
+  ],
+  "key_rgb": [
+   255,
+   250,
+   242
+  ]
+ },
+ "voice": {
+  "voices": {
+   "ar": "Gemini TTS · Charon",
+   "en": "Gemini TTS · Charon"
+  },
+  "voice_status": {
+   "ar": "Gemini TTS, prebuilt voice Charon (official standard since 2026-12-13, Omar). Reads ar_tts: full-tashkeel Fusha, never sukun on ة, name كَابْتِن جِنتِل مَان; no sigh, no breath",
+   "en": "Gemini TTS, prebuilt voice Charon (adult male narrator)"
+  },
+  "tts_model": "gemini-2.5-flash-preview-tts",
+  "tts_voice": "Charon"
+ },
+ "auto_pass": true,
+ "visual_review": "pending (agent must view PNGs in /workspace/captain-gentleman-final/qa/EP02)"
+}

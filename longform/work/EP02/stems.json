@@ -1,0 +1,66 @@
+{
+ "n_frames": 28557,
+ "tl_hash": "83b3db009ad50a111d06f9c19bd3b488",
+ "stems": {
+  "ar": {
+   "voice": {
+    "I": -14.1,
+    "TP": -0.9,
+    "LRA": 2.4
+   },
+   "sfx": {
+    "I": -26.1,
+    "TP": -6.9,
+    "LRA": 12.7
+   },
+   "music_ducked": {
+    "I": -37.1,
+    "TP": -15.7,
+    "LRA": 11.9
+   },
+   "final": {
+    "I": -14.0,
+    "TP": -2.8,
+    "LRA": 2.7
+   },
+   "final_astats": {
+    "peak_dbfs": -2.808529,
+    "flat_factor": 0.0,
+    "peak_count": 2.0,
+    "clipped": false
+   }
+  },
+  "en": {
+   "voice": {
+    "I": -14.1,
+    "TP": -1.0,
+    "LRA": 4.3
+   },
+   "sfx": {
+    "I": -26.1,
+    "TP": -6.9,
+    "LRA": 12.7
+   },
+   "music_ducked": {
+    "I": -37.1,
+    "TP": -18.7,
+    "LRA": 13.0
+   },
+   "final": {
+    "I": -14.0,
+    "TP": -2.3,
+    "LRA": 19.3
+   },
+   "final_astats": {
+    "peak_dbfs": -2.697801,
+    "flat_factor": 0.0,
+    "peak_count": 2.0,
+    "clipped": false
+   }
+  }
+ },
+ "finals": {
+  "ar": "/workspace/captain-gentleman-longform/work/EP02/final_audio_ar.wav",
+  "en": "/workspace/captain-gentleman-longform/work/EP02/final_audio_en.wav"
+ }
+}

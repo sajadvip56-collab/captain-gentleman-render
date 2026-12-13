@@ -1,0 +1,34 @@
+Compound interest explained by Captain Gentleman: $10,000 at 8% grows past $217,000 in 40 years, and the same math can keep a $5,000 card balance alive for almost 20 years.
+In about 16 minutes: 7 chapters from interest on interest and the growth formula to the power of time, the credit card trap, APR vs APY, inflation and the most common math mistakes, then your bonus: 3 practical tools (Rule of 72, APR-to-APY converter, minimum-payment trap table).
+
+Chapters:
+0:00 Intro: $10K became $217K
+0:19 Episode map
+0:41 Chapter 1: Interest on interest
+2:33 Chapter 2: The growth formula
+4:27 Chapter 3: Time beats amount
+6:18 Chapter 4: The dark side: cards & loans
+8:23 Chapter 5: APR vs APY
+10:07 Chapter 6: Compounding vs inflation
+12:01 Chapter 7: Common math mistakes
+14:02 The big takeaway
+14:21 Bonus toolkit: Rule of 72, APR-to-APY converter, minimum-payment trap table
+
+Sources:
+• Compound interest A = P(1 + r/n)^(nt); every example computed exactly, then rounded in narration
+• Federal Reserve G.19 Consumer Credit: commercial bank credit card plans, accounts assessed interest, 2026 Q3 = 22.36% APR
+• CFPB: a typical two-week payday loan with a $15 per $100 fee equals an APR of almost 400%
+• Truth in Lending Act / Regulation Z (APR disclosure on credit); Truth in Savings Act / Regulation DD (APY disclosure on deposits)
+• Card example: $5,000 at 24% APR; minimum payment = interest + 1% of balance (floor $25) -> 234 months, $8,887 interest; fixed $150 -> 56 months, $3,322; $250 -> 26 months, $1,449; $500 -> 12 months, $635
+• Sami vs Karim: $200/month at 7% compounded monthly; ages 25-35 then idle -> $280,968 at 65; ages 35-65 -> $243,994
+• Real return (Fisher relation): (1 + i) / (1 + inflation) - 1
+• The 'eighth wonder of the world' line is commonly attributed to Einstein without any documented source
+
+TREND CUT channel: https://www.youtube.com/@Trende_plus
+All episodes: https://www.youtube.com/@Trende_plus/videos
+
+Disclaimer: Educational economic analysis only. Not financial or investment advice.
+Disclosure: This video contains altered or synthetic (AI-generated) visuals and voice (the Captain Gentleman character and Google Gemini TTS narration) for educational purposes.
+Music & SFX: original, generated locally in code, released CC0.
+
+#اقتصاد #الفائدة_المركبة #كابتن_جنتلمان #اقتصاد_مبسط #CompoundInterest #PersonalFinance #CaptainGentleman

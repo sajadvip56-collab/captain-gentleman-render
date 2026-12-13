@@ -1,0 +1,62 @@
+{
+ "model": "gemini-2.5-flash-preview-tts",
+ "voice": "Charon",
+ "groups": [
+  {
+   "lang": "ar",
+   "g": 0,
+   "segs": 15,
+   "dur_s": 250.8,
+   "pauses": 61
+  },
+  {
+   "lang": "ar",
+   "g": 1,
+   "segs": 12,
+   "dur_s": 204.9,
+   "pauses": 45
+  },
+  {
+   "lang": "ar",
+   "g": 2,
+   "segs": 12,
+   "dur_s": 216.5,
+   "pauses": 77
+  },
+  {
+   "lang": "ar",
+   "g": 3,
+   "segs": 11,
+   "dur_s": 221.3,
+   "pauses": 26
+  },
+  {
+   "lang": "en",
+   "g": 0,
+   "segs": 15,
+   "dur_s": 275.8,
+   "pauses": 81
+  },
+  {
+   "lang": "en",
+   "g": 1,
+   "segs": 12,
+   "dur_s": 200.5,
+   "pauses": 70
+  },
+  {
+   "lang": "en",
+   "g": 2,
+   "segs": 12,
+   "dur_s": 166.4,
+   "pauses": 50
+  },
+  {
+   "lang": "en",
+   "g": 3,
+   "segs": 11,
+   "dur_s": 184.0,
+   "pauses": 80
+  }
+ ]
+}

@@ -1,0 +1,34 @@
+الفائدة المركبة بشرح كابتن جنتلمان: 10,000 دولار بفائدة 8% تصبح أكثر من 217,000 بعد 40 عاماً… والمعادلة نفسها تُبقي دين بطاقة قيمته 5,000 دولار قرابة 20 عاماً.
+في نحو 16 دقيقة: 7 فصول من الفائدة على الفائدة ومعادلة النمو، إلى قوة الزمن وفخ بطاقات الائتمان وAPR مقابل APY والتضخم وأشهر أخطاء الحساب، ثم هديتك: 3 أدوات عملية (قاعدة 72، محوّل APR إلى APY، جدول فخ الحد الأدنى).
+
+الفصول:
+0:00 المقدمة: 10 آلاف دولار أصبحت 217 ألفاً
+0:19 خريطة الحلقة
+0:41 الفصل 1: الفائدة على الفائدة
+2:33 الفصل 2: معادلة النمو
+4:27 الفصل 3: الزمن أقوى من المبلغ
+6:18 الفصل 4: الجانب المظلم: البطاقات والقروض
+8:23 الفصل 5: APR مقابل APY
+10:07 الفصل 6: الفائدة المركبة ضد التضخم
+12:01 الفصل 7: أخطاء شائعة في الحساب
+14:02 الخلاصة الكبرى
+14:21 هديتك: 3 أدوات عملية (قاعدة 72، محوّل APR إلى APY، جدول فخ الحد الأدنى)
+
+المصادر:
+• Compound interest A = P(1 + r/n)^(nt); every example computed exactly, then rounded in narration
+• Federal Reserve G.19 Consumer Credit: commercial bank credit card plans, accounts assessed interest, 2026 Q3 = 22.36% APR
+• CFPB: a typical two-week payday loan with a $15 per $100 fee equals an APR of almost 400%
+• Truth in Lending Act / Regulation Z (APR disclosure on credit); Truth in Savings Act / Regulation DD (APY disclosure on deposits)
+• Card example: $5,000 at 24% APR; minimum payment = interest + 1% of balance (floor $25) -> 234 months, $8,887 interest; fixed $150 -> 56 months, $3,322; $250 -> 26 months, $1,449; $500 -> 12 months, $635
+• Sami vs Karim: $200/month at 7% compounded monthly; ages 25-35 then idle -> $280,968 at 65; ages 35-65 -> $243,994
+• Real return (Fisher relation): (1 + i) / (1 + inflation) - 1
+• The 'eighth wonder of the world' line is commonly attributed to Einstein without any documented source
+
+قناة TREND CUT: https://www.youtube.com/@Trende_plus
+كل الحلقات: https://www.youtube.com/@Trende_plus/videos
+
+إخلاء مسؤولية: هذا المحتوى تحليل اقتصادي تعليمي ولا يُعد نصيحة مالية أو استثمارية.
+إفصاح الشفافية: يحتوي هذا الفيديو على مشاهد وصوت مولّدين بالذكاء الاصطناعي (شخصية كابتن جنتلمان وتعليق صوتي بتقنية Google Gemini TTS) لأغراض تعليمية وتوضيحية.
+الموسيقى والمؤثرات: أصلية مولّدة محلياً بالكود ومُتاحة CC0.
+
+#اقتصاد #الفائدة_المركبة #كابتن_جنتلمان #اقتصاد_مبسط #CompoundInterest #PersonalFinance #CaptainGentleman
