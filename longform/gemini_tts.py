@@ -7,8 +7,9 @@ Free tier = 10 requests/day and 3/min per model, so each language is synthesised
 Each group's audio is split back into segments at the paragraph pauses nearest to the predicted (char-proportional) boundaries;
 word timings are estimated char-proportionally over the voiced intervals (Gemini TTS returns no word marks). Caption words use the
 plain (undiacritized) ar text, which has exactly the same words as ar_tts.
-Usage: gemini_tts.py EP02 [--force] [--offline] [--lang ar|en] [--sample]
+Usage: gemini_tts.py EP02 [--force] [--offline] [--lang ar|en] [--sample] [--redo en:0,ar:2]
   --sample  : synthesize only the first group of each language (~3.5-4.5 min) as a listening sample, no segment split
+  --redo    : regenerate the listed cached groups. Every group is also checked for a repetition loop at its end (regenerated up to 3x)
   --offline : never call the API; fail if a group is missing (used by CI render jobs that restore the cached groups)
 Output: work/EP02/tts/{ar,en}_NN.wav + .json (same format as the edge-tts output) and work/EP02/tts_report.json"""
 import base64, json, os, re, subprocess, sys, time, urllib.request, urllib.error
@@ -81,6 +82,31 @@ def voiced(a, sr, thr_db=-38, min_sil=0.22):
         if m and (s - m[-1][1]) * 0.01 < min_sil: m[-1][1] = e
         else: m.append([s, e])
     return [(s * 0.01, e * 0.01) for s, e in m if (e - s) * 0.01 > 0.06]
+def tail_loop(a, sr=24000, min_reps=5):
+    """Detect a TTS repetition loop at the end of a generation (the model repeating one phrase until it stops).
+    Works on the 10 ms loudness envelope: the tail is a loop when the same 0.6-4 s pattern repeats >= min_reps times
+    with high correlation. Returns (loop_start_s, period_s, reps) or None. Natural narration never repeats that exactly."""
+    iv = voiced(a, sr)
+    if not iv: return None
+    end = int(iv[-1][1] * 100)
+    hop = int(sr * 0.01); n = min(len(a) // hop, end)
+    env = 20 * np.log10(np.sqrt(np.mean((a[:n * hop].reshape(n, hop).astype(np.float32) / 32768) ** 2, 1) + 1e-9))
+    env = np.clip(env, -60, 0)
+    def corr(x, y):
+        x = x - x.mean(); y = y - y.mean(); d = np.sqrt((x * x).sum() * (y * y).sum())
+        return float((x * y).sum() / d) if d > 0 else 0.0
+    best = None
+    for P in range(60, 401, 5):
+        K = min_reps * P
+        if K + P > n: break
+        T = env[n - K:]
+        c = corr(T[:-P], T[P:])
+        if c > 0.85 and (best is None or c > best[1]): best = (P, c)
+    if not best: return None
+    P = best[0]; start = n - P
+    while start - P >= 0 and corr(env[start - P:start], env[start:start + P]) > 0.8: start -= P
+    reps = (n - start) / P
+    return (start / 100.0, P / 100.0, round(reps, 1)) if reps >= min_reps else None
 def split_group(a24, segs, lang):
     sr = 24000; iv = voiced(a24, sr)
     gaps = [(iv[i][1], iv[i + 1][0]) for i in range(len(iv) - 1)]
@@ -112,6 +138,7 @@ def split_group(a24, segs, lang):
     return out, len(gaps)
 def main():
     ep = sys.argv[1]; force = "--force" in sys.argv; offline = "--offline" in sys.argv; sample = "--sample" in sys.argv
+    redo = set(sys.argv[sys.argv.index("--redo") + 1].split(",")) if "--redo" in sys.argv else set()   # e.g. --redo en:0,ar:2
     langs = [sys.argv[sys.argv.index("--lang") + 1]] if "--lang" in sys.argv else ["ar", "en"]
     doc = json.load(open(os.path.join(LF, ep.lower() + "_script.json")))
     wd = os.path.join(LF, "work", ep, "tts"); gd = os.path.join(LF, "work", ep, "tts_groups"); os.makedirs(wd, exist_ok=True); os.makedirs(gd, exist_ok=True)
@@ -121,13 +148,22 @@ def main():
             if sample and gi > 0: break
             text = "\n\n".join(say(s, lang) for s in segs)
             gp = os.path.join(gd, f"{lang}_g{gi}.wav"); hp = gp + ".txt"; sig = f"{MODEL}|{VOICE}|{STYLE[lang]}|{text}"
-            if force or not os.path.exists(gp) or open(hp).read() != sig:
-                if offline: raise SystemExit(f"missing cached TTS group {lang} g{gi} (run the tts job first)")
-                k = k or key()
-                print(time.strftime("%H:%M:%S"), f"Gemini TTS {MODEL}/{VOICE} {lang} group {gi} ({len(segs)} segs, {len(text)} chars)", flush=True)
-                a = call(text, lang, k)
-                wavfile.write(gp, 24000, a); open(hp, "w").write(sig)
-            sr, a = wavfile.read(gp)
+            if f"{lang}:{gi}" in redo and os.path.exists(gp) and not offline: os.rename(gp, gp + ".redo.wav")
+            for attempt in range(3):
+                if force or not os.path.exists(gp) or open(hp).read() != sig:
+                    if offline: raise SystemExit(f"missing cached TTS group {lang} g{gi} (run the tts job first)")
+                    k = k or key()
+                    print(time.strftime("%H:%M:%S"), f"Gemini TTS {MODEL}/{VOICE} {lang} group {gi} ({len(segs)} segs, {len(text)} chars)", flush=True)
+                    a = call(text, lang, k)
+                    wavfile.write(gp, 24000, a); open(hp, "w").write(sig); force = False
+                sr, a = wavfile.read(gp)
+                lp = tail_loop(a)
+                if not lp: break
+                print(f"  REPETITION LOOP in {lang} g{gi}: a {lp[1]} s phrase repeats {lp[2]}x from {lp[0]:.1f} s - regenerating", flush=True)
+                os.rename(gp, gp + f".loop{attempt}.wav")
+                if offline: raise SystemExit(f"cached {lang} g{gi} has a repetition loop - rerun the tts stage")
+            else:
+                raise SystemExit(f"{lang} g{gi}: repetition loop in 3 generations - shorten this group or retry later")
             exp_s = sum(len(" ".join(words_of(s, lang))) for s in segs) / 15.0     # rough narration speed, plain chars/s
             if len(a) / 24000 < 0.55 * exp_s:
                 os.rename(gp, gp + ".short.wav"); os.remove(hp)

@@ -22,6 +22,10 @@ on:
         description: "Gemini TTS model (voice is always Charon)"
         required: true
         default: "gemini-2.5-flash-preview-tts"
+      redo:
+        description: "Optional: regenerate cached voice groups, e.g. en:0 or ar:2,en:3 (each costs 1 request)"
+        required: false
+        default: ""
 
 permissions:
   contents: write
@@ -87,6 +91,8 @@ jobs:
         run: |
           set -o pipefail
           if [ "${{ inputs.stage }}" = "sample" ]; then OPT=--sample; else OPT=; fi
+          REDO="${{ inputs.redo }}"
+          if [ -n "$REDO" ]; then [[ "$REDO" =~ ^((ar|en):[0-3],?)+$ ]] || { echo "::error::redo must look like en:0 or ar:2,en:3"; exit 1; }; OPT="$OPT --redo $REDO"; fi
           python longform/gemini_tts.py "$EP" $OPT | tee tts_out.json
 
       - name: Save voice groups (also after a quota stop)
