@@ -1,0 +1,178 @@
+{
+ "version": 3,
+ "created": "2026-12-12 23:20 Europe/Vienna",
+ "series": "Captain Gentleman (TREND CUT) — weekly long-form, week 1",
+ "format": {
+  "duration_min": "13–16",
+  "resolution": "1920x1080",
+  "fps": 30,
+  "aspect": "16:9",
+  "languages": [
+   "ar",
+   "en"
+  ],
+  "structure": "0–3 s peak hook + masked-only alternating X-ray; 3–10 s concrete fact; 7 chapters (~1.8–2.2 min) with forward hooks; big takeaway; practical bonus toolkit; next-episode teaser"
+ },
+ "editing_style": "IDENTICAL to ZI1: masked alternating X-ray 0–3 s only, RGB studio lighting per outfit_rotation day (bg glow / red corners / white key), lifted shadows, camera-realism pass (grain, edge CA, vignette), 14px rounded cards, Cairo RTL typography, kinetic captions, flash cuts, light leaks, SFX -12.04 dB (25%), CC0 music topmost ducked -23 dB, master -14.0 LUFS, TP <= -1 dBTP",
+ "voice_standard": {
+  "version": "Charon OFFICIAL (Omar, 2026-12-13 00:06 Vienna) - replaces v5 HamedNeural",
+  "engine": "Google Gemini TTS, prebuilt voice Charon, via longform/gemini_tts.py (GitHub secret GEMINI_API_KEY)",
+  "model": "default gemini-2.5-flash-preview-tts (Charon tested on it). Choose another model with the workflow input tts_model.",
+  "ar": "reads field ar_tts: full accurate tashkeel Fusha, explicit case vowel on every ة, NEVER sukun on ة, brand كَابْتِن جِنتِل مَان",
+  "en": "same voice Charon",
+  "rules": "no sighs, no synthetic breaths, clean natural pauses; calm vs strong contrast; master -14.0 LUFS, TP <= -1 dBTP",
+  "quota": "free tier 10 requests/day + 3/min per model; one episode = 8 requests (4 groups per language); finished groups are cached in GitHub Actions",
+  "previous": "v5 edge-tts ar-SA-HamedNeural / en-GB-ThomasNeural (EP01 final audio was made with v5)"
+ },
+ "publish_policy": "Upload as UNLISTED draft only (privacyStatus unlisted, containsSyntheticMedia true, AI disclosure line), channel TREND CUT UCefxHDAy4e-YQSvIy70Nk8g. NO public release and NO publishAt scheduling without Omar's explicit approval (latest owner instruction 2026-12-12 23:07). Planned public slot if approved: 15:00 Europe/Vienna on the episode's date.",
+ "per_episode_steps": "write longform/epNN_script.json (bilingual, ar_tts full tashkeel, cards; same schema as ep01/ep02) -> GitHub Actions 'Long-form episode' stage=tts (listen to the sample) -> stage=full (render AR+EN, QA, release epNN-assets) -> review QA PNGs -> 'Long-form upload (UNLISTED only)' with visual_review starting with 'pass'",
+ "episodes": [
+  {
+   "id": "EP01",
+   "date": "2026-12-12",
+   "planned_public_slot_vienna": "2026-12-12 15:00 (only after Omar's explicit approval)",
+   "rotation_day": 1,
+   "topic": "inflation",
+   "title_ar": "كيف تخسر نصف قيمة راتبك ومدخراتك بصمت — التضخم والبنوك المركزية ولعبة الديون",
+   "title_en": "How Inflation, Central Banks & Sovereign Debt Quietly Cut Your Purchasing Power in Half",
+   "chapters": [
+    "الغلاء ليس صدفة|Rising prices are no accident",
+    "من الذهب إلى الورق|From gold to paper",
+    "آلة الفائدة والطباعة|The rate & printing machine",
+    "لعبة الديون|The debt game",
+    "من يأكل الكعكة أولاً؟|Who eats the cake first?",
+    "حين ينفلت الحبل|When the rope snaps",
+    "الموجة الحديثة 2021–2023|The modern wave 2021–2023"
+   ],
+   "bonus_toolkit": "Rule of 72 · real-wage check · erosion table",
+   "script": "longform/ep01_script.json",
+   "status": "in_production"
+  },
+  {
+   "id": "EP02",
+   "date": "2026-12-13",
+   "planned_public_slot_vienna": "2026-12-13 15:00 (only after Omar's explicit approval)",
+   "rotation_day": 2,
+   "topic": "compound interest",
+   "title_ar": "الفائدة المركبة: السلاح الصامت الذي يصنع الثروات أو يبتلع الديون",
+   "title_en": "Compound Interest: The Silent Force Building Wealth or Crushing Debt",
+   "chapters": [
+    "الفائدة على الفائدة|Interest on interest",
+    "المعادلة A = P(1+r/n)^(nt)|The formula",
+    "الزمن أقوى من المبلغ|Time beats amount",
+    "الجانب المظلم: بطاقات الائتمان والقروض|The dark side: cards & loans",
+    "APR مقابل APY|APR vs APY",
+    "الفائدة المركبة ضد التضخم|Compounding vs inflation",
+    "أخطاء شائعة في الحساب|Common math mistakes"
+   ],
+   "bonus_toolkit": "Rule of 72 for growth & debt · APR→APY converter · minimum-payment trap table",
+   "script": "longform/ep02_script.json",
+   "status": "script_written_2026-12-13 (awaiting Charon TTS + render)"
+  },
+  {
+   "id": "EP03",
+   "date": "2026-12-14",
+   "planned_public_slot_vienna": "2026-12-14 15:00 (only after Omar's explicit approval)",
+   "rotation_day": 3,
+   "topic": "exchange rate",
+   "title_ar": "كيف تتحكم البنوك المركزية بأسعار الفائدة وسعر الصرف في جيبك",
+   "title_en": "How Central Banks Control Interest Rates & Exchange Rates in Your Wallet",
+   "chapters": [
+    "ما هو سعر الصرف؟|What is an exchange rate?",
+    "الربط مقابل التعويم|Pegs vs floats",
+    "الفائدة وتدفق الأموال|Rates & capital flows",
+    "تعادل القوة الشرائية ومؤشر البيغ ماك|PPP & the Big Mac index",
+    "الاحتياطيات الأجنبية|FX reserves",
+    "حين ينهار الربط|When a peg breaks",
+    "أثر سعر الصرف على الأسعار المحلية|Pass-through to local prices"
+   ],
+   "bonus_toolkit": "PPP check · import-price pass-through estimate · real exchange rate formula",
+   "script": "longform/ep03_script.json",
+   "status": "outline_only_script_not_written"
+  },
+  {
+   "id": "EP04",
+   "date": "2026-12-15",
+   "planned_public_slot_vienna": "2026-12-15 15:00 (only after Omar's explicit approval)",
+   "rotation_day": 4,
+   "topic": "debt",
+   "title_ar": "الديون السيادية وطباعة النقود: لماذا لا تنهار الدول كما ينهار الأفراد؟",
+   "title_en": "Sovereign Debt & Money Printing: Why Nations Don't Go Bankrupt Like People",
+   "chapters": [
+    "دين الدولة ليس كدين الفرد|State debt ≠ household debt",
+    "من يملك الدين؟|Who holds the debt?",
+    "الدين إلى الناتج|Debt-to-GDP",
+    "معادلة r مقابل g|r vs g",
+    "العملة المحلية مقابل الدين بالدولار|Local-currency vs dollar debt",
+    "حالات التعثر عبر التاريخ|Defaults in history",
+    "الطباعة: حلّ أم فخ؟|Printing: fix or trap?"
+   ],
+   "bonus_toolkit": "debt-dynamics formula · interest-to-revenue ratio · reading a budget",
+   "script": "longform/ep04_script.json",
+   "status": "outline_only_script_not_written"
+  },
+  {
+   "id": "EP05",
+   "date": "2026-12-16",
+   "planned_public_slot_vienna": "2026-12-16 15:00 (only after Omar's explicit approval)",
+   "rotation_day": 5,
+   "topic": "bubbles",
+   "title_ar": "فقاعات الأصول والعقارات: كيف تبدأ ولماذا تنفجر بنفس النمط كل مرة؟",
+   "title_en": "Asset & Housing Bubbles: How They Form & Burst in the Same Pattern",
+   "chapters": [
+    "مراحل الفقاعة الخمس|The five stages",
+    "هوس التوليب|Tulip mania",
+    "فقاعة الدوت كوم|Dot-com",
+    "أزمة العقار 2008|The 2008 housing crash",
+    "اليابان 1990|Japan 1990",
+    "الرافعة المالية والائتمان|Leverage & credit",
+    "علامات الإنذار المبكر|Early warning signs"
+   ],
+   "bonus_toolkit": "price-to-income & price-to-rent ratios · leverage stress test (educational)",
+   "script": "longform/ep05_script.json",
+   "status": "outline_only_script_not_written"
+  },
+  {
+   "id": "EP06",
+   "date": "2026-12-17",
+   "planned_public_slot_vienna": "2026-12-17 15:00 (only after Omar's explicit approval)",
+   "rotation_day": 6,
+   "topic": "AI economy",
+   "title_ar": "اقتصاد الذكاء الاصطناعي وأشباه الموصلات: أين تتجمع تريليونات العقد القادم؟",
+   "title_en": "The AI & Semiconductor Economy: Where the Next Decade's Trillions Flow",
+   "chapters": [
+    "سلسلة قيمة الرقائق|The chip value chain",
+    "تايوان وسلاسل التوريد|Taiwan & supply chains",
+    "مراكز البيانات والطاقة|Data centers & power",
+    "الإنفاق الرأسمالي للشركات الكبرى|Big-tech capex",
+    "الإنتاجية والوظائف|Productivity & jobs",
+    "سياسات الدول والقيود|Industrial policy & export controls",
+    "فقاعة أم ثورة؟|Bubble or revolution?"
+   ],
+   "bonus_toolkit": "capex vs revenue sanity check · energy-demand back-of-envelope · no stock picks",
+   "script": "longform/ep06_script.json",
+   "status": "outline_only_script_not_written"
+  },
+  {
+   "id": "EP07",
+   "date": "2026-12-18",
+   "planned_public_slot_vienna": "2026-12-18 15:00 (only after Omar's explicit approval)",
+   "rotation_day": 7,
+   "topic": "real income",
+   "title_ar": "الدخل الحقيقي مقابل الاسمي: كيف تحسب قدرتك الشرائية وتبني ميزاناً مالياً مقاوماً للأزمات",
+   "title_en": "Real vs. Nominal Income: Measuring Purchasing Power & Crisis-Proof Budgets",
+   "chapters": [
+    "الاسمي مقابل الحقيقي|Nominal vs real",
+    "سلّتك الشخصية للتضخم|Your personal inflation basket",
+    "الأجر الحقيقي عبر السنين|Real wages over time",
+    "قاعدة 50/30/20|The 50/30/20 rule",
+    "صندوق الطوارئ|Emergency fund",
+    "الديون الاستهلاكية|Consumer debt",
+    "خطة ميزانية مقاومة للأزمات|A crisis-proof budget"
+   ],
+   "bonus_toolkit": "personal CPI worksheet · real-wage check · emergency-fund months formula",
+   "script": "longform/ep07_script.json",
+   "status": "outline_only_script_not_written"
+  }
+ ]
+}

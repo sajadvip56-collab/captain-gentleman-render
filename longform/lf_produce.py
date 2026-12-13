@@ -1,0 +1,171 @@
+#!/usr/bin/env python3
+"""Captain Gentleman LONG-FORM production (13–16 min, 1920x1080, AR + EN) — same ZI1 editing style.
+Steps: timeline (from Gemini TTS segments) -> Remotion LongForm render (AR, EN) -> voice chain -14 LUFS,
+SFX 25% (-12.04 dB), CC0 music topmost (-23 dB, sidechain ducked) -> camera-realism pass -> mux -> QA + verification pack.
+Usage: /workspace/captain-gentleman-remotion/.venv/bin/python lf_produce.py EP01 [--day N] [--skip-render] [--only-lang ar|en] [--finish]
+  --only-lang L : render + camera-realism for one language, then exit (CI matrix job)
+  --finish      : no render; use existing video_<lang>_real.mp4 from the render jobs, then audio, mux, QA
+NEVER uploads. Outputs: /workspace/captain-gentleman-final/<EP>_longform_{AR,EN}.mp4 + QA in /workspace/captain-gentleman-final/qa/<EP>/"""
+import json, os, subprocess, sys, time
+import numpy as np
+from scipy.io import wavfile
+sys.path.insert(0, "/workspace/captain-gentleman-remotion/pipeline")
+import audio as A
+LF = "/workspace/captain-gentleman-longform"; ROOT = "/workspace/captain-gentleman-remotion"; FINAL = "/workspace/captain-gentleman-final"
+FPS, SR, XRAY_FRAMES = 30, 48000, 90
+def sh(c, **k): return subprocess.run(c, check=True, **k)
+def ffprobe(p): return json.loads(subprocess.check_output(["ffprobe", "-v", "error", "-show_entries", "format=duration:stream=index,codec_type,codec_name,width,height,r_frame_rate,nb_frames,channels,sample_rate:stream_tags=language", "-of", "json", p]))
+ep_id = sys.argv[1]; day_n = int(sys.argv[sys.argv.index("--day") + 1]) if "--day" in sys.argv else 1
+ONLY = sys.argv[sys.argv.index("--only-lang") + 1] if "--only-lang" in sys.argv else None   # CI: render one language only
+doc = json.load(open(os.path.join(LF, ep_id.lower() + "_script.json")))
+wd = os.path.join(LF, "work", ep_id); tts = os.path.join(wd, "tts"); qa_dir = os.path.join(FINAL, "qa", ep_id)
+os.makedirs(qa_dir, exist_ok=True)
+log = lambda m: print(time.strftime("%H:%M:%S"), ep_id, m, flush=True)
+rot = json.load(open(os.path.join(FINAL, "outfit_rotation.json"))); day = next(d for d in rot["days"] if d["day"] == day_n)
+
+# ---------- timeline ----------
+segs, t = [], 0.12
+for i, s in enumerate(doc["segments"]):
+    W = {l: json.load(open(os.path.join(tts, f"{l}_{s['sid']:02d}.json"))) for l in ("ar", "en")}
+    d = max(W[l][-1]["endMs"] for l in W) / 1000
+    st = t; en = st + d + 0.35
+    if i == 0: en = max(en, 3.0)
+    segs.append({**{k: s[k] for k in ("sid", "id", "chapter", "scene", "clip", "camera", "card")}, "startMs": round(st * 1000, 1), "endMs": round(en * 1000, 1),
+                 "words": {l: [{"text": w["text"], "startMs": round(st * 1000 + w["startMs"], 1), "endMs": round(st * 1000 + w["endMs"], 1)} for w in W[l]] for l in W}})
+    t = en
+n_frames = int(np.ceil((t + 1.5) * FPS)); segs[-1]["endMs"] = round(n_frames / FPS * 1000, 1); dur = n_frames / FPS
+if "--freeze-timeline" in sys.argv and os.path.exists(os.path.join(wd, "timeline.json")):
+    # keep the already-rendered timeline (segment starts/ends, n_frames, flashes); only refresh word timings from new TTS
+    old = json.load(open(os.path.join(wd, "timeline.json"))); new_by = {s["sid"]: s for s in segs}; over = []
+    for s in old["segs"]:
+        nw = new_by[s["sid"]]
+        for l in ("ar", "en"):
+            W = json.load(open(os.path.join(tts, f"{l}_{s['sid']:02d}.json")))
+            s["words"][l] = [{"text": w["text"], "startMs": round(s["startMs"] + w["startMs"], 1), "endMs": round(s["startMs"] + w["endMs"], 1)} for w in W]
+            if W[-1]["endMs"] > s["endMs"] - s["startMs"] - 50: over.append((s["id"], l, round(W[-1]["endMs"] - (s["endMs"] - s["startMs"]), 0)))
+    segs, n_frames = old["segs"], old["n_frames"]; dur = n_frames / FPS
+    print("frozen timeline; overflow:", over, flush=True)
+hookw = segs[0]["words"]["ar"]
+flash = old["flash"] if "--freeze-timeline" in sys.argv and os.path.exists(os.path.join(wd, "timeline.json")) else sorted(set([0] + [round(w["startMs"] / 1000 * FPS) for i, w in enumerate(hookw) if i in (1, 3, 5) and w["startMs"] / 1000 * FPS < XRAY_FRAMES - 4] + [XRAY_FRAMES - 3]))
+json.dump({"segs": segs, "n_frames": n_frames, "flash": flash}, open(os.path.join(wd, "timeline.json"), "w"), ensure_ascii=False, indent=1)
+log(f"timeline {n_frames} frames = {dur:.2f}s ({dur/60:.2f} min), flashes {flash}")
+if "--timeline-only" in sys.argv: sys.exit(0)
+
+# ---------- render ----------
+videos = {}
+for lang in ("ar", "en"):
+    props = {"lang": lang, "fps": FPS, "durationInFrames": n_frames, "xray": "lf/xray_ZI1.mp4", "xrayFrames": XRAY_FRAMES, "flashFrames": flash,
+             "cornerRgb": day["rgb_accents"]["corners_rgb"], "loopFrames": 714, "brandAr": "كابتن جنتلمان · TREND CUT", "brandEn": "Captain Gentleman · TREND CUT",
+             "disclaimer": doc["disclaimer_ar"] if lang == "ar" else doc["disclaimer_en"], "chapters": doc["chapters"],
+             "segments": [{**{k: s[k] for k in s if k != "words"}, "words": s["words"][lang]} for s in segs]}
+    pp = os.path.join(wd, f"props_{lang}.json")
+    if not os.path.exists(pp) or json.load(open(pp)) != json.loads(json.dumps(props, ensure_ascii=False)):
+        json.dump(props, open(pp, "w"), ensure_ascii=False)   # rewritten only when content changes (mtime drives re-render)
+    out = os.path.join(wd, f"video_{lang}.mp4")
+    if "--props-only" in sys.argv or "--audio-only" in sys.argv or "--finish" in sys.argv: continue
+    if ONLY and lang != ONLY: continue
+    if not os.path.exists(out) or (os.path.getmtime(out) < os.path.getmtime(pp) and "--skip-render" not in sys.argv):
+        log(f"Remotion LongForm render {lang}")
+        sh(["node", os.path.join(ROOT, "lf_render.mjs"), pp, out, "all", os.environ.get("LF_CONCURRENCY", "8")], cwd=ROOT)
+    videos[lang] = out
+
+if "--props-only" in sys.argv: sys.exit(0)
+videos = {l: os.path.join(wd, f"video_{l}.mp4") for l in ("ar", "en")}
+camask = os.path.join(ROOT, "public", "ca_edge_mask.png")
+def realism(l):
+    rp = os.path.join(wd, f"video_{l}_real.mp4")
+    if os.path.exists(rp) and ("--finish" in sys.argv or not os.path.exists(videos[l]) or os.path.getmtime(rp) >= os.path.getmtime(videos[l])):
+        return rp
+    log(f"camera-realism pass {l}")
+    sh(["ffmpeg", "-v", "error", "-y", "-i", videos[l], "-loop", "1", "-i", camask, "-filter_complex",
+        "[0:v]format=yuv444p,split[a][b];[b]rgbashift=rh=-2:bh=2:edge=smear,format=yuva444p[ca];[1:v]format=gray,scale=1920:1080[m];"
+        "[ca][m]alphamerge[cam];[a][cam]overlay=shortest=1,noise=c0s=5:c0f=t+u:c1s=2:c1f=t+u:c2s=2:c2f=t+u,vignette=angle=PI/7,format=yuv420p",
+        "-r", "30", "-c:v", "libx264", "-crf", "18", "-preset", "faster", "-threads", os.environ.get("LF_THREADS", "8"), "-an", rp])
+    return rp
+if ONLY:   # CI render job: one language = render + camera-realism pass, then stop (audio/mux/QA run in the finish job)
+    realism(ONLY); log(f"render+realism {ONLY} done"); sys.exit(0)
+# ---------- audio ----------
+stems_p = os.path.join(wd, "stems.json"); tl_p = os.path.join(wd, "timeline.json")
+import hashlib
+tl_hash = hashlib.md5(open(tl_p, "rb").read()).hexdigest()
+if os.path.exists(stems_p) and json.load(open(stems_p)).get("tl_hash") == tl_hash and "--redo-audio" not in sys.argv:
+    _s = json.load(open(stems_p)); stems = _s["stems"]; finals = _s["finals"]; log("audio: cached")
+else:
+    log("audio: voice chain -14 LUFS, SFX 25%, CC0 music topmost ducked")
+    n = int(round(dur * SR))
+    def voice_track(lang):
+        buf = np.zeros(n, np.float32)
+        for s in segs:
+            sr, a = wavfile.read(os.path.join(tts, f"{lang}_{s['sid']:02d}.wav")); a = a.astype(np.float32) / 32768.0
+            i0 = int(round(s["startMs"] / 1000 * SR)); m = max(0, min(len(a), n - i0)); buf[i0:i0 + m] += a[:m]
+        raw = os.path.join(wd, f"voice_raw_{lang}.wav"); wavfile.write(raw, SR, buf)
+        proc = os.path.join(wd, f"voice_proc_{lang}.wav")
+        sh(["ffmpeg", "-v", "error", "-y", "-i", raw, "-af", "highpass=f=70,equalizer=f=140:t=q:w=1.0:g=1.5,acompressor=threshold=-24dB:ratio=3:attack=6:release=120:makeup=3,equalizer=f=320:t=q:w=1.2:g=-1.5,equalizer=f=3200:t=q:w=1.0:g=2.5,equalizer=f=8000:t=h:w=0.7:g=1.0", "-ar", str(SR), proc])
+        out = os.path.join(wd, f"voice_{lang}.wav"); g = A.VOICE_I - A.ebur(proc)["I"]
+        for _ in range(5):
+            sh(["ffmpeg", "-v", "error", "-y", "-i", proc, "-af", f"volume={g:.3f}dB,alimiter=limit=0.76:attack=4:release=60:level=false,aresample={SR}", "-ac", "1", "-ar", str(SR), "-t", f"{n/SR:.6f}", "-c:a", "pcm_s24le", out])
+            I = A.ebur(out)["I"]
+            if abs(I - A.VOICE_I) <= 0.1: break
+            g += A.VOICE_I - I
+        return out
+    voice = {l: voice_track(l) for l in ("ar", "en")}; vI = {l: A.ebur(voice[l])["I"] for l in voice}
+    ev = [("impact", max(0.05, hookw[0]["startMs"] / 1000 if hookw else 0.1))] + [("zap", fr / FPS) for fr in flash]
+    for s in segs[1:]:
+        ev.append(("whoosh", s["startMs"] / 1000 - 0.30)); ct = s["card"]["type"]; pop = s["startMs"] / 1000 + 0.45
+        ev.append(("ding", pop) if ct in ("stat", "gift", "bars", "line") else ("paper", pop - 0.1))
+    sfx, _ = A.sfx_track(ev, n, wd, vI["ar"]); music = A.music_track(n, wd)
+    finals, stems = {}, {}
+    for l in ("ar", "en"):
+        mont = os.path.join(wd, f"montage_audio_{l}.wav"); A.montage_mix(voice[l], sfx, mont)
+        fa = os.path.join(wd, f"final_audio_{l}.wav"); ducked = A.final_mix(mont, voice[l], music, vI[l], fa, wd); finals[l] = fa
+        stems[l] = {"voice": A.ebur(voice[l]), "sfx": A.ebur(sfx), "music_ducked": A.ebur(ducked), "final": A.ebur(fa), "final_astats": A.astats(fa)}
+
+    json.dump({"n_frames": n_frames, "tl_hash": tl_hash, "stems": stems, "finals": finals}, open(stems_p, "w"), indent=1)
+if "--audio-only" in sys.argv: print(json.dumps(stems, indent=1)); sys.exit(0)
+
+# ---------- camera-realism pass + mux ----------
+outs = {}
+for l in ("ar", "en"):
+    rp = realism(l)
+    outs[l] = os.path.join(FINAL, f"{ep_id}_longform_{l.upper()}.mp4")
+    sh(["ffmpeg", "-v", "error", "-y", "-i", rp, "-i", finals[l], "-map", "0:v", "-map", "1:a", "-c:v", "copy", "-c:a", "aac", "-b:a", "256k", "-ar", "48000",
+        "-af", f"apad,atrim=0:{dur:.6f}", "-metadata:s:a:0", "language=" + ("ara" if l == "ar" else "eng"), "-movflags", "+faststart", outs[l]])
+
+# ---------- QA ----------
+log("QA gate")
+def region_stats(png):
+    from PIL import Image
+    a = np.asarray(Image.open(png).convert("RGB"), np.float32); cy = lambda r: float((r[..., 2] - r[..., 0]).mean())
+    return {"subject_cyan": round(cy(a[380:760, 800:1120]), 1), "bg_cyan": round(cy(a[420:620, 40:260]), 1)}
+qa = {"id": ep_id, "expected_duration_s": round(dur, 3), "duration_min": round(dur / 60, 2), "files": {}}; ok = 13 * 60 <= dur <= 16 * 60
+qa["duration_13_16_min"] = ok
+for l, p in outs.items():
+    pr = ffprobe(p); v = [s for s in pr["streams"] if s["codec_type"] == "video"][0]; au = [s for s in pr["streams"] if s["codec_type"] == "audio"]
+    fd = float(pr["format"]["duration"]); tmp = os.path.join(wd, f"qa_{l}.wav"); sh(["ffmpeg", "-v", "error", "-y", "-i", p, "-map", "0:a:0", tmp])
+    e, s = A.ebur(tmp), A.astats(tmp)
+    ch = {"h264": v["codec_name"] == "h264", "1920x1080": (v["width"], v["height"]) == (1920, 1080), "30fps": v["r_frame_rate"] == "30/1", "aac": au[0]["codec_name"] == "aac",
+          "duration": abs(fd - dur) < 0.1, "loudness_-14": abs(e["I"] + 14) <= 1.0, "truepeak_<=-1": e["TP"] <= -1.0, "no_clip": not s["clipped"]}
+    qa["files"][os.path.basename(p)] = {"duration_s": round(fd, 3), "video": f"{v['codec_name']} {v['width']}x{v['height']} {v['r_frame_rate']} frames={v.get('nb_frames')}", "I_LUFS": e["I"], "TP_dBTP": e["TP"], "LRA": e["LRA"], "peak_dBFS": s["peak_dbfs"], "checks": ch}
+    ok &= all(ch.values())
+for l in stems:
+    st = stems[l]; st["sfx_rel_to_voice_dB"] = round(st["sfx"]["I"] - st["voice"]["I"], 2); st["music_rel_to_voice_dB"] = round(st["music_ducked"]["I"] - st["voice"]["I"], 2)
+    st["sfx_ok"] = abs(st["sfx_rel_to_voice_dB"] + 12.04) <= 0.6; st["music_ok"] = -26 <= st["music_rel_to_voice_dB"] <= -20; ok &= st["sfx_ok"] and st["music_ok"]
+qa["stems"] = stems
+mid = {s["id"]: round((s["startMs"] + s["endMs"]) / 2000 * FPS) for s in segs}
+shots = {"t0.5s": 15, "xray_even_f30": 30, "xray_odd_f31": 31, "after_f106": 106, "after_f107": 107, "fact_t6s": 180, "intro_agenda": mid["intro"], "ch1_line": mid["c1c"], "ch2_timeline": mid["c2c"],
+         "ch3_bars": mid["c3e"], "ch4_split": mid["c4b"], "ch6_table": mid["c6e"], "ch7_chapter": mid["c7a"], "gift_formula": mid["gift2"], "gift_table": mid["gift3"], "near_end": n_frames - 20}
+for L, p in (("AR", outs["ar"]), ("EN", outs["en"])):
+    for name, fr in shots.items():
+        sh(["ffmpeg", "-v", "error", "-y", "-ss", f"{max(0, fr / FPS - 1):.3f}", "-i", p, "-ss", f"{min(1, fr / FPS):.3f}", "-vframes", "1", os.path.join(qa_dir, f"{L}_{name}.png")]) if fr > 200 else \
+        sh(["ffmpeg", "-v", "error", "-y", "-i", p, "-vf", f"select=eq(n\\,{fr})", "-vframes", "1", os.path.join(qa_dir, f"{L}_{name}.png")])
+xr = {k: region_stats(os.path.join(qa_dir, f"AR_{k}.png")) for k in ("xray_even_f30", "xray_odd_f31", "after_f106", "after_f107")}
+xok = xr["xray_even_f30"]["subject_cyan"] - xr["xray_odd_f31"]["subject_cyan"] > 25 and abs(xr["xray_even_f30"]["bg_cyan"] - xr["xray_odd_f31"]["bg_cyan"]) < 8 and abs(xr["after_f106"]["subject_cyan"] - xr["after_f107"]["subject_cyan"]) < 8
+qa["xray_check"] = {"stats": xr, "pass": bool(xok)}; ok &= xok
+qa["clips_used"] = sorted(set(s["clip"] for s in segs)); qa["scene_mix"] = {"char": sum(s["scene"] == "char" for s in segs), "full_motion_graphics": sum(s["scene"] == "full" for s in segs)}
+qa["lighting_day"] = {"day": day["day"], "corners_rgb": day["rgb_accents"]["corners_rgb"], "background_rgb": day["rgb_accents"]["background_rgb"], "key_rgb": day["main_light"]["key_rgb"]}
+_tr = os.path.join(wd, "tts_report.json"); _tr = json.load(open(_tr)) if os.path.exists(_tr) else {}
+qa["voice"] = {"voices": doc.get("voices"), "voice_status": doc.get("voice_status"), "tts_model": _tr.get("model"), "tts_voice": _tr.get("voice")}
+qa["auto_pass"] = bool(ok); qa["visual_review"] = "pending (agent must view PNGs in " + qa_dir + ")"
+json.dump(qa, open(os.path.join(qa_dir, "qa_report.json"), "w"), ensure_ascii=False, indent=1)
+log(f"done auto_pass={ok} dur={dur:.2f}s")
+print(json.dumps({"outs": outs, "duration_s": round(dur, 2), "auto_pass": bool(ok), "qa": os.path.join(qa_dir, "qa_report.json")}))

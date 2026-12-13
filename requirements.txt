@@ -1,0 +1,17 @@
+# YouTube upload / OAuth (publisher .venv)
+google-api-python-client>=2.150.0
+google-auth>=2.35.0
+google-auth-oauthlib>=1.2.0
+google-auth-httplib2>=0.2.0
+kaggle>=1.6.17
+six
+
+# TTS + video/audio pipeline (Remotion ZI1 + long-form EP01-EP07 render .venv)
+edge-tts==7.4.2
+numpy==2.5.5
+scipy==1.18.1
+pillow==13.0.0
+rembg==2.0.92
+onnxruntime==1.32.0
+requests>=2.32
+# System tools (apt): ffmpeg (with ffprobe), Node.js 20+/24, fonts (fonts-dejavu / Noto for PIL verification pack)

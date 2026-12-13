@@ -1,0 +1,101 @@
+{
+ "pipeline": "python3-venv: /workspace/captain-gentleman-remotion/.venv/bin/python /workspace/captain-gentleman-remotion/produce_next.py",
+ "local_only": true,
+ "never_upload": true,
+ "videos": [
+  {
+   "id": "ZI1",
+   "status": "done",
+   "source_clip": "/workspace/captain-gentleman-local-videos/videos_front/ZI1.mp4",
+   "files": [
+    "ZI1_final_AR.mp4",
+    "ZI1_final_EN.mp4",
+    "ZI1_final_multilang.mp4"
+   ],
+   "duration_s": 43.433,
+   "qa": {
+    "auto_pass": true,
+    "visual_review": "pass",
+    "report": "/workspace/captain-gentleman-final/qa/ZI1/qa_report.json"
+   },
+   "resolution": "1920x1080",
+   "fps": 30,
+   "metadata": "/workspace/captain-gentleman-final/ZI1_metadata.json",
+   "finished": "2026-12-12 22:17 CET",
+   "uploaded": false,
+   "outfit_day": 1
+  },
+  {
+   "id": "ZI2",
+   "status": "pending",
+   "source_clip": "/workspace/captain-gentleman-local-videos/videos_front/ZI2.mp4",
+   "files": [],
+   "duration_s": null,
+   "qa": null
+  },
+  {
+   "id": "ZI3",
+   "status": "pending",
+   "source_clip": "/workspace/captain-gentleman-local-videos/videos_front/ZI3.mp4",
+   "files": [],
+   "duration_s": null,
+   "qa": null
+  },
+  {
+   "id": "ZI4",
+   "status": "pending",
+   "source_clip": "/workspace/captain-gentleman-local-videos/videos_front/ZI4.mp4",
+   "files": [],
+   "duration_s": null,
+   "qa": null
+  },
+  {
+   "id": "ZI5",
+   "status": "pending",
+   "source_clip": "/workspace/captain-gentleman-local-videos/videos_front/ZI5.mp4",
+   "files": [],
+   "duration_s": null,
+   "qa": null
+  },
+  {
+   "id": "ZO1",
+   "status": "pending",
+   "source_clip": "/workspace/captain-gentleman-local-videos/videos_front/ZO1.mp4",
+   "files": [],
+   "duration_s": null,
+   "qa": null
+  },
+  {
+   "id": "ZO2",
+   "status": "pending",
+   "source_clip": "/workspace/captain-gentleman-local-videos/videos_front/ZO2.mp4",
+   "files": [],
+   "duration_s": null,
+   "qa": null
+  },
+  {
+   "id": "ZO3",
+   "status": "pending",
+   "source_clip": "/workspace/captain-gentleman-local-videos/videos_front/ZO3.mp4",
+   "files": [],
+   "duration_s": null,
+   "qa": null
+  },
+  {
+   "id": "ZO4",
+   "status": "pending",
+   "source_clip": "/workspace/captain-gentleman-local-videos/videos_front/ZO4.mp4",
+   "files": [],
+   "duration_s": null,
+   "qa": null
+  },
+  {
+   "id": "ZO5",
+   "status": "pending",
+   "source_clip": "/workspace/captain-gentleman-local-videos/videos_front/ZO5.mp4",
+   "files": [],
+   "duration_s": null,
+   "qa": null
+  }
+ ]
+}

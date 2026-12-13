@@ -1,0 +1,70 @@
+# Secrets - never commit
+client_secret*.json
+token.json
+*.token
+.env
+.env.*
+kaggle.json
+.kaggle/
+
+# Media (videos come from Kaggle output / incoming at runtime)
+*.mp4
+*.mov
+*.webm
+*.mkv
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Temp
+*.part
+*.tmp
+
+# Extra secret exclusions (Omar check)
+kaggle_credentials.env
+*.env
+secrets.json
+tokens.json
+token.json
+kaggle.json
+access_token
+client_secret*.json
+*credentials*
+kaggle_output/*
+!kaggle_output/.gitkeep
+incoming/*
+!incoming/.gitkeep
+*.png
+*.jpg
+*.jpeg
+
+# Daily production pipeline (renders stay as workflow artifacts / local files)
+production/out/
+production/remotion/work/
+production/remotion/public/
+production/remotion/node_modules/
+production/assets/source_clips/
+node_modules/
+
+# Backup additions (2026-12-12)
+*.wav
+*.npy
+.remotion/
+*.box-store-snap-*
+# allow montage fonts/images that are part of the backup
+!remotion-zi1/public/**/*.png
+!assets/**/*.png
+!assets/**/*.jpg
+
+# Long-form working media (TTS audio, plates, renders) - large, rebuilt or cached in CI
+*.wav
+*.flac
+*.npy
+longform/work/*/tts/
+longform/work/*/tts_groups/
+longform/work/plates*/
+remotion-zi1/public/lf/*
+!remotion-zi1/public/lf/.gitkeep

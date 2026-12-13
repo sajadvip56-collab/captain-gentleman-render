@@ -1,0 +1,1142 @@
+{
+ "version": 3,
+ "updated": "2026-12-12",
+ "series": "Captain Gentleman — TREND CUT",
+ "tone": "Charismatic, calm, confident finance host; short clear sentences; same terms across episodes (التضخم/inflation, الفائدة/interest, الناتج المحلي/GDP, البنك المركزي/central bank).",
+ "structure": {
+  "hook": "0–3s peak opening: strongest line + flash cuts + frame-by-frame masked-character X-ray (0–3s only)",
+  "tier1": "small free value right after hook, inside the first 10s",
+  "build": "escalating step toward the next tier",
+  "tier2": "main big takeaway in the middle",
+  "tier3": "practically actionable bonus (formula/number) near the end + CTA"
+ },
+ "voices": {
+  "ar": "ar-SA-HamedNeural",
+  "en": "en-GB-ThomasNeural"
+ },
+ "disclaimer_ar": "محتوى تعليمي وليس نصيحة مالية أو استثمارية",
+ "disclaimer_en": "Educational content, not financial or investment advice",
+ "episodes": [
+  {
+   "id": "ZI1",
+   "source_clip": "/workspace/captain-gentleman-local-videos/videos_front/ZI1.mp4",
+   "topic_ar": "التضخم",
+   "topic_en": "Inflation",
+   "title_ar": "لماذا تشتري مئة يورو أقل كل عام؟ | كابتن جنتلمان",
+   "title_en": "Why Do 100 Euros Buy Less Every Year? | Captain Gentleman",
+   "sections": [
+    {
+     "sid": 1,
+     "role": "hook",
+     "camera": "punch_in",
+     "card": {
+      "type": "headline",
+      "ar": "100€ تشتري أقل؟",
+      "en": "100€ buys less?"
+     },
+     "ar": "لماذا تشتري مئة يورو أقل كل عام؟",
+     "en": "Why do a hundred euros buy less every year?"
+    },
+    {
+     "sid": 2,
+     "role": "tier1",
+     "camera": "drift_left",
+     "card": {
+      "type": "term",
+      "ar": "التضخم",
+      "en": "Inflation",
+      "sub_ar": "ارتفاع عام ومستمر في الأسعار",
+      "sub_en": "A general, sustained rise in prices"
+     },
+     "ar": "معلومة سريعة: التضخم ارتفاع عام ومستمر في الأسعار، لا غلاء سلعة واحدة.",
+     "en": "Quick fact: inflation is a general, sustained rise in prices, not one item getting pricier."
+    },
+    {
+     "sid": 3,
+     "role": "build",
+     "camera": "push_in",
+     "card": {
+      "type": "stat",
+      "big": "3% → ×2",
+      "ar": "خلال ~24 سنة",
+      "en": "in ~24 years"
+     },
+     "ar": "بتضخم ثلاثة بالمئة سنوياً، تتضاعف الأسعار في نحو أربعة وعشرين عاماً.",
+     "en": "At three percent a year, prices double in about twenty-four years."
+    },
+    {
+     "sid": 4,
+     "role": "tier2",
+     "camera": "slow_push_hero",
+     "card": {
+      "type": "takeaway",
+      "ar": "القيمة = ما يشتريه المال",
+      "en": "Value = what money buys"
+     },
+     "ar": "الخلاصة الكبرى: قيمة مالك ليست في رقمه، بل فيما يشتريه.",
+     "en": "The big takeaway: your money's value isn't its number, it's what it buys."
+    },
+    {
+     "sid": 5,
+     "role": "build",
+     "camera": "drift_right",
+     "card": {
+      "type": "bars",
+      "values": [
+       100,
+       74,
+       55,
+       49
+      ],
+      "labels": [
+       "0",
+       "10",
+       "20",
+       "24"
+      ],
+      "ar": "القوة الشرائية لـ100€ (تضخم 3%)",
+      "en": "Buying power of 100€ (3% inflation)"
+     },
+     "ar": "فبعد أربعة وعشرين عاماً، تشتري مئة يورو ما قيمته نحو خمسين فقط.",
+     "en": "After twenty-four years, a hundred euros buys only about fifty euros' worth."
+    },
+    {
+     "sid": 6,
+     "role": "build",
+     "camera": "push_in_tight",
+     "card": {
+      "type": "stat",
+      "big": "≈ 2%",
+      "ar": "هدف التضخم الشائع",
+      "en": "Common inflation target"
+     },
+     "ar": "لهذا تستهدف بنوك مركزية كثيرة تضخماً قرب اثنين بالمئة.",
+     "en": "That's why many central banks target inflation near two percent."
+    },
+    {
+     "sid": 7,
+     "role": "tier3",
+     "camera": "pull_back_reveal",
+     "card": {
+      "type": "gift",
+      "big": "72 ÷ 4 = 18",
+      "ar": "قاعدة الـ72: سنوات تضاعف الأسعار",
+      "en": "Rule of 72: years for prices to double"
+     },
+     "ar": "وهديتك: اقسم اثنين وسبعين على نسبة التضخم لتعرف متى تتضاعف الأسعار؛ بأربعة بالمئة: ثمانية عشر عاماً. تابع كابتن جنتلمان.",
+     "en": "Your bonus: divide seventy-two by the inflation rate to see when prices double; at four percent, eighteen years. Follow Captain Gentleman."
+    }
+   ]
+  },
+  {
+   "id": "ZI2",
+   "source_clip": "/workspace/captain-gentleman-local-videos/videos_front/ZI2.mp4",
+   "topic_ar": "الفائدة المركّبة",
+   "topic_en": "Compound interest",
+   "title_ar": "لماذا يكبر الدَّين وحده؟ سر الفائدة المركّبة | كابتن جنتلمان",
+   "title_en": "Why Does Debt Grow by Itself? Compound Interest | Captain Gentleman",
+   "sections": [
+    {
+     "sid": 1,
+     "role": "hook",
+     "camera": "punch_in",
+     "card": {
+      "type": "headline",
+      "ar": "دَين يكبر وحده؟",
+      "en": "Debt grows by itself?"
+     },
+     "ar": "لماذا يكبر الدَّين حتى لو لم تقترض المزيد؟",
+     "en": "Why does debt grow even if you borrow nothing more?"
+    },
+    {
+     "sid": 2,
+     "role": "tier1",
+     "camera": "drift_left",
+     "card": {
+      "type": "term",
+      "ar": "الفائدة المركّبة",
+      "en": "Compound interest",
+      "sub_ar": "فائدة على الفائدة",
+      "sub_en": "Interest on interest"
+     },
+     "ar": "معلومة سريعة: الفائدة المركّبة تعني فائدة تُحسب على الفائدة السابقة أيضاً.",
+     "en": "Quick fact: compound interest means interest is charged on past interest too."
+    },
+    {
+     "sid": 3,
+     "role": "build",
+     "camera": "push_in",
+     "card": {
+      "type": "stat",
+      "big": "7% → ×2",
+      "ar": "خلال ~10 سنوات",
+      "en": "in ~10 years"
+     },
+     "ar": "بفائدة سبعة بالمئة سنوياً، يتضاعف المبلغ في نحو عشر سنوات.",
+     "en": "At seven percent a year, an amount doubles in about ten years."
+    },
+    {
+     "sid": 4,
+     "role": "tier2",
+     "camera": "slow_push_hero",
+     "card": {
+      "type": "takeaway",
+      "ar": "الزمن × الفائدة = الأثر",
+      "en": "Time × interest = impact"
+     },
+     "ar": "الخلاصة الكبرى: الزمن يضاعف أثر الفائدة، لك أو عليك.",
+     "en": "The big takeaway: time multiplies interest, for you or against you."
+    },
+    {
+     "sid": 5,
+     "role": "build",
+     "camera": "drift_right",
+     "card": {
+      "type": "bars",
+      "values": [
+       1000,
+       1403,
+       1967,
+       2759
+      ],
+      "labels": [
+       "0",
+       "5",
+       "10",
+       "15"
+      ],
+      "ar": "1000€ بفائدة 7% سنوياً",
+      "en": "1000€ at 7% a year"
+     },
+     "ar": "ألف يورو بسبعة بالمئة تصبح نحو ألفين وسبعمئة وستين بعد خمسة عشر عاماً.",
+     "en": "A thousand euros at seven percent becomes about two thousand seven hundred sixty after fifteen years."
+    },
+    {
+     "sid": 6,
+     "role": "build",
+     "camera": "push_in_tight",
+     "card": {
+      "type": "stat",
+      "big": "% ↑↓",
+      "ar": "القروض والمدخرات تتحرك معاً",
+      "en": "Loans and savings move together"
+     },
+     "ar": "لهذا تؤثر قرارات أسعار الفائدة في القروض والمدخرات معاً.",
+     "en": "That's why interest-rate decisions hit loans and savings alike."
+    },
+    {
+     "sid": 7,
+     "role": "tier3",
+     "camera": "pull_back_reveal",
+     "card": {
+      "type": "gift",
+      "big": "72 ÷ 20 ≈ 3.6",
+      "ar": "سنوات تضاعف الدَّين",
+      "en": "Years for debt to double"
+     },
+     "ar": "وهديتك: اقسم اثنين وسبعين على نسبة الفائدة؛ دَين بفائدة عشرين بالمئة غير مسدَّد يتضاعف في أقل من أربع سنوات. تابع كابتن جنتلمان.",
+     "en": "Your bonus: divide seventy-two by the interest rate; unpaid debt at twenty percent doubles in under four years. Follow Captain Gentleman."
+    }
+   ]
+  },
+  {
+   "id": "ZI3",
+   "source_clip": "/workspace/captain-gentleman-local-videos/videos_front/ZI3.mp4",
+   "topic_ar": "العرض والطلب",
+   "topic_en": "Supply and demand",
+   "title_ar": "لماذا يقفز السعر فجأة؟ العرض والطلب ببساطة | كابتن جنتلمان",
+   "title_en": "Why Do Prices Suddenly Jump? Supply & Demand | Captain Gentleman",
+   "sections": [
+    {
+     "sid": 1,
+     "role": "hook",
+     "camera": "punch_in",
+     "card": {
+      "type": "headline",
+      "ar": "السعر يقفز فجأة؟",
+      "en": "Price jumps suddenly?"
+     },
+     "ar": "لماذا يقفز سعر الشيء نفسه فجأة؟",
+     "en": "Why does the same thing suddenly cost more?"
+    },
+    {
+     "sid": 2,
+     "role": "tier1",
+     "camera": "drift_left",
+     "card": {
+      "type": "term",
+      "ar": "سعر التوازن",
+      "en": "Equilibrium price",
+      "sub_ar": "العرض = الطلب",
+      "sub_en": "Supply = Demand"
+     },
+     "ar": "معلومة سريعة: السعر يستقر حيث تتساوى الكمية المعروضة مع الكمية المطلوبة.",
+     "en": "Quick fact: price settles where the quantity supplied equals the quantity demanded."
+    },
+    {
+     "sid": 3,
+     "role": "build",
+     "camera": "push_in",
+     "card": {
+      "type": "stat",
+      "big": "طلب ↑ → سعر ↑",
+      "big_en": "Demand ↑ → Price ↑",
+      "ar": "العرض ثابت",
+      "en": "Supply fixed"
+     },
+     "ar": "إذا زاد الطلب وبقي العرض ثابتاً، يرتفع السعر.",
+     "en": "If demand rises while supply stays fixed, the price goes up."
+    },
+    {
+     "sid": 4,
+     "role": "tier2",
+     "camera": "slow_push_hero",
+     "card": {
+      "type": "takeaway",
+      "ar": "السعر = إشارة الندرة",
+      "en": "Price = a scarcity signal"
+     },
+     "ar": "الخلاصة الكبرى: السعر رسالة تخبرك أين توجد الندرة.",
+     "en": "The big takeaway: a price is a message telling you where scarcity is."
+    },
+    {
+     "sid": 5,
+     "role": "build",
+     "camera": "drift_right",
+     "card": {
+      "type": "stat",
+      "big": "عرض ↑ → سعر ↓",
+      "big_en": "Supply ↑ → Price ↓",
+      "ar": "الطلب أبطأ",
+      "en": "Demand slower"
+     },
+     "ar": "وإذا زاد العرض أسرع من الطلب، ينخفض السعر.",
+     "en": "And if supply grows faster than demand, the price falls."
+    },
+    {
+     "sid": 6,
+     "role": "build",
+     "camera": "push_in_tight",
+     "card": {
+      "type": "bars",
+      "values": [
+       200,
+       300
+      ],
+      "labels": [
+       "عادي|Normal",
+       "عطلة|Holiday"
+      ],
+      "ar": "سعر تذكرة مثال (€)",
+      "en": "Example ticket price (€)"
+     },
+     "ar": "لهذا ترتفع تذاكر الطيران في العطلات حين يسافر الجميع معاً.",
+     "en": "That's why flights cost more in holidays, when everyone travels at once."
+    },
+    {
+     "sid": 7,
+     "role": "tier3",
+     "camera": "pull_back_reveal",
+     "card": {
+      "type": "gift",
+      "big": "(300−200) ÷ 200 = 50%",
+      "ar": "علاوة الطلب",
+      "en": "Demand premium"
+     },
+     "ar": "وهديتك: احسب علاوة الطلب: السعر الموسمي ناقص العادي، مقسوماً على العادي؛ مئتان صارت ثلاثمئة تعني خمسين بالمئة. تابع كابتن جنتلمان.",
+     "en": "Your bonus: demand premium equals peak price minus normal price, divided by normal; two hundred to three hundred is fifty percent. Follow Captain Gentleman."
+    }
+   ]
+  },
+  {
+   "id": "ZI4",
+   "source_clip": "/workspace/captain-gentleman-local-videos/videos_front/ZI4.mp4",
+   "topic_ar": "تكلفة الفرصة البديلة",
+   "topic_en": "Opportunity cost",
+   "title_ar": "الثمن الخفي لكل قرار: تكلفة الفرصة البديلة | كابتن جنتلمان",
+   "title_en": "The Hidden Price of Every Choice: Opportunity Cost | Captain Gentleman",
+   "sections": [
+    {
+     "sid": 1,
+     "role": "hook",
+     "camera": "punch_in",
+     "card": {
+      "type": "headline",
+      "ar": "ثمن خفي لكل قرار",
+      "en": "Every choice has a hidden price"
+     },
+     "ar": "كل قرار تتخذه له ثمن خفي. ما هو؟",
+     "en": "Every choice you make has a hidden price. What is it?"
+    },
+    {
+     "sid": 2,
+     "role": "tier1",
+     "camera": "drift_left",
+     "card": {
+      "type": "term",
+      "ar": "تكلفة الفرصة البديلة",
+      "en": "Opportunity cost",
+      "sub_ar": "قيمة أفضل بديل متروك",
+      "sub_en": "Value of the best option forgone"
+     },
+     "ar": "معلومة سريعة: تكلفة الفرصة البديلة هي قيمة أفضل خيار تخلّيت عنه.",
+     "en": "Quick fact: opportunity cost is the value of the best option you gave up."
+    },
+    {
+     "sid": 3,
+     "role": "build",
+     "camera": "push_in",
+     "card": {
+      "type": "stat",
+      "big": "1h = خيار واحد",
+      "big_en": "1h = one choice",
+      "ar": "الوقت محدود",
+      "en": "Time is limited"
+     },
+     "ar": "ساعة تقضيها في شيء، هي ساعة لا تقضيها في غيره.",
+     "en": "An hour spent on one thing is an hour not spent on another."
+    },
+    {
+     "sid": 4,
+     "role": "tier2",
+     "camera": "slow_push_hero",
+     "card": {
+      "type": "takeaway",
+      "ar": "ماذا تخسر مقابله؟",
+      "en": "What do you give up?"
+     },
+     "ar": "الخلاصة الكبرى: السؤال الحقيقي ليس كم يكلف، بل ماذا تخسر مقابله.",
+     "en": "The big takeaway: the real question isn't what it costs, but what you give up for it."
+    },
+    {
+     "sid": 5,
+     "role": "build",
+     "camera": "drift_right",
+     "card": {
+      "type": "stat",
+      "big": "ميزانية = خيارات",
+      "big_en": "Budget = choices",
+      "ar": "الموارد محدودة",
+      "en": "Resources are limited"
+     },
+     "ar": "الحكومات والشركات تواجه المعادلة نفسها مع كل ميزانية.",
+     "en": "Governments and companies face the same equation with every budget."
+    },
+    {
+     "sid": 6,
+     "role": "build",
+     "camera": "push_in_tight",
+     "card": {
+      "type": "bars",
+      "values": [
+       60,
+       40
+      ],
+      "labels": [
+       "أ|A",
+       "ب|B"
+      ],
+      "ar": "توزيع ميزانية مثال (%)",
+      "en": "Example budget split (%)"
+     },
+     "ar": "فكل يورو يُنفق على مشروع، لا يُنفق على مشروع آخر.",
+     "en": "Every euro spent on one project isn't spent on another."
+    },
+    {
+     "sid": 7,
+     "role": "tier3",
+     "camera": "pull_back_reveal",
+     "card": {
+      "type": "gift",
+      "big": "2400 ÷ 160 = 15€",
+      "ar": "قيمة ساعتك",
+      "en": "Your hourly value"
+     },
+     "ar": "وهديتك: احسب قيمة ساعتك: دخلك الشهري الصافي على ساعات عملك؛ ألفان وأربعمئة على مئة وستين تساوي خمسة عشر يورو. تابع كابتن جنتلمان.",
+     "en": "Your bonus: your hourly value is monthly net income divided by hours worked; two thousand four hundred over one hundred sixty is fifteen euros. Follow Captain Gentleman."
+    }
+   ]
+  },
+  {
+   "id": "ZI5",
+   "source_clip": "/workspace/captain-gentleman-local-videos/videos_front/ZI5.mp4",
+   "topic_ar": "الميزة النسبية والتجارة",
+   "topic_en": "Comparative advantage and trade",
+   "title_ar": "لماذا تتاجر الدول؟ الميزة النسبية ببساطة | كابتن جنتلمان",
+   "title_en": "Why Do Nations Trade? Comparative Advantage | Captain Gentleman",
+   "sections": [
+    {
+     "sid": 1,
+     "role": "hook",
+     "camera": "punch_in",
+     "card": {
+      "type": "headline",
+      "ar": "لماذا تتاجر الدول؟",
+      "en": "Why do nations trade?"
+     },
+     "ar": "لماذا تتاجر الدول حتى لو صنعت كل شيء بنفسها؟",
+     "en": "Why do nations trade even if they could make everything?"
+    },
+    {
+     "sid": 2,
+     "role": "tier1",
+     "camera": "drift_left",
+     "card": {
+      "type": "stat",
+      "big": "1817",
+      "ar": "ديفيد ريكاردو",
+      "en": "David Ricardo"
+     },
+     "ar": "معلومة سريعة: فكرة الميزة النسبية صاغها الاقتصادي ديفيد ريكاردو عام ألف وثمانمئة وسبعة عشر.",
+     "en": "Quick fact: economist David Ricardo set out comparative advantage in eighteen seventeen."
+    },
+    {
+     "sid": 3,
+     "role": "build",
+     "camera": "push_in",
+     "card": {
+      "type": "term",
+      "ar": "الميزة النسبية",
+      "en": "Comparative advantage",
+      "sub_ar": "أقل تكلفة فرصة بديلة",
+      "sub_en": "Lowest opportunity cost"
+     },
+     "ar": "كل دولة تتخصص فيما تنتجه بأقل تكلفة فرصة بديلة.",
+     "en": "Each country specialises in what it produces at the lowest opportunity cost."
+    },
+    {
+     "sid": 4,
+     "role": "tier2",
+     "camera": "slow_push_hero",
+     "card": {
+      "type": "takeaway",
+      "ar": "تخصص + تبادل = ربح للطرفين",
+      "en": "Specialise + exchange = both gain"
+     },
+     "ar": "الخلاصة الكبرى: التجارة ليست غالباً ومغلوباً، بل تخصص وتبادل يربح منه الطرفان.",
+     "en": "The big takeaway: trade isn't winner versus loser, it's specialising and exchanging so both gain."
+    },
+    {
+     "sid": 5,
+     "role": "build",
+     "camera": "drift_right",
+     "card": {
+      "type": "bars",
+      "values": [
+       100,
+       130
+      ],
+      "labels": [
+       "دون تجارة|No trade",
+       "مع تجارة|Trade"
+      ],
+      "ar": "إجمالي إنتاج مثال",
+      "en": "Example total output"
+     },
+     "ar": "فيحصل الطرفان معاً على إنتاج أكبر مما لو عمل كل منهما وحده.",
+     "en": "Together they get more output than if each worked alone."
+    },
+    {
+     "sid": 6,
+     "role": "build",
+     "camera": "push_in_tight",
+     "card": {
+      "type": "stat",
+      "big": "⇄",
+      "ar": "تبادل",
+      "en": "Exchange"
+     },
+     "ar": "لهذا تعبر السفن البحار محمّلة بما تتقنه كل دولة.",
+     "en": "That's why ships cross the seas carrying what each country does best."
+    },
+    {
+     "sid": 7,
+     "role": "tier3",
+     "camera": "pull_back_reveal",
+     "card": {
+      "type": "gift",
+      "big": "10 ÷ 5 = 2",
+      "ar": "تكلفة البرميل بالقماش",
+      "en": "Cost of a barrel in cloth"
+     },
+     "ar": "وهديتك: لتعرف التكلفة الحقيقية، قارن ما تتخلى عنه: إن أنتجت الساعة عشرة أقمشة أو خمسة براميل، فالبرميل يكلف قماشتين. تابع كابتن جنتلمان.",
+     "en": "Your bonus: compare what you give up; if an hour makes ten cloths or five barrels, one barrel costs two cloths. Follow Captain Gentleman."
+    }
+   ]
+  },
+  {
+   "id": "ZO1",
+   "source_clip": "/workspace/captain-gentleman-local-videos/videos_front/ZO1.mp4",
+   "topic_ar": "الناتج المحلي الإجمالي",
+   "topic_en": "GDP",
+   "title_ar": "كيف نقيس اقتصاد دولة في رقم واحد؟ | كابتن جنتلمان",
+   "title_en": "How Do You Measure a Whole Economy in One Number? | Captain Gentleman",
+   "sections": [
+    {
+     "sid": 1,
+     "role": "hook",
+     "camera": "punch_in",
+     "card": {
+      "type": "headline",
+      "ar": "اقتصاد في رقم واحد؟",
+      "en": "An economy in one number?"
+     },
+     "ar": "كيف نقيس اقتصاد دولة كاملة في رقم واحد؟",
+     "en": "How do you measure a whole country's economy in one number?"
+    },
+    {
+     "sid": 2,
+     "role": "tier1",
+     "camera": "drift_left",
+     "card": {
+      "type": "term",
+      "ar": "الناتج المحلي الإجمالي",
+      "en": "GDP",
+      "sub_ar": "قيمة الإنتاج النهائي",
+      "sub_en": "Value of final output"
+     },
+     "ar": "معلومة سريعة: الناتج المحلي الإجمالي قيمة السلع والخدمات النهائية المنتجة داخل البلد خلال فترة.",
+     "en": "Quick fact: GDP is the value of final goods and services produced in a country over a period."
+    },
+    {
+     "sid": 3,
+     "role": "build",
+     "camera": "push_in",
+     "card": {
+      "type": "stat",
+      "big": "C + I + G + (X − M)",
+      "ar": "معادلة الإنفاق",
+      "en": "Expenditure formula"
+     },
+     "ar": "ويُحسب بجمع الاستهلاك والاستثمار والإنفاق الحكومي وصافي الصادرات.",
+     "en": "It adds consumption, investment, government spending and net exports."
+    },
+    {
+     "sid": 4,
+     "role": "tier2",
+     "camera": "slow_push_hero",
+     "card": {
+      "type": "takeaway",
+      "ar": "الحجم ≠ الرفاهية",
+      "en": "Size ≠ wellbeing"
+     },
+     "ar": "الخلاصة الكبرى: الناتج المحلي يقيس حجم الإنتاج، لا رفاهية كل فرد.",
+     "en": "The big takeaway: GDP measures output, not every person's wellbeing."
+    },
+    {
+     "sid": 5,
+     "role": "build",
+     "camera": "drift_right",
+     "card": {
+      "type": "stat",
+      "big": "GDP ÷ السكان",
+      "big_en": "GDP ÷ population",
+      "ar": "الناتج للفرد",
+      "en": "GDP per person"
+     },
+     "ar": "ولمقارنة الدول بعدل، يُقسم الناتج على عدد السكان.",
+     "en": "To compare countries fairly, divide GDP by population."
+    },
+    {
+     "sid": 6,
+     "role": "build",
+     "camera": "push_in_tight",
+     "card": {
+      "type": "bars",
+      "values": [
+       5,
+       3,
+       2
+      ],
+      "labels": [
+       "اسمي|Nominal",
+       "تضخم|Inflation",
+       "حقيقي|Real"
+      ],
+      "ar": "النمو % (مثال)",
+      "en": "Growth % (example)"
+     },
+     "ar": "والناتج الحقيقي يستبعد أثر التضخم ليقيس النمو الفعلي.",
+     "en": "Real GDP strips out inflation to measure actual growth."
+    },
+    {
+     "sid": 7,
+     "role": "tier3",
+     "camera": "pull_back_reveal",
+     "card": {
+      "type": "gift",
+      "big": "5% − 3% ≈ 2%",
+      "ar": "النمو الحقيقي",
+      "en": "Real growth"
+     },
+     "ar": "وهديتك: النمو الحقيقي يساوي تقريباً النمو الاسمي ناقص التضخم؛ خمسة ناقص ثلاثة تعني اثنين بالمئة. تابع كابتن جنتلمان.",
+     "en": "Your bonus: real growth is roughly nominal growth minus inflation; five minus three means two percent. Follow Captain Gentleman."
+    }
+   ]
+  },
+  {
+   "id": "ZO2",
+   "source_clip": "/workspace/captain-gentleman-local-videos/videos_front/ZO2.mp4",
+   "topic_ar": "البنوك المركزية وسعر الفائدة",
+   "topic_en": "Central banks and interest rates",
+   "title_ar": "من يحدد ثمن المال؟ البنك المركزي والفائدة | كابتن جنتلمان",
+   "title_en": "Who Sets the Price of Money? Central Banks | Captain Gentleman",
+   "sections": [
+    {
+     "sid": 1,
+     "role": "hook",
+     "camera": "punch_in",
+     "card": {
+      "type": "headline",
+      "ar": "من يحدد ثمن المال؟",
+      "en": "Who prices money?"
+     },
+     "ar": "من يحدد ثمن المال نفسه؟",
+     "en": "Who sets the price of money itself?"
+    },
+    {
+     "sid": 2,
+     "role": "tier1",
+     "camera": "drift_left",
+     "card": {
+      "type": "term",
+      "ar": "سعر الفائدة الأساسي",
+      "en": "Policy rate",
+      "sub_ar": "يحدده البنك المركزي",
+      "sub_en": "Set by the central bank"
+     },
+     "ar": "معلومة سريعة: البنك المركزي يحدد سعر الفائدة الأساسي في الاقتصاد.",
+     "en": "Quick fact: the central bank sets the economy's key interest rate."
+    },
+    {
+     "sid": 3,
+     "role": "build",
+     "camera": "push_in",
+     "card": {
+      "type": "stat",
+      "big": "فائدة ↑ → إنفاق ↓",
+      "big_en": "Rate ↑ → Spending ↓",
+      "ar": "تهدئة التضخم",
+      "en": "Cooling inflation"
+     },
+     "ar": "رفع الفائدة يجعل الاقتراض أغلى، فيتباطأ الإنفاق وتهدأ الأسعار.",
+     "en": "Raising rates makes borrowing dearer, so spending slows and prices cool."
+    },
+    {
+     "sid": 4,
+     "role": "tier2",
+     "camera": "slow_push_hero",
+     "card": {
+      "type": "takeaway",
+      "ar": "الفائدة = ثمن المال",
+      "en": "Interest = price of money"
+     },
+     "ar": "الخلاصة الكبرى: سعر الفائدة هو ثمن المال، وكل تغيير فيه يصل إلى جيبك.",
+     "en": "The big takeaway: the interest rate is the price of money, and every change reaches your pocket."
+    },
+    {
+     "sid": 5,
+     "role": "build",
+     "camera": "drift_right",
+     "card": {
+      "type": "stat",
+      "big": "فائدة ↓ → إنفاق ↑",
+      "big_en": "Rate ↓ → Spending ↑",
+      "ar": "تنشيط الاقتصاد",
+      "en": "Stimulating the economy"
+     },
+     "ar": "وخفض الفائدة يجعل الاقتراض أرخص، فينشط الإنفاق والاستثمار.",
+     "en": "Cutting rates makes borrowing cheaper, so spending and investment pick up."
+    },
+    {
+     "sid": 6,
+     "role": "build",
+     "camera": "push_in_tight",
+     "card": {
+      "type": "bars",
+      "values": [
+       4,
+       3,
+       1
+      ],
+      "labels": [
+       "اسمي|Nominal",
+       "تضخم|Inflation",
+       "حقيقي|Real"
+      ],
+      "ar": "الفائدة % (مثال)",
+      "en": "Interest % (example)"
+     },
+     "ar": "لكن ما يهم المدّخر ليس الرقم المعلن وحده، بل ما يتبقى بعد التضخم.",
+     "en": "But what matters to a saver isn't the headline rate alone, it's what's left after inflation."
+    },
+    {
+     "sid": 7,
+     "role": "tier3",
+     "camera": "pull_back_reveal",
+     "card": {
+      "type": "gift",
+      "big": "4% − 3% = 1%",
+      "ar": "الفائدة الحقيقية",
+      "en": "Real interest rate"
+     },
+     "ar": "وهديتك: الفائدة الحقيقية تساوي الاسمية ناقص التضخم؛ أربعة بالمئة مع تضخم ثلاثة تعني واحداً فقط. تابع كابتن جنتلمان.",
+     "en": "Your bonus: real interest equals nominal minus inflation; four percent with three percent inflation is just one. Follow Captain Gentleman."
+    }
+   ]
+  },
+  {
+   "id": "ZO3",
+   "source_clip": "/workspace/captain-gentleman-local-videos/videos_front/ZO3.mp4",
+   "topic_ar": "البطالة",
+   "topic_en": "Unemployment",
+   "title_ar": "هل يمكن أن تكون البطالة صفراً؟ | كابتن جنتلمان",
+   "title_en": "Can Unemployment Ever Be Zero? | Captain Gentleman",
+   "sections": [
+    {
+     "sid": 1,
+     "role": "hook",
+     "camera": "punch_in",
+     "card": {
+      "type": "headline",
+      "ar": "بطالة صفر؟",
+      "en": "Zero unemployment?"
+     },
+     "ar": "هل يمكن أن تصل البطالة إلى صفر؟",
+     "en": "Can unemployment ever hit zero?"
+    },
+    {
+     "sid": 2,
+     "role": "tier1",
+     "camera": "drift_left",
+     "card": {
+      "type": "term",
+      "ar": "العاطل",
+      "en": "Unemployed",
+      "sub_ar": "يبحث عن عمل ولا يجده",
+      "sub_en": "Seeking work, not finding it"
+     },
+     "ar": "معلومة سريعة: العاطل في الإحصاء هو من يبحث عن عمل ولا يجده، لا كل من لا يعمل.",
+     "en": "Quick fact: officially unemployed means looking for work and not finding it, not everyone without a job."
+    },
+    {
+     "sid": 3,
+     "role": "build",
+     "camera": "push_in",
+     "card": {
+      "type": "stat",
+      "big": "⇄ وظائف",
+      "big_en": "⇄ Jobs",
+      "ar": "بطالة احتكاكية",
+      "en": "Frictional unemployment"
+     },
+     "ar": "حتى في الاقتصاد القوي، يتنقل الناس بين الوظائف؛ وهذه بطالة احتكاكية.",
+     "en": "Even in a strong economy, people move between jobs; that's frictional unemployment."
+    },
+    {
+     "sid": 4,
+     "role": "tier2",
+     "camera": "slow_push_hero",
+     "card": {
+      "type": "takeaway",
+      "ar": "النوع والمدة أهم من الصفر",
+      "en": "Type and length matter"
+     },
+     "ar": "الخلاصة الكبرى: البطالة لا تصل إلى الصفر، والسؤال الحقيقي هو نوعها ومدتها.",
+     "en": "The big takeaway: unemployment never reaches zero; the real question is its type and length."
+    },
+    {
+     "sid": 5,
+     "role": "build",
+     "camera": "drift_right",
+     "card": {
+      "type": "stat",
+      "big": "مهارات ≠ وظائف",
+      "big_en": "Skills ≠ Jobs",
+      "ar": "بطالة هيكلية",
+      "en": "Structural unemployment"
+     },
+     "ar": "وحين يتغير الطلب على المهارات، تظهر بطالة هيكلية أطول.",
+     "en": "When demand for skills shifts, longer structural unemployment appears."
+    },
+    {
+     "sid": 6,
+     "role": "build",
+     "camera": "push_in_tight",
+     "card": {
+      "type": "bars",
+      "values": [
+       4,
+       8
+      ],
+      "labels": [
+       "توسع|Expansion",
+       "ركود|Recession"
+      ],
+      "ar": "معدل بطالة مثال (%)",
+      "en": "Example unemployment rate (%)"
+     },
+     "ar": "وفي الركود تقل الوظائف كلها، فترتفع البطالة الدورية.",
+     "en": "In a recession jobs shrink everywhere, so cyclical unemployment rises."
+    },
+    {
+     "sid": 7,
+     "role": "tier3",
+     "camera": "pull_back_reveal",
+     "card": {
+      "type": "gift",
+      "big": "5M ÷ 100M × 100 = 5%",
+      "ar": "معدل البطالة",
+      "en": "Unemployment rate"
+     },
+     "ar": "وهديتك: احسب المعدل بنفسك: العاطلون على القوة العاملة ضرب مئة؛ خمسة ملايين من مئة مليون تساوي خمسة بالمئة. تابع كابتن جنتلمان.",
+     "en": "Your bonus: rate equals unemployed over labour force times one hundred; five million of one hundred million is five percent. Follow Captain Gentleman."
+    }
+   ]
+  },
+  {
+   "id": "ZO4",
+   "source_clip": "/workspace/captain-gentleman-local-videos/videos_front/ZO4.mp4",
+   "topic_ar": "العجز والدين العام",
+   "topic_en": "Deficit and public debt",
+   "title_ar": "كيف تقترض دولة كاملة؟ العجز والدين العام | كابتن جنتلمان",
+   "title_en": "How Does a Whole Country Borrow? Deficit vs Debt | Captain Gentleman",
+   "sections": [
+    {
+     "sid": 1,
+     "role": "hook",
+     "camera": "punch_in",
+     "card": {
+      "type": "headline",
+      "ar": "دولة تقترض؟",
+      "en": "A country borrows?"
+     },
+     "ar": "كيف تقترض دولة كاملة؟ ومن يقرضها؟",
+     "en": "How does a whole country borrow, and who lends to it?"
+    },
+    {
+     "sid": 2,
+     "role": "tier1",
+     "camera": "drift_left",
+     "card": {
+      "type": "term",
+      "ar": "العجز",
+      "en": "Deficit",
+      "sub_ar": "إنفاق − إيرادات (سنوياً)",
+      "sub_en": "Spending − revenue (yearly)"
+     },
+     "ar": "معلومة سريعة: العجز هو الفارق السنوي بين إنفاق الحكومة وإيراداتها.",
+     "en": "Quick fact: the deficit is the yearly gap between government spending and revenue."
+    },
+    {
+     "sid": 3,
+     "role": "build",
+     "camera": "push_in",
+     "card": {
+      "type": "stat",
+      "big": "سندات",
+      "big_en": "Bonds",
+      "ar": "أداة الاقتراض",
+      "en": "The borrowing tool"
+     },
+     "ar": "وتموّله الدولة غالباً ببيع سندات لمستثمرين وبنوك وصناديق.",
+     "en": "States usually fund it by selling bonds to investors, banks and funds."
+    },
+    {
+     "sid": 4,
+     "role": "tier2",
+     "camera": "slow_push_hero",
+     "card": {
+      "type": "takeaway",
+      "ar": "العجز تدفق · الدين رصيد",
+      "en": "Deficit = flow · Debt = stock"
+     },
+     "ar": "الخلاصة الكبرى: العجز تدفق سنوي، والدين رصيد متراكم من عجوزات السنين.",
+     "en": "The big takeaway: the deficit is a yearly flow; debt is the stock built from years of deficits."
+    },
+    {
+     "sid": 5,
+     "role": "build",
+     "camera": "drift_right",
+     "card": {
+      "type": "bars",
+      "values": [
+       100,
+       104,
+       107,
+       109
+      ],
+      "labels": [
+       "1",
+       "2",
+       "3",
+       "4"
+      ],
+      "ar": "دين مثال مع عجز يتقلص",
+      "en": "Example debt with a shrinking deficit"
+     },
+     "ar": "لذلك يمكن أن ينخفض العجز بينما يستمر الدين في الارتفاع.",
+     "en": "So the deficit can shrink while debt keeps rising."
+    },
+    {
+     "sid": 6,
+     "role": "build",
+     "camera": "push_in_tight",
+     "card": {
+      "type": "stat",
+      "big": "الدين ÷ الناتج",
+      "big_en": "Debt ÷ GDP",
+      "ar": "المقياس الأدق",
+      "en": "The fairer measure"
+     },
+     "ar": "ويُقاس الدين نسبةً إلى الناتج، لأن حجم الاقتصاد يحدد القدرة على السداد.",
+     "en": "Debt is measured against GDP, because the economy's size sets the ability to repay."
+    },
+    {
+     "sid": 7,
+     "role": "tier3",
+     "camera": "pull_back_reveal",
+     "card": {
+      "type": "gift",
+      "big": "1.5T ÷ 3T = 50%",
+      "ar": "نسبة الدين إلى الناتج",
+      "en": "Debt-to-GDP ratio"
+     },
+     "ar": "وهديتك: اقسم الدين على الناتج؛ دين بتريليون ونصف مع ناتج بثلاثة تريليونات يعني خمسين بالمئة. تابع كابتن جنتلمان.",
+     "en": "Your bonus: divide debt by GDP; one and a half trillion over three trillion means fifty percent. Follow Captain Gentleman."
+    }
+   ]
+  },
+  {
+   "id": "ZO5",
+   "source_clip": "/workspace/captain-gentleman-local-videos/videos_front/ZO5.mp4",
+   "topic_ar": "وظائف المال",
+   "topic_en": "What money does",
+   "title_ar": "لماذا يقبل الجميع ورقة المال؟ | كابتن جنتلمان",
+   "title_en": "Why Does Everyone Accept Paper Money? | Captain Gentleman",
+   "sections": [
+    {
+     "sid": 1,
+     "role": "hook",
+     "camera": "punch_in",
+     "card": {
+      "type": "headline",
+      "ar": "ورقة بلا قيمة؟",
+      "en": "Worthless paper?"
+     },
+     "ar": "لماذا يقبل الجميع ورقة لا قيمة لها في ذاتها؟",
+     "en": "Why does everyone accept paper with no value in itself?"
+    },
+    {
+     "sid": 2,
+     "role": "tier1",
+     "camera": "drift_left",
+     "card": {
+      "type": "term",
+      "ar": "3 وظائف للمال",
+      "en": "Money's 3 jobs",
+      "sub_ar": "تبادل · مقياس · مخزن",
+      "sub_en": "Exchange · Account · Store"
+     },
+     "ar": "معلومة سريعة: للمال ثلاث وظائف: وسيط للتبادل، ومقياس للقيمة، ومخزن لها.",
+     "en": "Quick fact: money does three jobs: medium of exchange, unit of account, store of value."
+    },
+    {
+     "sid": 3,
+     "role": "build",
+     "camera": "push_in",
+     "card": {
+      "type": "stat",
+      "big": "⇄ مقايضة",
+      "big_en": "⇄ Barter",
+      "ar": "توافق الرغبات",
+      "en": "Double coincidence of wants"
+     },
+     "ar": "قبل المال، كانت المقايضة تحتاج أن يريد كل طرف ما يملكه الآخر بالضبط.",
+     "en": "Before money, barter needed each side to want exactly what the other had."
+    },
+    {
+     "sid": 4,
+     "role": "tier2",
+     "camera": "slow_push_hero",
+     "card": {
+      "type": "takeaway",
+      "ar": "المال = ثقة",
+      "en": "Money = trust"
+     },
+     "ar": "الخلاصة الكبرى: المال اتفاق على الثقة، وحين تهتز الثقة تهتز قيمته.",
+     "en": "The big takeaway: money is an agreement built on trust; shake the trust and its value shakes."
+    },
+    {
+     "sid": 5,
+     "role": "build",
+     "camera": "drift_right",
+     "card": {
+      "type": "stat",
+      "big": "استقرار الأسعار",
+      "big_en": "Price stability",
+      "ar": "حماية المخزن",
+      "en": "Protecting the store"
+     },
+     "ar": "ولهذا يحرس البنك المركزي استقرار الأسعار ليحفظ وظيفة المال كمخزن للقيمة.",
+     "en": "That's why central banks guard price stability, to protect money as a store of value."
+    },
+    {
+     "sid": 6,
+     "role": "build",
+     "camera": "push_in_tight",
+     "card": {
+      "type": "bars",
+      "values": [
+       2,
+       4
+      ],
+      "labels": [
+       "الراتب|Pay",
+       "الأسعار|Prices"
+      ],
+      "ar": "الزيادة السنوية % (مثال)",
+      "en": "Yearly rise % (example)"
+     },
+     "ar": "فإذا ارتفعت الأسعار أسرع من الدخل، فقد المال جزءاً من قدرته الشرائية.",
+     "en": "If prices rise faster than income, money loses part of its buying power."
+    },
+    {
+     "sid": 7,
+     "role": "tier3",
+     "camera": "pull_back_reveal",
+     "card": {
+      "type": "gift",
+      "big": "2% − 4% ≈ −2%",
+      "ar": "اختبار الراتب مقابل التضخم",
+      "en": "Pay-vs-inflation check"
+     },
+     "ar": "وهديتك: قارن زيادة راتبك بالتضخم الرسمي؛ زيادة اثنين بالمئة مع تضخم أربعة تعني خسارة نحو اثنين بالمئة من قدرتك الشرائية. تابع كابتن جنتلمان.",
+     "en": "Your bonus: compare your pay rise with official inflation; two percent with four percent inflation means losing about two percent of buying power. Follow Captain Gentleman."
+    }
+   ]
+  }
+ ],
+ "voice_standard_v2": {
+  "status": "LOCKED v3 (2026-12-12): Omar approved sample #1 style 'fusha_human_paced' for all future Captain Gentleman AR & EN videos. Renderer integration (pipeline/audio.py) still pending private re-render + Omar approval.",
+  "engine": "Microsoft Edge Neural TTS via edge-tts",
+  "voices": {
+   "ar": "ar-SA-HamedNeural",
+   "en": "en-GB-ThomasNeural (adult male)"
+  },
+  "module": "/workspace/captain-gentleman-final/voice-samples/human_tts_standard.py",
+  "delivery": "one edge-tts call per short spoken clause; AR fully diacritized Fusha; NEVER sukun on ta marbuta ة at a pause (sukun on ة makes Hamed release an open t, e.g. إضافية -> iDafiyyat; plain ة = soft iDafiyyah), auto-stripped by normalize_ta_marbuta(); clause pause 280-360 ms, sentence pause 500-600 ms; ultra-subtle unvoiced airy breath 140-170 ms at -29..-32 dB rel. speech before each clause; NO sigh",
+  "mastering": "highpass 75, chest warmth +2.5 dB @180 Hz, 350 Hz -1 dB, presence +2.5 dB @3.1 kHz, 9.5 kHz +0.6 dB, broadcast compression (3:1 + 4:1), -14.0 LUFS, true peak <= -1.5 dBFS, 44.1 kHz 192 kbps mono MP3",
+  "zi1_samples": {
+   "ar": "/workspace/captain-gentleman-final/voice-samples/ZI1_hamed_v2_human.mp3",
+   "en": "/workspace/captain-gentleman-final/voice-samples/ZI1_en_male_v2_human.mp3"
+  },
+  "approved_style": "fusha_human_paced",
+  "sigh": false,
+  "no_aa_filler": true,
+  "v3_samples": {
+   "locked_standard": "/workspace/captain-gentleman-final/voice-samples/fusha_standard_v3_locked.mp3",
+   "compound_interest": "/workspace/captain-gentleman-final/voice-samples/compound_interest_fusha_v3_fixed.mp3"
+  }
+ }
+}

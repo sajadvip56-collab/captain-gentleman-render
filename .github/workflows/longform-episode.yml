@@ -1,0 +1,323 @@
+name: Long-form episode - Charon voice, render, QA (never uploads)
+
+# Runs one long-form episode (EP02..EP07) end to end on GitHub, so production does not depend on any agent's machine.
+#   stage = tts  : Gemini TTS, voice Charon, Arabic read from ar_tts (full tashkeel). 8 requests (4 per language) + a listening sample.
+#   stage = full : tts + plates + render AR and EN in parallel + camera-realism + audio mix + mux + QA + metadata + verification pack.
+# Finished files go to the GitHub Release "<episode>-assets". This repo never uploads to YouTube (that happens from the private channel repo).
+# Free Gemini tier = 10 TTS requests/day per model: if the daily quota stops the voice step, finished groups are cached; re-run tomorrow.
+
+on:
+  workflow_dispatch:
+    inputs:
+      episode:
+        description: "Episode id, e.g. EP02 (needs longform/ep02_script.json)"
+        required: true
+        default: "EP02"
+      stage:
+        description: "sample = first ~4 min AR+EN only (2 requests) | tts = full voice + sample | full = voice + render + QA"
+        type: choice
+        options: [sample, tts, full]
+        default: tts
+      tts_model:
+        description: "Gemini TTS model (voice is always Charon)"
+        required: true
+        default: "gemini-2.5-flash-preview-tts"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: longform-${{ inputs.episode }}
+  cancel-in-progress: false
+
+env:
+  EP: ${{ inputs.episode }}
+  GEMINI_TTS_MODEL: ${{ inputs.tts_model }}
+  U2NET_HOME: /home/runner/.u2net
+  PIP_DISABLE_PIP_VERSION_CHECK: "1"
+
+jobs:
+  tts:
+    name: Voice (Gemini Charon)
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    outputs:
+      key: ${{ steps.k.outputs.key }}
+      day: ${{ steps.k.outputs.day }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Episode checks + cache key
+        id: k
+        run: |
+          set -euo pipefail
+          [[ "$EP" =~ ^EP0[1-9]$ ]] || { echo "::error::episode must look like EP02"; exit 1; }
+          EPL=$(echo "$EP" | tr 'A-Z' 'a-z')
+          test -f "longform/${EPL}_script.json" || { echo "::error::longform/${EPL}_script.json is missing - write the script first"; exit 1; }
+          DAY=$(python3 -c "import json;print(next(e['rotation_day'] for e in json.load(open('longform/week1_longform_queue.json'))['episodes'] if e['id']=='$EP'))")
+          H=$(cat "longform/${EPL}_script.json" longform/gemini_tts.py | sha256sum | cut -c1-16)
+          echo "key=tts-$EP-$GEMINI_TTS_MODEL-$H" >> "$GITHUB_OUTPUT"
+          echo "day=$DAY" >> "$GITHUB_OUTPUT"
+          echo "episode $EP, rotation day $DAY, cache key tts-$EP-$GEMINI_TTS_MODEL-$H"
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+
+      - name: Install tools
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          pip install -q numpy==2.5.5 scipy==1.18.1
+
+      - name: Workspace layout
+        run: bash ci/lf_layout.sh
+
+      - name: Restore finished voice groups
+        uses: actions/cache/restore@v4
+        with:
+          path: longform/work/${{ inputs.episode }}/tts_groups
+          key: ${{ steps.k.outputs.key }}
+          restore-keys: |
+            ${{ steps.k.outputs.key }}-
+            tts-${{ inputs.episode }}-${{ inputs.tts_model }}-
+
+      - name: Gemini TTS - Charon
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: |
+          set -o pipefail
+          if [ "${{ inputs.stage }}" = "sample" ]; then OPT=--sample; else OPT=; fi
+          python longform/gemini_tts.py "$EP" $OPT | tee tts_out.json
+
+      - name: Save voice groups (also after a quota stop)
+        if: always()
+        uses: actions/cache/save@v4
+        with:
+          path: longform/work/${{ inputs.episode }}/tts_groups
+          key: ${{ steps.k.outputs.key }}-${{ github.run_id }}-${{ github.run_attempt }}
+
+      - name: Listening sample (first ~3.5 min, AR and EN)
+        run: |
+          set -euo pipefail
+          G=longform/work/$EP/tts_groups; mkdir -p sample
+          ffmpeg -v error -y -i $G/ar_g0.wav -ac 1 -b:a 96k sample/${EP}_AR_sample_charon.mp3
+          ffmpeg -v error -y -i $G/en_g0.wav -ac 1 -b:a 96k sample/${EP}_EN_sample_charon.mp3
+          python3 - <<'PY' >> "$GITHUB_STEP_SUMMARY"
+          import json, os
+          d = json.loads(open("tts_out.json").read().strip().splitlines()[-1])
+          ep = os.environ["EP"]
+          kind = "sample (first chapter group)" if d.get("sample") else "voice ready"
+          print(f"### {ep} {kind} (Gemini {os.environ['GEMINI_TTS_MODEL']}, voice Charon)")
+          print(f"- Arabic: **{d['speech_min'].get('ar')} min**, English: **{d['speech_min'].get('en')} min**" + ("" if d.get("sample") else " (target 13-16 min with pauses)"))
+          for g in d["groups"]:
+              print(f"- {g['lang']} group {g['g']}: {g['segs']} segments, {g['dur_s']} s" + (f", {g['pauses']} pauses" if "pauses" in g else ""))
+          print("- Listening sample: artifact **voice-sample** below")
+          PY
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: voice-sample-${{ inputs.episode }}
+          path: sample/
+          retention-days: 7
+
+  plates:
+    name: Plates (day lighting)
+    if: inputs.stage == 'full'
+    needs: tts
+    runs-on: ubuntu-latest
+    timeout-minutes: 240
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - name: Install tools
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          pip install -q numpy==2.5.5 scipy==1.18.1 pillow==13.0.0 "rembg[cpu]==2.0.92" onnxruntime==1.32.0
+      - name: Workspace layout
+        run: bash ci/lf_layout.sh
+      - name: Restore plates
+        id: pc
+        uses: actions/cache/restore@v4
+        with:
+          path: |
+            longform/work/plates
+            longform/work/plates_day${{ needs.tts.outputs.day }}
+            remotion-zi1/public/lf
+            /home/runner/.u2net
+          key: lf-plates-v1-day${{ needs.tts.outputs.day }}
+          restore-keys: |
+            lf-plates-v1-
+      - name: Build plates
+        if: steps.pc.outputs.cache-hit != 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          DAY=${{ needs.tts.outputs.day }}
+          gh release download pipeline-assets-v1 -D /workspace/captain-gentleman-local-videos/videos_front --pattern '*.mp4' --clobber
+          ls /workspace/captain-gentleman-local-videos/videos_front
+          python longform/build_plates.py                       # day 1: rembg masks + plates (reused by every other day)
+          if [ "$DAY" != "1" ]; then python longform/build_plates.py --day "$DAY"; fi
+          bash longform/make_public_plates.sh --day "$DAY" ZI1 ZI2 ZI3 ZI4 ZI5 ZO1 ZO2 ZO3 ZO4 ZO5
+          test -f remotion-zi1/public/lf/xray_ZI1.mp4
+      - name: Save plates
+        if: steps.pc.outputs.cache-hit != 'true'
+        uses: actions/cache/save@v4
+        with:
+          path: |
+            longform/work/plates
+            longform/work/plates_day${{ needs.tts.outputs.day }}
+            remotion-zi1/public/lf
+            /home/runner/.u2net
+          key: lf-plates-v1-day${{ needs.tts.outputs.day }}
+
+  render:
+    name: Render ${{ matrix.lang }}
+    needs: [tts, plates]
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    strategy:
+      fail-fast: false
+      matrix:
+        lang: [ar, en]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: npm
+          cache-dependency-path: remotion-zi1/package-lock.json
+      - name: Install tools
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-dejavu-core fonts-noto-core
+          pip install -q numpy==2.5.5 scipy==1.18.1 pillow==13.0.0
+          cd remotion-zi1 && npm ci --no-audit --no-fund
+      - name: Workspace layout
+        run: bash ci/lf_layout.sh
+      - name: Restore voice groups
+        uses: actions/cache/restore@v4
+        with:
+          path: longform/work/${{ inputs.episode }}/tts_groups
+          key: ${{ needs.tts.outputs.key }}
+          restore-keys: |
+            ${{ needs.tts.outputs.key }}-
+          fail-on-cache-miss: true
+      - name: Restore plates
+        uses: actions/cache/restore@v4
+        with:
+          path: |
+            longform/work/plates
+            longform/work/plates_day${{ needs.tts.outputs.day }}
+            remotion-zi1/public/lf
+            /home/runner/.u2net
+          key: lf-plates-v1-day${{ needs.tts.outputs.day }}
+          fail-on-cache-miss: true
+      - name: Remotion browser cache
+        uses: actions/cache@v4
+        with:
+          path: remotion-zi1/node_modules/.remotion
+          key: remotion-browser-v1-${{ hashFiles('remotion-zi1/package-lock.json') }}
+      - name: Split voice into segments (offline, no API call)
+        run: python longform/gemini_tts.py "$EP" --offline
+      - name: Render + camera-realism (${{ matrix.lang }})
+        env:
+          LF_CONCURRENCY: "2"
+          LF_THREADS: "2"
+        run: python longform/lf_produce.py "$EP" --day ${{ needs.tts.outputs.day }} --only-lang ${{ matrix.lang }}
+      - name: Store render in release ${{ inputs.episode }}-work
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          R=$(echo "$EP" | tr 'A-Z' 'a-z')-work
+          gh release view "$R" >/dev/null 2>&1 || gh release create "$R" --prerelease --title "$EP work files (renders before mux)" --notes "Intermediate renders for $EP. Not for publishing." || true
+          gh release upload "$R" "longform/work/$EP/video_${{ matrix.lang }}_real.mp4" --clobber
+
+  finish:
+    name: Audio, mux, QA, metadata
+    needs: [tts, render]
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - name: Install tools
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-dejavu-core fonts-noto-core zip
+          pip install -q numpy==2.5.5 scipy==1.18.1 pillow==13.0.0
+      - name: Workspace layout
+        run: bash ci/lf_layout.sh
+      - name: Restore voice groups
+        uses: actions/cache/restore@v4
+        with:
+          path: longform/work/${{ inputs.episode }}/tts_groups
+          key: ${{ needs.tts.outputs.key }}
+          restore-keys: |
+            ${{ needs.tts.outputs.key }}-
+          fail-on-cache-miss: true
+      - name: Split voice + fetch renders
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          python longform/gemini_tts.py "$EP" --offline
+          R=$(echo "$EP" | tr 'A-Z' 'a-z')-work
+          gh release download "$R" -D "longform/work/$EP" --pattern 'video_*_real.mp4' --clobber
+          ls -la "longform/work/$EP"
+      - name: Audio mix, mux, QA
+        env:
+          LF_THREADS: "2"
+        run: python longform/lf_produce.py "$EP" --day ${{ needs.tts.outputs.day }} --finish
+      - name: Metadata, verification pack, readable script
+        run: |
+          set -euo pipefail
+          python longform/lf_metadata.py "$EP"
+          python longform/lf_verify_pack.py "$EP"
+          python longform/make_script_md.py "$EP"
+      - name: Publish files to release ${{ inputs.episode }}-assets
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          F=/workspace/captain-gentleman-final; R=$(echo "$EP" | tr 'A-Z' 'a-z')-assets
+          (cd $F/qa && zip -qr "$GITHUB_WORKSPACE/${EP}_qa.zip" "$EP")
+          gh release view "$R" >/dev/null 2>&1 || gh release create "$R" --title "$EP long-form (unlisted drafts only)" --notes "Final AR/EN renders, metadata and QA for $EP. Nothing here is published publicly." || true
+          gh release upload "$R" $F/${EP}_longform_AR.mp4 $F/${EP}_longform_EN.mp4 $F/${EP}_longform_metadata.json "$GITHUB_WORKSPACE/${EP}_qa.zip" --clobber
+      - name: Keep text outputs in the repo
+        run: |
+          set -euo pipefail
+          F=/workspace/captain-gentleman-final; EPL=$(echo "$EP" | tr 'A-Z' 'a-z')
+          mkdir -p final-metadata/qa/$EP
+          cp $F/${EP}_longform_* final-metadata/ 2>/dev/null || true
+          rm -f final-metadata/${EP}_longform_AR.mp4 final-metadata/${EP}_longform_EN.mp4
+          cp $F/qa/$EP/qa_report.json final-metadata/qa/$EP/
+          git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add final-metadata/ "longform/${EPL}_script.md" "longform/work/$EP/timeline.json" "longform/work/$EP/props_ar.json" "longform/work/$EP/props_en.json" "longform/work/$EP/stems.json" "longform/work/$EP/tts_report.json"
+          git commit -m "chore($EP): long-form render outputs (metadata, QA report, timeline) [skip ci]" || exit 0
+          for i in 1 2 3; do git pull --rebase -q && git push -q && break || sleep 5; done
+      - name: Summary
+        run: |
+          python3 - <<'PY' >> "$GITHUB_STEP_SUMMARY"
+          import json, os
+          ep = os.environ["EP"]; q = json.load(open(f"/workspace/captain-gentleman-final/qa/{ep}/qa_report.json"))
+          print(f"### {ep} rendered - auto QA: {'PASS' if q['auto_pass'] else 'FAIL'}")
+          print(f"- Duration: {q['duration_min']} min (13-16 required: {q['duration_13_16_min']})")
+          for f, v in q["files"].items():
+              print(f"- {f}: {v['I_LUFS']} LUFS, TP {v['TP_dBTP']} dBTP, checks {'ok' if all(v['checks'].values()) else v['checks']}")
+          print(f"- Files: release **{ep.lower()}-assets** (AR/EN mp4, metadata, QA PNGs zip)")
+          print("- Next: look at the QA PNGs; the unlisted upload runs from the private channel repo after review.")
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: qa-${{ inputs.episode }}
+          path: /workspace/captain-gentleman-final/qa/${{ inputs.episode }}/
+          retention-days: 7

@@ -1,0 +1,1191 @@
+{
+ "id": "EP02",
+ "day": "2026-12-13",
+ "title_ar": "الفائدة المركبة: السلاح الصامت الذي يصنع الثروات أو يبتلع الديون",
+ "title_en": "Compound Interest: The Silent Force Building Wealth or Crushing Debt",
+ "voices": {
+  "ar": "Gemini TTS · Charon",
+  "en": "Gemini TTS · Charon"
+ },
+ "voice_status": {
+  "ar": "Gemini TTS, prebuilt voice Charon (official standard since 2026-12-13, Omar). Reads ar_tts: full-tashkeel Fusha, never sukun on ة, name كَابْتِن جِنتِل مَان; no sigh, no breath",
+  "en": "Gemini TTS, prebuilt voice Charon (adult male narrator)"
+ },
+ "chapters": [
+  [
+   1,
+   "الفائدة على الفائدة",
+   "Interest on interest"
+  ],
+  [
+   2,
+   "معادلة النمو",
+   "The growth formula"
+  ],
+  [
+   3,
+   "الزمن أقوى من المبلغ",
+   "Time beats amount"
+  ],
+  [
+   4,
+   "الجانب المظلم: البطاقات والقروض",
+   "The dark side: cards & loans"
+  ],
+  [
+   5,
+   "APR مقابل APY",
+   "APR vs APY"
+  ],
+  [
+   6,
+   "الفائدة المركبة ضد التضخم",
+   "Compounding vs inflation"
+  ],
+  [
+   7,
+   "أخطاء شائعة في الحساب",
+   "Common math mistakes"
+  ]
+ ],
+ "disclaimer_ar": "محتوى تعليمي — ليس نصيحة مالية · يحتوي مشاهد وصوت مولّدة بالذكاء الاصطناعي",
+ "disclaimer_en": "Educational — not financial advice · Contains AI-generated visuals & voice",
+ "sources": [
+  "Compound interest A = P(1 + r/n)^(nt); every example computed exactly, then rounded in narration",
+  "Federal Reserve G.19 Consumer Credit: commercial bank credit card plans, accounts assessed interest, 2026 Q3 = 22.36% APR",
+  "CFPB: a typical two-week payday loan with a $15 per $100 fee equals an APR of almost 400%",
+  "Truth in Lending Act / Regulation Z (APR disclosure on credit); Truth in Savings Act / Regulation DD (APY disclosure on deposits)",
+  "Card example: $5,000 at 24% APR; minimum payment = interest + 1% of balance (floor $25) -> 234 months, $8,887 interest; fixed $150 -> 56 months, $3,322; $250 -> 26 months, $1,449; $500 -> 12 months, $635",
+  "Sami vs Karim: $200/month at 7% compounded monthly; ages 25-35 then idle -> $280,968 at 65; ages 35-65 -> $243,994",
+  "Real return (Fisher relation): (1 + i) / (1 + inflation) - 1",
+  "The 'eighth wonder of the world' line is commonly attributed to Einstein without any documented source"
+ ],
+ "segments": [
+  {
+   "sid": 0,
+   "id": "hook",
+   "chapter": 0,
+   "scene": "char",
+   "clip": "ZI1",
+   "camera": "punch_in",
+   "card": {
+    "type": "headline",
+    "ar": "معادلة تبني… أو تبتلع",
+    "en": "One formula: build or crush"
+   },
+   "ar": "معادلة واحدة: تبني ثروتك، أو تبتلع راتبك!",
+   "en": "One formula: it builds your wealth, or swallows your salary.",
+   "ar_tts": "مُعَادَلَةٌ وَاحِدَةٌ: تَبْنِي ثَرْوَتَكَ، أَوْ تَبْتَلِعُ رَاتِبَكَ!"
+  },
+  {
+   "sid": 1,
+   "id": "fact",
+   "chapter": 0,
+   "scene": "char",
+   "clip": "ZI1",
+   "camera": "drift_left",
+   "card": {
+    "type": "stat",
+    "big": "$10K → $217K",
+    "ar": "10,000 دولار بفائدة 8% مركبة سنوياً لمدة 40 عاماً (البسيطة: 42,000)",
+    "en": "$10,000 at 8% compounded yearly for 40 years (simple interest: $42,000)"
+   },
+   "ar": "عشرة آلاف دولار بفائدة ثمانية بالمئة سنويا، تصبح بعد أربعين عاما أكثر من مئتين وسبعة عشر ألفا. بالفائدة البسيطة؟ اثنان وأربعون ألفا فقط!",
+   "en": "Ten thousand dollars at eight percent a year becomes more than two hundred and seventeen thousand after forty years. With simple interest? Just forty-two thousand.",
+   "ar_tts": "عَشَرَةُ آلَافِ دُولَارٍ بِفَائِدَةِ ثَمَانِيَةٍ بِالْمِئَةِ سَنَوِيًّا، تُصْبِحُ بَعْدَ أَرْبَعِينَ عَامًا أَكْثَرَ مِنْ مِئَتَيْنِ وَسَبْعَةَ عَشَرَ أَلْفًا. بِالْفَائِدَةِ الْبَسِيطَةِ؟ اثْنَانِ وَأَرْبَعُونَ أَلْفًا فَقَطْ!"
+  },
+  {
+   "sid": 2,
+   "id": "intro",
+   "chapter": 0,
+   "scene": "full",
+   "clip": "ZO2",
+   "camera": "push_in",
+   "card": {
+    "type": "agenda",
+    "title_ar": "خريطة الحلقة",
+    "title_en": "Episode map",
+    "items": [
+     "الفائدة على الفائدة|Interest on interest",
+     "معادلة النمو|The growth formula",
+     "الزمن أقوى من المبلغ|Time beats amount",
+     "الجانب المظلم: البطاقات والقروض|The dark side: cards & loans",
+     "APR مقابل APY|APR vs APY",
+     "الفائدة المركبة ضد التضخم|Compounding vs inflation",
+     "أخطاء شائعة في الحساب|Common math mistakes"
+    ]
+   },
+   "ar": "أهلا بكم، أنا كابتن جنتلمان. في الحلقة الماضية رأينا كيف يأكل التضخم مالك بصمت. اليوم نفكك القوة نفسها، لكن من الجهة الأخرى: الفائدة المركبة. سبعة فصول، من المعادلة إلى فخ بطاقات الائتمان، وفي النهاية هدية من ثلاث أدوات عملية. هذا محتوى تعليمي، وليس نصيحة مالية. هيا نبدأ!",
+   "en": "Welcome, I'm Captain Gentleman. Last episode we saw how inflation quietly eats your money. Today we unpack the same force from the other side: compound interest. Seven chapters, from the formula to the credit card trap, and at the end a bonus of three practical tools. This is educational content, not financial advice. Let's begin.",
+   "ar_tts": "أَهْلًا بِكُمْ، أَنَا كَابْتِن جِنتِل مَان. فِي الْحَلْقَةِ الْمَاضِيَةِ رَأَيْنَا كَيْفَ يَأْكُلُ التَّضَخُّمُ مَالَكَ بِصَمْتٍ. الْيَوْمَ نُفَكِّكُ الْقُوَّةَ نَفْسَهَا، لَكِنْ مِنَ الْجِهَةِ الْأُخْرَى: الْفَائِدَةَ الْمُرَكَّبَةَ. سَبْعَةُ فُصُولٍ، مِنَ الْمُعَادَلَةِ إِلَى فَخِّ بِطَاقَاتِ الِائْتِمَانِ، وَفِي النِّهَايَةِ هَدِيَّةٌ مِنْ ثَلَاثِ أَدَوَاتٍ عَمَلِيَّةٍ. هَذَا مُحْتَوًى تَعْلِيمِيٌّ، وَلَيْسَ نَصِيحَةً مَالِيَّةً. هَيَّا نَبْدَأْ!"
+  },
+  {
+   "sid": 3,
+   "id": "c1a",
+   "chapter": 1,
+   "scene": "char",
+   "clip": "ZO5",
+   "camera": "drift_right",
+   "card": {
+    "type": "chapter",
+    "n": 1,
+    "ar": "الفائدة على الفائدة",
+    "en": "Interest on interest"
+   },
+   "ar": "الفصل الأول: الفائدة على الفائدة. الفائدة البسيطة تحسب على المبلغ الأصلي فقط، كل سنة بالقدر نفسه. أما الفائدة المركبة، فتحسب على المبلغ الأصلي، وعلى كل فائدة سابقة أضيفت إليه. أي أن أرباحك نفسها تبدأ بالعمل، وتنجب أرباحا جديدة.",
+   "en": "Chapter one: interest on interest. Simple interest is calculated on the original amount only, the same every year. Compound interest is calculated on the original amount plus every bit of interest already added to it. In other words, your earnings themselves go to work and produce new earnings.",
+   "ar_tts": "الْفَصْلُ الْأَوَّلُ: الْفَائِدَةُ عَلَى الْفَائِدَةِ. الْفَائِدَةُ الْبَسِيطَةُ تُحْسَبُ عَلَى الْمَبْلَغِ الْأَصْلِيِّ فَقَطْ، كُلَّ سَنَةٍ بِالْقَدْرِ نَفْسِهِ. أَمَّا الْفَائِدَةُ الْمُرَكَّبَةُ، فَتُحْسَبُ عَلَى الْمَبْلَغِ الْأَصْلِيِّ، وَعَلَى كُلِّ فَائِدَةٍ سَابِقَةٍ أُضِيفَتْ إِلَيْهِ. أَيْ أَنَّ أَرْبَاحَكَ نَفْسَهَا تَبْدَأُ بِالْعَمَلِ، وَتُنْجِبُ أَرْبَاحًا جَدِيدَةً."
+  },
+  {
+   "sid": 4,
+   "id": "c1b",
+   "chapter": 1,
+   "scene": "char",
+   "clip": "ZI3",
+   "camera": "slow_push_hero",
+   "card": {
+    "type": "term",
+    "ar": "الفائدة المركبة",
+    "en": "Compound interest",
+    "sub_ar": "1,000 ثم 1,100 ثم 1,210 ثم 1,331: الفائدة تُحسب على الرصيد الجديد كل سنة",
+    "sub_en": "1,000 → 1,100 → 1,210 → 1,331: interest is charged on the new balance every year"
+   },
+   "ar": "مثال بسيط: ألف دولار بفائدة عشرة بالمئة. في السنة الأولى تربح مئة، فيصبح المبلغ ألفا ومئة. في السنة الثانية تربح مئة وعشرة، لا مئة. هذه العشرة الإضافية هي فائدة على الفائدة. صغيرة اليوم، لكنها البذرة.",
+   "en": "A simple example: a thousand dollars at ten percent. In year one you earn a hundred, so you have eleven hundred. In year two you earn a hundred and ten, not a hundred. That extra ten is interest on interest. Small today, but it's the seed.",
+   "ar_tts": "مِثَالٌ بَسِيطٌ: أَلْفُ دُولَارٍ بِفَائِدَةِ عَشَرَةٍ بِالْمِئَةِ. فِي السَّنَةِ الْأُولَى تَرْبَحُ مِئَةً، فَيُصْبِحُ الْمَبْلَغُ أَلْفًا وَمِئَةً. فِي السَّنَةِ الثَّانِيَةِ تَرْبَحُ مِئَةً وَعَشَرَةً، لَا مِئَةً. هَذِهِ الْعَشَرَةُ الْإِضَافِيَّةُ هِيَ فَائِدَةٌ عَلَى الْفَائِدَةِ. صَغِيرَةٌ الْيَوْمَ، لَكِنَّهَا الْبِذْرَةُ."
+  },
+  {
+   "sid": 5,
+   "id": "c1c",
+   "chapter": 1,
+   "scene": "full",
+   "clip": "ZO1",
+   "camera": "push_in_tight",
+   "card": {
+    "type": "line",
+    "title_ar": "1,000 دولار بفائدة مركبة 10% سنوياً",
+    "title_en": "$1,000 compounding at 10% a year",
+    "labels": [
+     "0",
+     "5",
+     "10",
+     "15",
+     "20",
+     "25",
+     "30"
+    ],
+    "values": [
+     1000,
+     1610.5,
+     2593.7,
+     4177.2,
+     6727.5,
+     10834.7,
+     17449.4
+    ],
+    "source": "1000 × 1.1^t (simple interest after 30 years: 4,000)"
+   },
+   "ar": "الآن تابع الخط. ألف دولار بعشرة بالمئة لمدة ثلاثين عاما. بالفائدة البسيطة تصل إلى أربعة آلاف فقط. وبالفائدة المركبة تتجاوز سبعة عشر ألفا وأربعمئة. في السنوات الأولى يكاد الفرق لا يرى، ثم ينحني المنحنى فجأة نحو الأعلى.",
+   "en": "Now follow the line. A thousand dollars at ten percent for thirty years. With simple interest it reaches only four thousand. With compound interest it passes seventeen thousand four hundred. In the early years you can barely see the gap, then the curve suddenly bends upward.",
+   "ar_tts": "الْآنَ تَابِعِ الْخَطَّ. أَلْفُ دُولَارٍ بِعَشَرَةٍ بِالْمِئَةِ لِمُدَّةِ ثَلَاثِينَ عَامًا. بِالْفَائِدَةِ الْبَسِيطَةِ تَصِلُ إِلَى أَرْبَعَةِ آلَافٍ فَقَطْ. وَبِالْفَائِدَةِ الْمُرَكَّبَةِ تَتَجَاوَزُ سَبْعَةَ عَشَرَ أَلْفًا وَأَرْبَعَمِئَةٍ. فِي السَّنَوَاتِ الْأُولَى يَكَادُ الْفَرْقُ لَا يُرَى، ثُمَّ يَنْحَنِي الْمُنْحَنَى فَجْأَةً نَحْوَ الْأَعْلَى."
+  },
+  {
+   "sid": 6,
+   "id": "c1d",
+   "chapter": 1,
+   "scene": "full",
+   "clip": "ZO4",
+   "camera": "pull_back_reveal",
+   "card": {
+    "type": "formula",
+    "title_ar": "البسيطة مقابل المركبة",
+    "title_en": "Simple vs compound",
+    "formula": "1000 × 1.1³⁰ ≈ 17,449   vs   1000 × (1 + 0.1 × 30) = 4,000",
+    "ar": "المركبة: ضرب متكرر · البسيطة: جمع ثابت",
+    "en": "Compound: repeated multiplication · Simple: fixed addition"
+   },
+   "ar": "ولماذا يحدث هذا؟ لأن النمو هنا ليس جمعا، بل ضرب. كل سنة تضرب رصيدك في واحد وعشر. وبعد ثلاثين ضربة، يصبح الرقم سبعة عشر ضعفا ونصفا تقريبا. الجمع يمشي بخطوات ثابتة، أما الضرب فيقفز.",
+   "en": "Why does this happen? Because growth here isn't addition, it's multiplication. Each year you multiply your balance by one point one. After thirty multiplications, the number is about seventeen and a half times bigger. Addition walks in steady steps; multiplication leaps.",
+   "ar_tts": "وَلِمَاذَا يَحْدُثُ هَذَا؟ لِأَنَّ النُّمُوَّ هُنَا لَيْسَ جَمْعًا، بَلْ ضَرْبٌ. كُلَّ سَنَةٍ تَضْرِبُ رَصِيدَكَ فِي وَاحِدٍ وَعُشْرٍ. وَبَعْدَ ثَلَاثِينَ ضَرْبَةً، يُصْبِحُ الرَّقْمُ سَبْعَةَ عَشَرَ ضِعْفًا وَنِصْفًا تَقْرِيبًا. الْجَمْعُ يَمْشِي بِخُطُوَاتٍ ثَابِتَةٍ، أَمَّا الضَّرْبُ فَيَقْفِزُ."
+  },
+  {
+   "sid": 7,
+   "id": "c1e",
+   "chapter": 1,
+   "scene": "char",
+   "clip": "ZI2",
+   "camera": "punch_in",
+   "card": {
+    "type": "term",
+    "ar": "اقتباس أينشتاين؟",
+    "en": "The Einstein quote?",
+    "sub_ar": "لا يوجد مصدر موثق لنسبته إليه — لكن الفكرة صحيحة",
+    "sub_en": "No documented source ties it to him — but the idea holds"
+   },
+   "ar": "وهنا تسمع كثيرا عبارة: الفائدة المركبة هي الأعجوبة الثامنة في العالم، منسوبة إلى أينشتاين. الحقيقة أنه لا يوجد أي دليل موثق على أنه قالها. لكن الفكرة صحيحة: الذي يفهمها يكسبها، والذي لا يفهمها يدفعها.",
+   "en": "You'll often hear that compound interest is the eighth wonder of the world, attributed to Einstein. In fact there's no documented evidence he ever said it. But the idea holds: those who understand it earn it, and those who don't, pay it.",
+   "ar_tts": "وَهُنَا تَسْمَعُ كَثِيرًا عِبَارَةً: الْفَائِدَةُ الْمُرَكَّبَةُ هِيَ الْأُعْجُوبَةُ الثَّامِنَةُ فِي الْعَالَمِ، مَنْسُوبَةً إِلَى أَيْنِشْتَايْن. الْحَقِيقَةُ أَنَّهُ لَا يُوجَدُ أَيُّ دَلِيلٍ مُوَثَّقٍ عَلَى أَنَّهُ قَالَهَا. لَكِنَّ الْفِكْرَةَ صَحِيحَةٌ: الَّذِي يَفْهَمُهَا يَكْسِبُهَا، وَالَّذِي لَا يَفْهَمُهَا يَدْفَعُهَا."
+  },
+  {
+   "sid": 8,
+   "id": "c1f",
+   "chapter": 1,
+   "scene": "char",
+   "clip": "ZI5",
+   "camera": "drift_left",
+   "card": {
+    "type": "stat",
+    "big": "77%",
+    "ar": "من المبلغ النهائي صنعته الفائدة على الفائدة (13,449 من 17,449)",
+    "en": "of the final sum came from interest on interest (13,449 of 17,449)"
+   },
+   "ar": "وتذكر هذا الرقم: في مثالنا، أكثر من ثلاثة أرباع المبلغ النهائي لم تدفعه أنت أصلا، بل صنعته الفائدة على الفائدة. لكن ما الذي يتحكم بسرعة هذا النمو بالضبط؟ هذا ما تكشفه المعادلة.",
+   "en": "Remember this number: in our example, more than three quarters of the final amount was never paid in by you. It was made by interest on interest. So what exactly controls the speed of this growth? That's what the formula reveals.",
+   "ar_tts": "وَتَذَكَّرْ هَذَا الرَّقْمَ: فِي مِثَالِنَا، أَكْثَرُ مِنْ ثَلَاثَةِ أَرْبَاعِ الْمَبْلَغِ النِّهَائِيِّ لَمْ تَدْفَعْهُ أَنْتَ أَصْلًا، بَلْ صَنَعَتْهُ الْفَائِدَةُ عَلَى الْفَائِدَةِ. لَكِنْ مَا الَّذِي يَتَحَكَّمُ بِسُرْعَةِ هَذَا النُّمُوِّ بِالضَّبْطِ؟ هَذَا مَا تَكْشِفُهُ الْمُعَادَلَةُ."
+  },
+  {
+   "sid": 9,
+   "id": "c2a",
+   "chapter": 2,
+   "scene": "char",
+   "clip": "ZO3",
+   "camera": "push_in",
+   "card": {
+    "type": "chapter",
+    "n": 2,
+    "ar": "معادلة النمو",
+    "en": "The growth formula"
+   },
+   "ar": "الفصل الثاني: معادلة النمو. هذه هي المعادلة التي تستخدمها البنوك: المبلغ النهائي يساوي المبلغ الأصلي، مضروبا في واحد زائد نسبة الفائدة مقسومة على عدد مرات التركيب، والكل مرفوع إلى قوة عدد المرات مضروبا في السنوات. تبدو معقدة، لكنها بسيطة جدا.",
+   "en": "Chapter two: the growth formula. This is the formula banks use: the final amount equals the principal, times one plus the interest rate divided by the number of compounding periods, all raised to the power of periods times years. It looks complicated, but it's very simple.",
+   "ar_tts": "الْفَصْلُ الثَّانِي: مُعَادَلَةُ النُّمُوِّ. هَذِهِ هِيَ الْمُعَادَلَةُ الَّتِي تَسْتَخْدِمُهَا الْبُنُوكُ: الْمَبْلَغُ النِّهَائِيُّ يُسَاوِي الْمَبْلَغَ الْأَصْلِيَّ، مَضْرُوبًا فِي وَاحِدٍ زَائِدَ نِسْبَةِ الْفَائِدَةِ مَقْسُومَةً عَلَى عَدَدِ مَرَّاتِ التَّرْكِيبِ، وَالْكُلُّ مَرْفُوعٌ إِلَى قُوَّةِ عَدَدِ الْمَرَّاتِ مَضْرُوبًا فِي السَّنَوَاتِ. تَبْدُو مُعَقَّدَةً، لَكِنَّهَا بَسِيطَةٌ جِدًّا."
+  },
+  {
+   "sid": 10,
+   "id": "c2b",
+   "chapter": 2,
+   "scene": "char",
+   "clip": "ZI1",
+   "camera": "drift_right",
+   "card": {
+    "type": "stat",
+    "big": "A = P(1 + r/n)^(nt)",
+    "ar": "P المبلغ الأصلي · r الفائدة السنوية · n مرات التركيب · t السنوات",
+    "en": "P principal · r annual rate · n periods per year · t years"
+   },
+   "ar": "لنفككها. الحرف P هو المبلغ الذي تبدأ به. والحرف r هو نسبة الفائدة السنوية. والحرف t عدد السنوات. أما n فهو عدد مرات إضافة الفائدة في السنة: مرة سنويا، أو كل شهر، أو حتى كل يوم.",
+   "en": "Let's break it down. P is the amount you start with. r is the annual interest rate. t is the number of years. And n is how many times a year interest is added: once a year, every month, or even every day.",
+   "ar_tts": "لِنُفَكِّكْهَا. الْحَرْفُ P هُوَ الْمَبْلَغُ الَّذِي تَبْدَأُ بِهِ. وَالْحَرْفُ r هُوَ نِسْبَةُ الْفَائِدَةِ السَّنَوِيَّةِ. وَالْحَرْفُ t عَدَدُ السَّنَوَاتِ. أَمَّا n فَهُوَ عَدَدُ مَرَّاتِ إِضَافَةِ الْفَائِدَةِ فِي السَّنَةِ: مَرَّةً سَنَوِيًّا، أَوْ كُلَّ شَهْرٍ، أَوْ حَتَّى كُلَّ يَوْمٍ."
+  },
+  {
+   "sid": 11,
+   "id": "c2c",
+   "chapter": 2,
+   "scene": "full",
+   "clip": "ZI4",
+   "camera": "slow_push_hero",
+   "card": {
+    "type": "timeline",
+    "title_ar": "كم مرة تُضاف الفائدة؟ (10,000 دولار، 6%، 10 سنوات)",
+    "title_en": "How often is interest added? ($10,000, 6%, 10 years)",
+    "events": [
+     [
+      "n = 1",
+      "سنوياً: 17,908",
+      "Yearly: 17,908"
+     ],
+     [
+      "n = 4",
+      "كل ربع سنة: 18,140",
+      "Quarterly: 18,140"
+     ],
+     [
+      "n = 12",
+      "شهرياً: 18,194",
+      "Monthly: 18,194"
+     ],
+     [
+      "n = 365",
+      "يومياً: 18,220",
+      "Daily: 18,220"
+     ]
+    ]
+   },
+   "ar": "جرب معي: عشرة آلاف دولار بستة بالمئة لعشر سنوات. التركيب السنوي يعطيك نحو سبعة عشر ألفا وتسعمئة. والشهري نحو ثمانية عشر ألفا ومئتين. واليومي أكثر بقليل فقط. التكرار يساعد، لكن أثره أصغر مما تتخيل.",
+   "en": "Try it with me: ten thousand dollars at six percent for ten years. Yearly compounding gives you about seventeen thousand nine hundred. Monthly, about eighteen thousand two hundred. Daily, only slightly more. Frequency helps, but less than you'd think.",
+   "ar_tts": "جَرِّبْ مَعِي: عَشَرَةُ آلَافِ دُولَارٍ بِسِتَّةٍ بِالْمِئَةِ لِعَشْرِ سَنَوَاتٍ. التَّرْكِيبُ السَّنَوِيُّ يُعْطِيكَ نَحْوَ سَبْعَةَ عَشَرَ أَلْفًا وَتِسْعِمِئَةٍ. وَالشَّهْرِيُّ نَحْوَ ثَمَانِيَةَ عَشَرَ أَلْفًا وَمِئَتَيْنِ. وَالْيَوْمِيُّ أَكْثَرُ بِقَلِيلٍ فَقَطْ. التَّكْرَارُ يُسَاعِدُ، لَكِنَّ أَثَرَهُ أَصْغَرُ مِمَّا تَتَخَيَّلُ."
+  },
+  {
+   "sid": 12,
+   "id": "c2d",
+   "chapter": 2,
+   "scene": "char",
+   "clip": "ZO2",
+   "camera": "push_in_tight",
+   "card": {
+    "type": "term",
+    "ar": "الأس (nt)",
+    "en": "The exponent (nt)",
+    "sub_ar": "الزمن يضرب كل ما تراكم قبله — لا يضيف مبلغاً ثابتاً",
+    "sub_en": "Time multiplies everything accumulated before it — it doesn't add a fixed amount"
+   },
+   "ar": "أما المتغيران الحقيقيان فهما نسبة الفائدة والزمن. والزمن تحديدا يجلس في الأس، فوق السطر. كل سنة إضافية لا تضيف مبلغا ثابتا، بل تضرب كل ما تراكم قبلها. لهذا، في هذه المعادلة، السنوات أقوى من أي رقم آخر.",
+   "en": "The two variables that really matter are the rate and time. Time sits in the exponent, above the line. Each extra year doesn't add a fixed amount; it multiplies everything accumulated before it. That's why, in this formula, years beat any other number.",
+   "ar_tts": "أَمَّا الْمُتَغَيِّرَانِ الْحَقِيقِيَّانِ فَهُمَا نِسْبَةُ الْفَائِدَةِ وَالزَّمَنُ. وَالزَّمَنُ تَحْدِيدًا يَجْلِسُ فِي الْأُسِّ، فَوْقَ السَّطْرِ. كُلُّ سَنَةٍ إِضَافِيَّةٍ لَا تُضِيفُ مَبْلَغًا ثَابِتًا، بَلْ تَضْرِبُ كُلَّ مَا تَرَاكَمَ قَبْلَهَا. لِهَذَا، فِي هَذِهِ الْمُعَادَلَةِ، السَّنَوَاتُ أَقْوَى مِنْ أَيِّ رَقْمٍ آخَرَ."
+  },
+  {
+   "sid": 13,
+   "id": "c2e",
+   "chapter": 2,
+   "scene": "full",
+   "clip": "ZO5",
+   "camera": "pull_back_reveal",
+   "card": {
+    "type": "split",
+    "title_ar": "ضاعف الفائدة أم ضاعف المدة؟ (10,000 دولار)",
+    "title_en": "Double the rate or double the time? ($10,000)",
+    "left": {
+     "big": "الفائدة ×2|Rate ×2",
+     "ar": "12% لمدة 20 عاماً = 96,463 دولار",
+     "en": "12% for 20 years = $96,463"
+    },
+    "right": {
+     "big": "المدة ×2|Time ×2",
+     "ar": "6% لمدة 40 عاماً = 102,857 دولار",
+     "en": "6% for 40 years = $102,857"
+    }
+   },
+   "ar": "وإليك مقارنة صادمة. عشرة آلاف بستة بالمئة لعشرين عاما تصبح نحو اثنين وثلاثين ألفا. ضاعف الفائدة إلى اثني عشر بالمئة، فتصل إلى ستة وتسعين ألفا. لكن ضاعف المدة إلى أربعين عاما، فتصل إلى مئة وثلاثة آلاف. الزمن يفوز.",
+   "en": "Here's a striking comparison. Ten thousand at six percent for twenty years becomes about thirty-two thousand. Double the rate to twelve percent, and you reach ninety-six thousand. But double the time to forty years, and you reach a hundred and three thousand. Time wins.",
+   "ar_tts": "وَإِلَيْكَ مُقَارَنَةً صَادِمَةً. عَشَرَةُ آلَافٍ بِسِتَّةٍ بِالْمِئَةِ لِعِشْرِينَ عَامًا تُصْبِحُ نَحْوَ اثْنَيْنِ وَثَلَاثِينَ أَلْفًا. ضَاعِفِ الْفَائِدَةَ إِلَى اثْنَيْ عَشَرَ بِالْمِئَةِ، فَتَصِلَ إِلَى سِتَّةٍ وَتِسْعِينَ أَلْفًا. لَكِنْ ضَاعِفِ الْمُدَّةَ إِلَى أَرْبَعِينَ عَامًا، فَتَصِلَ إِلَى مِئَةٍ وَثَلَاثَةِ آلَافٍ. الزَّمَنُ يَفُوزُ."
+  },
+  {
+   "sid": 14,
+   "id": "c2f",
+   "chapter": 2,
+   "scene": "char",
+   "clip": "ZI3",
+   "camera": "punch_in",
+   "card": {
+    "type": "stat",
+    "big": "(1+r)² > 1+2r",
+    "ar": "مضاعفة المدة تتفوق دائماً على مضاعفة الفائدة",
+    "en": "Doubling the time always beats doubling the rate"
+   },
+   "ar": "والسبب رياضي بحت: مربع واحد زائد الفائدة، أكبر دائما من واحد زائد ضعف الفائدة. أي أن الصبر يتفوق على الطمع في كل مرة. وهذا يقودنا إلى أهم فكرة في الحلقة كلها.",
+   "en": "The reason is pure math: one plus the rate, squared, is always bigger than one plus twice the rate. In other words, patience beats greed every time. And that leads us to the most important idea in this whole episode.",
+   "ar_tts": "وَالسَّبَبُ رِيَاضِيٌّ بَحْتٌ: مُرَبَّعُ وَاحِدٍ زَائِدَ الْفَائِدَةِ، أَكْبَرُ دَائِمًا مِنْ وَاحِدٍ زَائِدَ ضِعْفِ الْفَائِدَةِ. أَيْ أَنَّ الصَّبْرَ يَتَفَوَّقُ عَلَى الطَّمَعِ فِي كُلِّ مَرَّةٍ. وَهَذَا يَقُودُنَا إِلَى أَهَمِّ فِكْرَةٍ فِي الْحَلْقَةِ كُلِّهَا."
+  },
+  {
+   "sid": 15,
+   "id": "c3a",
+   "chapter": 3,
+   "scene": "char",
+   "clip": "ZO1",
+   "camera": "drift_left",
+   "card": {
+    "type": "chapter",
+    "n": 3,
+    "ar": "الزمن أقوى من المبلغ",
+    "en": "Time beats amount"
+   },
+   "ar": "الفصل الثالث: الزمن أقوى من المبلغ. تخيل صديقين. الأول، لنسمه سامي، يدخر مئتي دولار شهريا من عمر الخامسة والعشرين حتى الخامسة والثلاثين فقط، ثم يتوقف تماما. والثاني، كريم، يبدأ متأخرا من الخامسة والثلاثين، ويدخر المبلغ نفسه حتى الخامسة والستين.",
+   "en": "Chapter three: time beats amount. Picture two friends. The first, let's call him Sami, saves two hundred dollars a month from age twenty-five to thirty-five only, then stops completely. The second, Karim, starts late at thirty-five and saves the same amount until sixty-five.",
+   "ar_tts": "الْفَصْلُ الثَّالِثُ: الزَّمَنُ أَقْوَى مِنَ الْمَبْلَغِ. تَخَيَّلْ صَدِيقَيْنِ. الْأَوَّلُ، لِنُسَمِّهِ سَامِي، يَدَّخِرُ مِئَتَيْ دُولَارٍ شَهْرِيًّا مِنْ عُمُرِ الْخَامِسَةِ وَالْعِشْرِينَ حَتَّى الْخَامِسَةِ وَالثَّلَاثِينَ فَقَطْ، ثُمَّ يَتَوَقَّفُ تَمَامًا. وَالثَّانِي، كَرِيمٌ، يَبْدَأُ مُتَأَخِّرًا مِنَ الْخَامِسَةِ وَالثَّلَاثِينَ، وَيَدَّخِرُ الْمَبْلَغَ نَفْسَهُ حَتَّى الْخَامِسَةِ وَالسِّتِّينَ."
+  },
+  {
+   "sid": 16,
+   "id": "c3b",
+   "chapter": 3,
+   "scene": "char",
+   "clip": "ZO4",
+   "camera": "push_in",
+   "card": {
+    "type": "stat",
+    "big": "$24K vs $72K",
+    "ar": "ما دفعه سامي (10 سنوات) مقابل ما دفعه كريم (30 سنة) — عائد 7% سنوياً",
+    "en": "Sami's deposits (10 years) vs Karim's (30 years) — 7% a year"
+   },
+   "ar": "سامي دفع من جيبه أربعة وعشرين ألف دولار فقط. وكريم دفع اثنين وسبعين ألفا، ثلاثة أضعاف سامي. والعائد لكليهما سبعة بالمئة سنويا. السؤال: من سيملك أكثر عند الخامسة والستين؟ فكر لثانية قبل أن ترى الجواب.",
+   "en": "Sami put in only twenty-four thousand dollars from his own pocket. Karim put in seventy-two thousand, three times as much. Both earn seven percent a year. The question: who has more at sixty-five? Think for a second before you see the answer.",
+   "ar_tts": "سَامِي دَفَعَ مِنْ جَيْبِهِ أَرْبَعَةً وَعِشْرِينَ أَلْفَ دُولَارٍ فَقَطْ. وَكَرِيمٌ دَفَعَ اثْنَيْنِ وَسَبْعِينَ أَلْفًا، ثَلَاثَةَ أَضْعَافِ سَامِي. وَالْعَائِدُ لِكِلَيْهِمَا سَبْعَةٌ بِالْمِئَةِ سَنَوِيًّا. السُّؤَالُ: مَنْ سَيَمْلِكُ أَكْثَرَ عِنْدَ الْخَامِسَةِ وَالسِّتِّينَ؟ فَكِّرْ لِثَانِيَةٍ قَبْلَ أَنْ تَرَى الْجَوَابَ."
+  },
+  {
+   "sid": 17,
+   "id": "c3c",
+   "chapter": 3,
+   "scene": "full",
+   "clip": "ZI2",
+   "camera": "drift_right",
+   "card": {
+    "type": "formula",
+    "title_ar": "سامي مقابل كريم عند 65 عاماً",
+    "title_en": "Sami vs Karim at 65",
+    "formula": "FV = 200 × ((1 + i)ⁿ − 1) ÷ i ,   i = 7% ÷ 12",
+    "ar": "سامي ≈ 280,968 دولار · كريم ≈ 243,994 دولار",
+    "en": "Sami ≈ $280,968 · Karim ≈ $243,994"
+   },
+   "ar": "الجواب: سامي. يصل رصيده إلى نحو مئتين وواحد وثمانين ألف دولار، بينما يصل رصيد كريم إلى نحو مئتين وأربعة وأربعين ألفا. سامي توقف عن الادخار، لكن أمواله لم تتوقف عن العمل ثلاثين عاما كاملة.",
+   "en": "The answer: Sami. His balance reaches about two hundred eighty-one thousand dollars, while Karim's reaches about two hundred forty-four thousand. Sami stopped saving, but his money never stopped working, for thirty full years.",
+   "ar_tts": "الْجَوَابُ: سَامِي. يَصِلُ رَصِيدُهُ إِلَى نَحْوِ مِئَتَيْنِ وَوَاحِدٍ وَثَمَانِينَ أَلْفَ دُولَارٍ، بَيْنَمَا يَصِلُ رَصِيدُ كَرِيمٍ إِلَى نَحْوِ مِئَتَيْنِ وَأَرْبَعَةٍ وَأَرْبَعِينَ أَلْفًا. سَامِي تَوَقَّفَ عَنِ الِادِّخَارِ، لَكِنَّ أَمْوَالَهُ لَمْ تَتَوَقَّفْ عَنِ الْعَمَلِ ثَلَاثِينَ عَامًا كَامِلَةً."
+  },
+  {
+   "sid": 18,
+   "id": "c3d",
+   "chapter": 3,
+   "scene": "full",
+   "clip": "ZI5",
+   "camera": "slow_push_hero",
+   "card": {
+    "type": "split",
+    "title_ar": "قيمة دولار واحد عند 65 (عائد 7%)",
+    "title_en": "What one dollar becomes by 65 (7% return)",
+    "left": {
+     "big": "عمر 25|Age 25",
+     "ar": "≈ 16.3 دولار",
+     "en": "≈ $16.3"
+    },
+    "right": {
+     "big": "عمر 55|Age 55",
+     "ar": "≈ 2.0 دولار",
+     "en": "≈ $2.0"
+    }
+   },
+   "ar": "انظر من زاوية أخرى. كل دولار يدخره سامي في عمر الخامسة والعشرين، يصبح أكثر من ستة عشر دولارا عند التقاعد. أما دولار كريم في عمر الخامسة والخمسين، فيصبح دولارين فقط. الدولار المبكر عامل نشيط، والمتأخر موظف جديد.",
+   "en": "Look at it another way. Every dollar Sami saves at twenty-five becomes more than sixteen dollars by retirement. A dollar Karim saves at fifty-five becomes just two. The early dollar is a hard worker; the late one is a new hire.",
+   "ar_tts": "انْظُرْ مِنْ زَاوِيَةٍ أُخْرَى. كُلُّ دُولَارٍ يَدَّخِرُهُ سَامِي فِي عُمُرِ الْخَامِسَةِ وَالْعِشْرِينَ، يُصْبِحُ أَكْثَرَ مِنْ سِتَّةَ عَشَرَ دُولَارًا عِنْدَ التَّقَاعُدِ. أَمَّا دُولَارُ كَرِيمٍ فِي عُمُرِ الْخَامِسَةِ وَالْخَمْسِينَ، فَيُصْبِحُ دُولَارَيْنِ فَقَطْ. الدُّولَارُ الْمُبَكِّرُ عَامِلٌ نَشِيطٌ، وَالْمُتَأَخِّرُ مُوَظَّفٌ جَدِيدٌ."
+  },
+  {
+   "sid": 19,
+   "id": "c3e",
+   "chapter": 3,
+   "scene": "full",
+   "clip": "ZO3",
+   "camera": "push_in_tight",
+   "card": {
+    "type": "bars",
+    "title_ar": "قيمة دولار واحد عند 65 حسب عمر الادخار (7% سنوياً)",
+    "title_en": "Value at 65 of $1 saved at each age (7% a year)",
+    "labels": [
+     "25",
+     "30",
+     "35",
+     "40",
+     "45",
+     "55"
+    ],
+    "values": [
+     16.3,
+     11.5,
+     8.1,
+     5.7,
+     4.0,
+     2.0
+    ],
+    "source": "(1 + 0.07/12)^(12 × (65 − age))"
+   },
+   "ar": "وهذا الرسم يلخص الفكرة: قيمة دولار واحد عند الخامسة والستين، حسب العمر الذي ادخرته فيه. من خمس وعشرين: ستة عشر دولارا. من خمس وثلاثين: ثمانية. ومن خمس وأربعين: أربعة فقط. كل عشر سنوات تأخير، تقطع ثروتك المحتملة إلى النصف تقريبا.",
+   "en": "This chart sums it up: what one dollar is worth at sixty-five, depending on the age you saved it. From twenty-five: sixteen dollars. From thirty-five: eight. From forty-five: only four. Every ten years of delay cuts your potential wealth roughly in half.",
+   "ar_tts": "وَهَذَا الرَّسْمُ يُلَخِّصُ الْفِكْرَةَ: قِيمَةُ دُولَارٍ وَاحِدٍ عِنْدَ الْخَامِسَةِ وَالسِّتِّينَ، حَسَبَ الْعُمُرِ الَّذِي ادَّخَرْتَهُ فِيهِ. مِنْ خَمْسٍ وَعِشْرِينَ: سِتَّةَ عَشَرَ دُولَارًا. مِنْ خَمْسٍ وَثَلَاثِينَ: ثَمَانِيَةٌ. وَمِنْ خَمْسٍ وَأَرْبَعِينَ: أَرْبَعَةٌ فَقَطْ. كُلُّ عَشْرِ سَنَوَاتِ تَأْخِيرٍ، تَقْطَعُ ثَرْوَتَكَ الْمُحْتَمَلَةَ إِلَى النِّصْفِ تَقْرِيبًا."
+  },
+  {
+   "sid": 20,
+   "id": "c3f",
+   "chapter": 3,
+   "scene": "char",
+   "clip": "ZI1",
+   "camera": "pull_back_reveal",
+   "card": {
+    "type": "stat",
+    "big": "10 yrs ≈ ×2",
+    "ar": "بعائد 7% يتضاعف المال كل 10 سنوات تقريباً — ابدأ مبكراً",
+    "en": "At 7%, money roughly doubles every 10 years — start early"
+   },
+   "ar": "الدرس هنا ليس أن تملك مبلغا كبيرا، بل أن تبدأ مبكرا، ولو بمبلغ صغير. لكن انتبه: هذا السلاح نفسه، حين يقف ضدك، يصبح مرعبا. وهنا ندخل الجانب المظلم.",
+   "en": "The lesson isn't to have a big amount; it's to start early, even with a small one. But careful: this same weapon, when it turns against you, becomes terrifying. And that's where we enter the dark side.",
+   "ar_tts": "الدَّرْسُ هُنَا لَيْسَ أَنْ تَمْلِكَ مَبْلَغًا كَبِيرًا، بَلْ أَنْ تَبْدَأَ مُبَكِّرًا، وَلَوْ بِمَبْلَغٍ صَغِيرٍ. لَكِنِ انْتَبِهْ: هَذَا السِّلَاحُ نَفْسُهُ، حِينَ يَقِفُ ضِدَّكَ، يُصْبِحُ مُرْعِبًا. وَهُنَا نَدْخُلُ الْجَانِبَ الْمُظْلِمَ."
+  },
+  {
+   "sid": 21,
+   "id": "c4a",
+   "chapter": 4,
+   "scene": "char",
+   "clip": "ZI4",
+   "camera": "punch_in",
+   "card": {
+    "type": "chapter",
+    "n": 4,
+    "ar": "الجانب المظلم: البطاقات والقروض",
+    "en": "The dark side: cards & loans"
+   },
+   "ar": "الفصل الرابع: الجانب المظلم، البطاقات والقروض. المعادلة نفسها تعمل على الديون، لكن هنا أنت من يدفع الفائدة على الفائدة. ومتوسط فائدة بطاقات الائتمان في أمريكا، للحسابات التي تدفع فائدة، كان نحو اثنين وعشرين بالمئة سنويا في عام ألفين وستة وعشرين.",
+   "en": "Chapter four: the dark side, cards and loans. The same formula works on debt, but now you're the one paying interest on interest. In the US, the average credit card rate on accounts paying interest was about twenty-two percent a year in 2026.",
+   "ar_tts": "الْفَصْلُ الرَّابِعُ: الْجَانِبُ الْمُظْلِمُ، الْبِطَاقَاتُ وَالْقُرُوضُ. الْمُعَادَلَةُ نَفْسُهَا تَعْمَلُ عَلَى الدُّيُونِ، لَكِنْ هُنَا أَنْتَ مَنْ يَدْفَعُ الْفَائِدَةَ عَلَى الْفَائِدَةِ. وَمُتَوَسِّطُ فَائِدَةِ بِطَاقَاتِ الِائْتِمَانِ فِي أَمْرِيكَا، لِلْحِسَابَاتِ الَّتِي تَدْفَعُ فَائِدَةً، كَانَ نَحْوَ اثْنَيْنِ وَعِشْرِينَ بِالْمِئَةِ سَنَوِيًّا فِي عَامِ أَلْفَيْنِ وَسِتَّةٍ وَعِشْرِينَ."
+  },
+  {
+   "sid": 22,
+   "id": "c4b",
+   "chapter": 4,
+   "scene": "full",
+   "clip": "ZO2",
+   "camera": "drift_left",
+   "card": {
+    "type": "split",
+    "title_ar": "دين 5,000 دولار بفائدة 24% سنوياً",
+    "title_en": "$5,000 balance at 24% APR",
+    "left": {
+     "big": "الفائدة|Interest",
+     "ar": "2% شهرياً = 100 دولار",
+     "en": "2% a month = $100"
+    },
+    "right": {
+     "big": "الحد الأدنى|Minimum",
+     "ar": "2% من الرصيد = 100 دولار: الرصيد لا ينقص",
+     "en": "2% of balance = $100: the balance never falls"
+    }
+   },
+   "ar": "لنأخذ مثالا: دين خمسة آلاف دولار على بطاقة بفائدة أربعة وعشرين بالمئة. هذا يعني اثنين بالمئة شهريا. إذا كان الحد الأدنى للدفع اثنين بالمئة من الرصيد، فأنت تدفع الفائدة فقط. مئة دولار كل شهر، والرصيد لا يتحرك أبدا.",
+   "en": "Take an example: a five-thousand-dollar balance on a card at twenty-four percent. That's two percent a month. If the minimum payment is two percent of the balance, you're paying only the interest. A hundred dollars every month, and the balance never moves.",
+   "ar_tts": "لِنَأْخُذْ مِثَالًا: دَيْنُ خَمْسَةِ آلَافِ دُولَارٍ عَلَى بِطَاقَةٍ بِفَائِدَةِ أَرْبَعَةٍ وَعِشْرِينَ بِالْمِئَةِ. هَذَا يَعْنِي اثْنَيْنِ بِالْمِئَةِ شَهْرِيًّا. إِذَا كَانَ الْحَدُّ الْأَدْنَى لِلدَّفْعِ اثْنَيْنِ بِالْمِئَةِ مِنَ الرَّصِيدِ، فَأَنْتَ تَدْفَعُ الْفَائِدَةَ فَقَطْ. مِئَةُ دُولَارٍ كُلَّ شَهْرٍ، وَالرَّصِيدُ لَا يَتَحَرَّكُ أَبَدًا."
+  },
+  {
+   "sid": 23,
+   "id": "c4c",
+   "chapter": 4,
+   "scene": "char",
+   "clip": "ZO5",
+   "camera": "push_in",
+   "card": {
+    "type": "term",
+    "ar": "فخ الحد الأدنى",
+    "en": "The minimum-payment trap",
+    "sub_ar": "الفائدة + 1% من الرصيد: نحو 19.5 عاماً للسداد و8,887 دولار فائدة",
+    "sub_en": "Interest + 1% of balance: ~19.5 years to repay and $8,887 in interest"
+   },
+   "ar": "لهذا تستخدم كثير من البطاقات صيغة أخرى للحد الأدنى: الفائدة، زائد واحد بالمئة من الرصيد. تبدو أرحم. لكن بهذا الحد الأدنى، يستغرق سداد الدين قرابة عشرين عاما، وتدفع فوقه نحو ثمانية آلاف وتسعمئة دولار فائدة.",
+   "en": "That's why many cards use a different minimum: the interest plus one percent of the balance. It looks kinder. But with that minimum, paying off the debt takes almost twenty years, and you pay about eight thousand nine hundred dollars in interest on top.",
+   "ar_tts": "لِهَذَا تَسْتَخْدِمُ كَثِيرٌ مِنَ الْبِطَاقَاتِ صِيغَةً أُخْرَى لِلْحَدِّ الْأَدْنَى: الْفَائِدَةُ، زَائِدَ وَاحِدٍ بِالْمِئَةِ مِنَ الرَّصِيدِ. تَبْدُو أَرْحَمَ. لَكِنْ بِهَذَا الْحَدِّ الْأَدْنَى، يَسْتَغْرِقُ سَدَادُ الدَّيْنِ قُرَابَةَ عِشْرِينَ عَامًا، وَتَدْفَعُ فَوْقَهُ نَحْوَ ثَمَانِيَةِ آلَافٍ وَتِسْعِمِئَةِ دُولَارٍ فَائِدَةً."
+  },
+  {
+   "sid": 24,
+   "id": "c4d",
+   "chapter": 4,
+   "scene": "full",
+   "clip": "ZI3",
+   "camera": "drift_right",
+   "card": {
+    "type": "line",
+    "title_ar": "رصيد دين 5,000 دولار مع الحد الأدنى للدفع (بالسنوات)",
+    "title_en": "A $5,000 balance on minimum payments (years)",
+    "labels": [
+     "0",
+     "3",
+     "6",
+     "9",
+     "12",
+     "15",
+     "18"
+    ],
+    "values": [
+     5000,
+     3482,
+     2425,
+     1689,
+     1176,
+     819,
+     371
+    ],
+    "source": "24% APR · minimum = interest + 1% of balance (floor $25) · paid off after 234 months"
+   },
+   "ar": "هذا الخط هو رصيدك مع الحد الأدنى. لاحظ كيف ينزل ببطء شديد، لأن معظم كل دفعة يذهب إلى الفائدة، لا إلى الدين. في السنة الأولى تدفع نحو ألف وسبعمئة دولار، أكثر من ألف ومئة منها فائدة فقط.",
+   "en": "This line is your balance on minimum payments. See how slowly it falls, because most of every payment goes to interest, not the debt. In year one you pay about seventeen hundred dollars, and more than eleven hundred of it is just interest.",
+   "ar_tts": "هَذَا الْخَطُّ هُوَ رَصِيدُكَ مَعَ الْحَدِّ الْأَدْنَى. لَاحِظْ كَيْفَ يَنْزِلُ بِبُطْءٍ شَدِيدٍ، لِأَنَّ مُعْظَمَ كُلِّ دَفْعَةٍ يَذْهَبُ إِلَى الْفَائِدَةِ، لَا إِلَى الدَّيْنِ. فِي السَّنَةِ الْأُولَى تَدْفَعُ نَحْوَ أَلْفٍ وَسَبْعِمِئَةِ دُولَارٍ، أَكْثَرُ مِنْ أَلْفٍ وَمِئَةٍ مِنْهَا فَائِدَةٌ فَقَطْ."
+  },
+  {
+   "sid": 25,
+   "id": "c4e",
+   "chapter": 4,
+   "scene": "char",
+   "clip": "ZO1",
+   "camera": "slow_push_hero",
+   "card": {
+    "type": "term",
+    "ar": "قروض يوم الدفع",
+    "en": "Payday loans",
+    "sub_ar": "رسم 15 دولار لكل 100 لأسبوعين ≈ فائدة سنوية تقارب 400% (CFPB)",
+    "sub_en": "$15 per $100 for two weeks ≈ an APR of almost 400% (CFPB)"
+   },
+   "ar": "والأخطر من البطاقات قروض يوم الدفع. قرض صغير لأسبوعين، برسم خمسة عشر دولارا لكل مئة. يبدو رسما بسيطا، لكن حسب مكتب حماية المستهلك المالي الأمريكي، هذا يعادل فائدة سنوية تقارب أربعمئة بالمئة.",
+   "en": "Even more dangerous than cards are payday loans. A small two-week loan with a fee of fifteen dollars per hundred. It looks like a small fee, but according to the US Consumer Financial Protection Bureau, that equals an annual rate of almost four hundred percent.",
+   "ar_tts": "وَالْأَخْطَرُ مِنَ الْبِطَاقَاتِ قُرُوضُ يَوْمِ الدَّفْعِ. قَرْضٌ صَغِيرٌ لِأُسْبُوعَيْنِ، بِرَسْمِ خَمْسَةَ عَشَرَ دُولَارًا لِكُلِّ مِئَةٍ. يَبْدُو رَسْمًا بَسِيطًا، لَكِنْ حَسَبَ مَكْتَبِ حِمَايَةِ الْمُسْتَهْلِكِ الْمَالِيِّ الْأَمْرِيكِيِّ، هَذَا يُعَادِلُ فَائِدَةً سَنَوِيَّةً تُقَارِبُ أَرْبَعَمِئَةٍ بِالْمِئَةِ."
+  },
+  {
+   "sid": 26,
+   "id": "c4f",
+   "chapter": 4,
+   "scene": "char",
+   "clip": "ZO4",
+   "camera": "push_in_tight",
+   "card": {
+    "type": "stat",
+    "big": "≈ 3 yrs",
+    "ar": "مدة تضاعف دين بفائدة 24% إن لم تسدد شيئاً (72 ÷ 24)",
+    "en": "Time for a 24% debt to double if unpaid (72 ÷ 24)"
+   },
+   "ar": "وبقاعدة بسيطة نشرحها في الهدية، دين بطاقة بفائدة أربعة وعشرين بالمئة، إن لم تدفع منه شيئا، يتضاعف في نحو ثلاث سنوات فقط. لكن لماذا يبدو الرقم المكتوب في عقدك أصغر من الحقيقة؟ هنا يأتي الفصل الخامس.",
+   "en": "And with a simple rule we'll explain in the bonus, a card debt at twenty-four percent, if you pay nothing, doubles in about three years. But why does the number written in your contract look smaller than reality? That's chapter five.",
+   "ar_tts": "وَبِقَاعِدَةٍ بَسِيطَةٍ نَشْرَحُهَا فِي الْهَدِيَّةِ، دَيْنُ بِطَاقَةٍ بِفَائِدَةِ أَرْبَعَةٍ وَعِشْرِينَ بِالْمِئَةِ، إِنْ لَمْ تَدْفَعْ مِنْهُ شَيْئًا، يَتَضَاعَفُ فِي نَحْوِ ثَلَاثِ سَنَوَاتٍ فَقَطْ. لَكِنْ لِمَاذَا يَبْدُو الرَّقْمُ الْمَكْتُوبُ فِي عَقْدِكَ أَصْغَرَ مِنَ الْحَقِيقَةِ؟ هُنَا يَأْتِي الْفَصْلُ الْخَامِسُ."
+  },
+  {
+   "sid": 27,
+   "id": "c5a",
+   "chapter": 5,
+   "scene": "char",
+   "clip": "ZI2",
+   "camera": "pull_back_reveal",
+   "card": {
+    "type": "chapter",
+    "n": 5,
+    "ar": "APR مقابل APY",
+    "en": "APR vs APY"
+   },
+   "ar": "الفصل الخامس: APR مقابل APY. على القروض والبطاقات ترى غالبا نسبة اسمها APR، أي النسبة السنوية المعلنة. وعلى حسابات التوفير ترى APY، أي العائد السنوي الفعلي بعد التركيب. والفرق بينهما ليس تفصيلا صغيرا.",
+   "en": "Chapter five: APR versus APY. On loans and cards you usually see a rate called APR, the annual percentage rate. On savings accounts you see APY, the annual percentage yield after compounding. And the gap between them is no small detail.",
+   "ar_tts": "الْفَصْلُ الْخَامِسُ: APR مُقَابِلَ APY. عَلَى الْقُرُوضِ وَالْبِطَاقَاتِ تَرَى غَالِبًا نِسْبَةً اسْمُهَا APR، أَيِ النِّسْبَةُ السَّنَوِيَّةُ الْمُعْلَنَةُ. وَعَلَى حِسَابَاتِ التَّوْفِيرِ تَرَى APY، أَيِ الْعَائِدَ السَّنَوِيَّ الْفِعْلِيَّ بَعْدَ التَّرْكِيبِ. وَالْفَرْقُ بَيْنَهُمَا لَيْسَ تَفْصِيلًا صَغِيرًا."
+  },
+  {
+   "sid": 28,
+   "id": "c5b",
+   "chapter": 5,
+   "scene": "full",
+   "clip": "ZI5",
+   "camera": "punch_in",
+   "card": {
+    "type": "split",
+    "title_ar": "بطاقة بفائدة معلنة 24%",
+    "title_en": "A card advertised at 24%",
+    "left": {
+     "big": "APR|APR",
+     "ar": "24% معلنة",
+     "en": "24% advertised"
+    },
+    "right": {
+     "big": "APY|APY",
+     "ar": "26.82% فعلية (شهري) · 27.11% (يومي)",
+     "en": "26.82% real (monthly) · 27.11% (daily)"
+    }
+   },
+   "ar": "خذ بطاقة بفائدة معلنة أربعة وعشرين بالمئة، تحسب شهريا. اثنان بالمئة كل شهر، مركبة على اثني عشر شهرا. الكلفة الفعلية ليست أربعة وعشرين، بل قرابة سبعة وعشرين بالمئة. ومع التركيب اليومي، تتجاوز سبعة وعشرين.",
+   "en": "Take a card with an advertised rate of twenty-four percent, charged monthly. Two percent each month, compounded over twelve months. The real cost isn't twenty-four, it's nearly twenty-seven percent. With daily compounding, it's over twenty-seven.",
+   "ar_tts": "خُذْ بِطَاقَةً بِفَائِدَةٍ مُعْلَنَةٍ أَرْبَعَةٍ وَعِشْرِينَ بِالْمِئَةِ، تُحْسَبُ شَهْرِيًّا. اثْنَانِ بِالْمِئَةِ كُلَّ شَهْرٍ، مُرَكَّبَةً عَلَى اثْنَيْ عَشَرَ شَهْرًا. الْكُلْفَةُ الْفِعْلِيَّةُ لَيْسَتْ أَرْبَعَةً وَعِشْرِينَ، بَلْ قُرَابَةُ سَبْعَةٍ وَعِشْرِينَ بِالْمِئَةِ. وَمَعَ التَّرْكِيبِ الْيَوْمِيِّ، تَتَجَاوَزُ سَبْعَةً وَعِشْرِينَ."
+  },
+  {
+   "sid": 29,
+   "id": "c5c",
+   "chapter": 5,
+   "scene": "full",
+   "clip": "ZO3",
+   "camera": "drift_left",
+   "card": {
+    "type": "bars",
+    "title_ar": "النسبة الفعلية APY مقابل المعلنة APR (تركيب شهري)",
+    "title_en": "Effective APY by advertised APR (monthly compounding)",
+    "labels": [
+     "5%",
+     "12%",
+     "18%",
+     "24%",
+     "36%"
+    ],
+    "values": [
+     5.12,
+     12.68,
+     19.56,
+     26.82,
+     42.58
+    ],
+    "source": "APY = (1 + APR/12)^12 − 1"
+   },
+   "ar": "وكلما ارتفعت النسبة، اتسعت الفجوة. خمسة بالمئة معلنة تكاد لا تتغير. لكن ستة وثلاثين بالمئة معلنة، تصبح أكثر من اثنين وأربعين بالمئة فعليا. التركيب يضخم الأرقام الكبيرة أكثر بكثير من الصغيرة.",
+   "en": "And the higher the rate, the wider the gap. Five percent advertised barely changes. But thirty-six percent advertised becomes more than forty-two percent in reality. Compounding inflates big numbers far more than small ones.",
+   "ar_tts": "وَكُلَّمَا ارْتَفَعَتِ النِّسْبَةُ، اتَّسَعَتِ الْفَجْوَةُ. خَمْسَةٌ بِالْمِئَةِ مُعْلَنَةً تَكَادُ لَا تَتَغَيَّرُ. لَكِنَّ سِتَّةً وَثَلَاثِينَ بِالْمِئَةِ مُعْلَنَةً، تُصْبِحُ أَكْثَرَ مِنِ اثْنَيْنِ وَأَرْبَعِينَ بِالْمِئَةِ فِعْلِيًّا. التَّرْكِيبُ يُضَخِّمُ الْأَرْقَامَ الْكَبِيرَةَ أَكْثَرَ بِكَثِيرٍ مِنَ الصَّغِيرَةِ."
+  },
+  {
+   "sid": 30,
+   "id": "c5d",
+   "chapter": 5,
+   "scene": "char",
+   "clip": "ZI1",
+   "camera": "push_in",
+   "card": {
+    "type": "term",
+    "ar": "APR و APY",
+    "en": "APR & APY",
+    "sub_ar": "القروض: APR (قانون الحقيقة في الإقراض) · الودائع: APY (قانون الحقيقة في الادخار)",
+    "sub_en": "Loans: APR (Truth in Lending Act) · Deposits: APY (Truth in Savings Act)"
+   },
+   "ar": "ولماذا ترى الرقم الأصغر على القرض، والأكبر على التوفير؟ في أمريكا، قانون الحقيقة في الإقراض يلزم بإعلان APR على القروض، وقانون الحقيقة في الادخار يلزم بإعلان APY على الودائع. القانون يعطيك المعلومة، لكن الحساب مسؤوليتك أنت.",
+   "en": "So why do you see the smaller number on the loan and the bigger one on savings? In the US, the Truth in Lending Act requires APR on loans, and the Truth in Savings Act requires APY on deposits. The law gives you the information, but the math is your responsibility.",
+   "ar_tts": "وَلِمَاذَا تَرَى الرَّقْمَ الْأَصْغَرَ عَلَى الْقَرْضِ، وَالْأَكْبَرَ عَلَى التَّوْفِيرِ؟ فِي أَمْرِيكَا، قَانُونُ الْحَقِيقَةِ فِي الْإِقْرَاضِ يُلْزِمُ بِإِعْلَانِ APR عَلَى الْقُرُوضِ، وَقَانُونُ الْحَقِيقَةِ فِي الِادِّخَارِ يُلْزِمُ بِإِعْلَانِ APY عَلَى الْوَدَائِعِ. الْقَانُونُ يُعْطِيكَ الْمَعْلُومَةَ، لَكِنَّ الْحِسَابَ مَسْؤُولِيَّتُكَ أَنْتَ."
+  },
+  {
+   "sid": 31,
+   "id": "c5e",
+   "chapter": 5,
+   "scene": "char",
+   "clip": "ZI4",
+   "camera": "drift_right",
+   "card": {
+    "type": "takeaway",
+    "ar": "قارن الفعلي بالفعلي: حوّل كل نسبة إلى APY أولاً",
+    "en": "Compare like with like: convert every rate to APY first"
+   },
+   "ar": "إذن القاعدة الذهبية: لا تقارن رقما معلنا برقم فعلي. حين تقارن قرضين أو حسابي توفير، حول كل شيء إلى النسبة الفعلية السنوية أولا، ثم قارن. وسأعطيك في الهدية أداة تحول الرقم في ثوان.",
+   "en": "So the golden rule: never compare an advertised rate with a real one. When comparing two loans or two savings accounts, convert everything to the effective annual rate first, then compare. In the bonus I'll give you a tool that converts it in seconds.",
+   "ar_tts": "إِذَنِ الْقَاعِدَةُ الذَّهَبِيَّةُ: لَا تُقَارِنْ رَقْمًا مُعْلَنًا بِرَقْمٍ فِعْلِيٍّ. حِينَ تُقَارِنُ قَرْضَيْنِ أَوْ حِسَابَيْ تَوْفِيرٍ، حَوِّلْ كُلَّ شَيْءٍ إِلَى النِّسْبَةِ الْفِعْلِيَّةِ السَّنَوِيَّةِ أَوَّلًا، ثُمَّ قَارِنْ. وَسَأُعْطِيكَ فِي الْهَدِيَّةِ أَدَاةً تُحَوِّلُ الرَّقْمَ فِي ثَوَانٍ."
+  },
+  {
+   "sid": 32,
+   "id": "c5f",
+   "chapter": 5,
+   "scene": "char",
+   "clip": "ZO2",
+   "camera": "slow_push_hero",
+   "card": {
+    "type": "stat",
+    "big": "5% → 5.12%",
+    "ar": "توفير بفائدة 5% مركبة شهرياً = 5.12% فعلياً",
+    "en": "Savings at 5% compounded monthly = 5.12% APY"
+   },
+   "ar": "وعلى التوفير، خمسة بالمئة معلنة تعطيك فعليا أكثر من خمسة بقليل. لكن هل خمسة بالمئة تعني أنك أصبحت أغنى فعلا؟ ليس بالضرورة. هناك عدو صامت يأكل من الجهة الأخرى، وقد التقيناه في الحلقة الماضية.",
+   "en": "On savings, five percent advertised gives you a little over five in reality. But does five percent mean you actually got richer? Not necessarily. There's a silent enemy eating from the other side, and we met it last episode.",
+   "ar_tts": "وَعَلَى التَّوْفِيرِ، خَمْسَةٌ بِالْمِئَةِ مُعْلَنَةً تُعْطِيكَ فِعْلِيًّا أَكْثَرَ مِنْ خَمْسَةٍ بِقَلِيلٍ. لَكِنْ هَلْ خَمْسَةٌ بِالْمِئَةِ تَعْنِي أَنَّكَ أَصْبَحْتَ أَغْنَى فِعْلًا؟ لَيْسَ بِالضَّرُورَةِ. هُنَاكَ عَدُوٌّ صَامِتٌ يَأْكُلُ مِنَ الْجِهَةِ الْأُخْرَى، وَقَدِ الْتَقَيْنَاهُ فِي الْحَلْقَةِ الْمَاضِيَةِ."
+  },
+  {
+   "sid": 33,
+   "id": "c6a",
+   "chapter": 6,
+   "scene": "char",
+   "clip": "ZO5",
+   "camera": "push_in_tight",
+   "card": {
+    "type": "chapter",
+    "n": 6,
+    "ar": "الفائدة المركبة ضد التضخم",
+    "en": "Compounding vs inflation"
+   },
+   "ar": "الفصل السادس: الفائدة المركبة ضد التضخم. تذكر من الحلقة الأولى: التضخم أيضا يتراكم بالطريقة نفسها. ثلاثة بالمئة سنويا تضاعف الأسعار في نحو أربعة وعشرين عاما. أي أن معركتك الحقيقية ليست مع الصفر، بل مع التضخم.",
+   "en": "Chapter six: compounding versus inflation. Remember from episode one: inflation compounds the same way. Three percent a year doubles prices in about twenty-four years. So your real battle isn't against zero; it's against inflation.",
+   "ar_tts": "الْفَصْلُ السَّادِسُ: الْفَائِدَةُ الْمُرَكَّبَةُ ضِدَّ التَّضَخُّمِ. تَذَكَّرْ مِنَ الْحَلْقَةِ الْأُولَى: التَّضَخُّمُ أَيْضًا يَتَرَاكَمُ بِالطَّرِيقَةِ نَفْسِهَا. ثَلَاثَةٌ بِالْمِئَةِ سَنَوِيًّا تُضَاعِفُ الْأَسْعَارَ فِي نَحْوِ أَرْبَعَةٍ وَعِشْرِينَ عَامًا. أَيْ أَنَّ مَعْرَكَتَكَ الْحَقِيقِيَّةَ لَيْسَتْ مَعَ الصِّفْرِ، بَلْ مَعَ التَّضَخُّمِ."
+  },
+  {
+   "sid": 34,
+   "id": "c6b",
+   "chapter": 6,
+   "scene": "char",
+   "clip": "ZI3",
+   "camera": "pull_back_reveal",
+   "card": {
+    "type": "stat",
+    "big": "(1+i) ÷ (1+π) − 1",
+    "ar": "4% مع تضخم 3% = 0.97% حقيقي · 2% مع تضخم 5% = −2.86%",
+    "en": "4% with 3% inflation = 0.97% real · 2% with 5% inflation = −2.86%"
+   },
+   "ar": "العائد الحقيقي يحسب هكذا: واحد زائد العائد، مقسوما على واحد زائد التضخم، ناقص واحد. توفير بأربعة بالمئة مع تضخم ثلاثة بالمئة، عائده الحقيقي أقل من واحد بالمئة. وتوفير باثنين بالمئة مع تضخم خمسة، يخسر قرابة ثلاثة بالمئة كل عام.",
+   "en": "Real return is calculated like this: one plus the return, divided by one plus inflation, minus one. Savings at four percent with three percent inflation give a real return under one percent. Savings at two percent with five percent inflation lose almost three percent every year.",
+   "ar_tts": "الْعَائِدُ الْحَقِيقِيُّ يُحْسَبُ هَكَذَا: وَاحِدٌ زَائِدَ الْعَائِدِ، مَقْسُومًا عَلَى وَاحِدٍ زَائِدَ التَّضَخُّمِ، نَاقِصَ وَاحِدٍ. تَوْفِيرٌ بِأَرْبَعَةٍ بِالْمِئَةِ مَعَ تَضَخُّمِ ثَلَاثَةٍ بِالْمِئَةِ، عَائِدُهُ الْحَقِيقِيُّ أَقَلُّ مِنْ وَاحِدٍ بِالْمِئَةِ. وَتَوْفِيرٌ بِاثْنَيْنِ بِالْمِئَةِ مَعَ تَضَخُّمِ خَمْسَةٍ، يَخْسَرُ قُرَابَةَ ثَلَاثَةٍ بِالْمِئَةِ كُلَّ عَامٍ."
+  },
+  {
+   "sid": 35,
+   "id": "c6c",
+   "chapter": 6,
+   "scene": "full",
+   "clip": "ZO1",
+   "camera": "punch_in",
+   "card": {
+    "type": "split",
+    "title_ar": "اسمي مقابل حقيقي: 10,000 دولار بعائد 7% لمدة 30 عاماً",
+    "title_en": "Nominal vs real: $10,000 at 7% for 30 years",
+    "left": {
+     "big": "اسمي|Nominal",
+     "ar": "≈ 76,123 دولار",
+     "en": "≈ $76,123"
+    },
+    "right": {
+     "big": "حقيقي|Real",
+     "ar": "≈ 31,361 دولار بأسعار اليوم (تضخم 3%)",
+     "en": "≈ $31,361 in today's money (3% inflation)"
+    }
+   },
+   "ar": "انظر إلى الصورة الكاملة على ثلاثين عاما. عشرة آلاف دولار بعائد سبعة بالمئة تصبح نحو ستة وسبعين ألفا على الورق. لكن بعد خصم تضخم ثلاثة بالمئة، قوتها الشرائية الحقيقية نحو واحد وثلاثين ألفا فقط بأسعار اليوم. ما زال نموا ممتازا، لكنه أقل من نصف الرقم الذي تراه.",
+   "en": "Look at the full picture over thirty years. Ten thousand dollars at a seven percent return becomes about seventy-six thousand on paper. But after three percent inflation, its real purchasing power is only about thirty-one thousand in today's prices. Still excellent growth, but less than half the number you see.",
+   "ar_tts": "انْظُرْ إِلَى الصُّورَةِ الْكَامِلَةِ عَلَى ثَلَاثِينَ عَامًا. عَشَرَةُ آلَافِ دُولَارٍ بِعَائِدِ سَبْعَةٍ بِالْمِئَةِ تُصْبِحُ نَحْوَ سِتَّةٍ وَسَبْعِينَ أَلْفًا عَلَى الْوَرَقِ. لَكِنْ بَعْدَ خَصْمِ تَضَخُّمِ ثَلَاثَةٍ بِالْمِئَةِ، قُوَّتُهَا الشِّرَائِيَّةُ الْحَقِيقِيَّةُ نَحْوُ وَاحِدٍ وَثَلَاثِينَ أَلْفًا فَقَطْ بِأَسْعَارِ الْيَوْمِ. مَا زَالَ نُمُوًّا مُمْتَازًا، لَكِنَّهُ أَقَلُّ مِنْ نِصْفِ الرَّقْمِ الَّذِي تَرَاهُ."
+  },
+  {
+   "sid": 36,
+   "id": "c6d",
+   "chapter": 6,
+   "scene": "char",
+   "clip": "ZO4",
+   "camera": "drift_left",
+   "card": {
+    "type": "stat",
+    "big": "$10K → $5.5K",
+    "ar": "قيمة 10,000 دولار نقداً بعد 20 عاماً بتضخم 3% (بأسعار اليوم)",
+    "en": "Real value of $10,000 cash after 20 years at 3% inflation"
+   },
+   "ar": "والأسوأ هو المال الذي لا يعمل أبدا. عشرة آلاف دولار نقدا لعشرين عاما، مع تضخم ثلاثة بالمئة، تفقد قرابة نصف قيمتها، فتشتري بعد عشرين عاما ما تشتريه اليوم خمسة آلاف وخمسمئة فقط. الفائدة المركبة هنا تعمل، لكن لصالح التضخم.",
+   "en": "Worst of all is money that never works. Ten thousand dollars in cash for twenty years with three percent inflation loses almost half its value; in twenty years it buys what fifty-five hundred buys today. Compounding is working here, but for inflation.",
+   "ar_tts": "وَالْأَسْوَأُ هُوَ الْمَالُ الَّذِي لَا يَعْمَلُ أَبَدًا. عَشَرَةُ آلَافِ دُولَارٍ نَقْدًا لِعِشْرِينَ عَامًا، مَعَ تَضَخُّمِ ثَلَاثَةٍ بِالْمِئَةِ، تَفْقِدُ قُرَابَةَ نِصْفِ قِيمَتِهَا، فَتَشْتَرِي بَعْدَ عِشْرِينَ عَامًا مَا تَشْتَرِيهِ الْيَوْمَ خَمْسَةُ آلَافٍ وَخَمْسُمِئَةٍ فَقَطْ. الْفَائِدَةُ الْمُرَكَّبَةُ هُنَا تَعْمَلُ، لَكِنْ لِصَالِحِ التَّضَخُّمِ."
+  },
+  {
+   "sid": 37,
+   "id": "c6e",
+   "chapter": 6,
+   "scene": "full",
+   "clip": "ZI2",
+   "camera": "push_in",
+   "card": {
+    "type": "table",
+    "title_ar": "العائد الحقيقي = (1 + الفائدة) ÷ (1 + التضخم) − 1",
+    "title_en": "Real return = (1 + rate) ÷ (1 + inflation) − 1",
+    "headers": [
+     "الفائدة|Rate",
+     "التضخم|Inflation",
+     "الحقيقي|Real"
+    ],
+    "rows": [
+     [
+      "2%",
+      "5%",
+      "−2.86%"
+     ],
+     [
+      "4%",
+      "3%",
+      "+0.97%"
+     ],
+     [
+      "5%",
+      "2%",
+      "+2.94%"
+     ],
+     [
+      "8%",
+      "3%",
+      "+4.85%"
+     ]
+    ]
+   },
+   "ar": "هذا الجدول يلخص المعادلة: العائد الحقيقي لكل مزيج من الفائدة والتضخم. لاحظ أن الرقم الحقيقي يبقى صغيرا، ما لم يكن العائد أعلى من التضخم بفارق واضح. ولهذا، الرقم الذي يهمك ليس العائد، بل العائد بعد التضخم.",
+   "en": "This table sums up the formula: the real return for each mix of interest and inflation. Notice the real number stays small unless the return beats inflation by a clear margin. That's why the number that matters isn't the return, it's the return after inflation.",
+   "ar_tts": "هَذَا الْجَدْوَلُ يُلَخِّصُ الْمُعَادَلَةَ: الْعَائِدُ الْحَقِيقِيُّ لِكُلِّ مَزِيجٍ مِنَ الْفَائِدَةِ وَالتَّضَخُّمِ. لَاحِظْ أَنَّ الرَّقْمَ الْحَقِيقِيَّ يَبْقَى صَغِيرًا، مَا لَمْ يَكُنِ الْعَائِدُ أَعْلَى مِنَ التَّضَخُّمِ بِفَارِقٍ وَاضِحٍ. وَلِهَذَا، الرَّقْمُ الَّذِي يَهُمُّكَ لَيْسَ الْعَائِدَ، بَلِ الْعَائِدُ بَعْدَ التَّضَخُّمِ."
+  },
+  {
+   "sid": 38,
+   "id": "c6f",
+   "chapter": 6,
+   "scene": "char",
+   "clip": "ZI5",
+   "camera": "drift_right",
+   "card": {
+    "type": "stat",
+    "big": "≈ 20.4%",
+    "ar": "الكلفة الحقيقية لدين 24% مع تضخم 3%: (1.24 ÷ 1.03) − 1",
+    "en": "Real cost of 24% debt with 3% inflation: (1.24 ÷ 1.03) − 1"
+   },
+   "ar": "وملاحظة مهمة: التضخم يخفف قليلا من القيمة الحقيقية لديون الفائدة الثابتة. لكن مع دين بطاقة بأربعة وعشرين بالمئة، يبقى العبء الحقيقي فوق عشرين بالمئة سنويا، حتى مع تضخم ثلاثة. والآن، لنتجنب الأخطاء التي يقع فيها الجميع تقريبا.",
+   "en": "One important note: inflation slightly eases the real value of fixed-rate debt. But with card debt at twenty-four percent, the real burden stays above twenty percent a year, even with three percent inflation. Now, let's avoid the mistakes almost everyone makes.",
+   "ar_tts": "وَمُلَاحَظَةٌ مُهِمَّةٌ: التَّضَخُّمُ يُخَفِّفُ قَلِيلًا مِنَ الْقِيمَةِ الْحَقِيقِيَّةِ لِدُيُونِ الْفَائِدَةِ الثَّابِتَةِ. لَكِنْ مَعَ دَيْنِ بِطَاقَةٍ بِأَرْبَعَةٍ وَعِشْرِينَ بِالْمِئَةِ، يَبْقَى الْعِبْءُ الْحَقِيقِيُّ فَوْقَ عِشْرِينَ بِالْمِئَةِ سَنَوِيًّا، حَتَّى مَعَ تَضَخُّمِ ثَلَاثَةٍ. وَالْآنَ، لِنَتَجَنَّبِ الْأَخْطَاءَ الَّتِي يَقَعُ فِيهَا الْجَمِيعُ تَقْرِيبًا."
+  },
+  {
+   "sid": 39,
+   "id": "c7a",
+   "chapter": 7,
+   "scene": "char",
+   "clip": "ZO3",
+   "camera": "slow_push_hero",
+   "card": {
+    "type": "chapter",
+    "n": 7,
+    "ar": "أخطاء شائعة في الحساب",
+    "en": "Common math mistakes"
+   },
+   "ar": "الفصل السابع: أخطاء شائعة في الحساب. الخطأ الأول: جمع النسب بدل ضربها. إذا ربح استثمارك خمسين بالمئة، ثم خسر خمسين بالمئة، فأنت لم تعد إلى نقطة الصفر. مئة دولار تصبح مئة وخمسين، ثم خمسة وسبعين فقط. خسرت الربع.",
+   "en": "Chapter seven: common math mistakes. Mistake one: adding percentages instead of multiplying them. If your investment gains fifty percent and then loses fifty percent, you're not back where you started. A hundred dollars becomes a hundred fifty, then only seventy-five. You lost a quarter.",
+   "ar_tts": "الْفَصْلُ السَّابِعُ: أَخْطَاءٌ شَائِعَةٌ فِي الْحِسَابِ. الْخَطَأُ الْأَوَّلُ: جَمْعُ النِّسَبِ بَدَلَ ضَرْبِهَا. إِذَا رَبِحَ اسْتِثْمَارُكَ خَمْسِينَ بِالْمِئَةِ، ثُمَّ خَسِرَ خَمْسِينَ بِالْمِئَةِ، فَأَنْتَ لَمْ تَعُدْ إِلَى نُقْطَةِ الصِّفْرِ. مِئَةُ دُولَارٍ تُصْبِحُ مِئَةً وَخَمْسِينَ، ثُمَّ خَمْسَةً وَسَبْعِينَ فَقَطْ. خَسِرْتَ الرُّبُعَ."
+  },
+  {
+   "sid": 40,
+   "id": "c7b",
+   "chapter": 7,
+   "scene": "full",
+   "clip": "ZI1",
+   "camera": "push_in_tight",
+   "card": {
+    "type": "bars",
+    "title_ar": "متوسط +25% سنوياً… والعائد الفعلي 0%",
+    "title_en": "Average +25% a year… real return 0%",
+    "labels": [
+     "$100",
+     "+100%",
+     "−50%"
+    ],
+    "values": [
+     100,
+     200,
+     100
+    ],
+    "source": "Arithmetic mean (100% − 50%) ÷ 2 = 25% · compound: √(2 × 0.5) − 1 = 0%"
+   },
+   "ar": "الخطأ الثاني: الثقة بمتوسط العائد. استثمار ربح مئة بالمئة في سنة، وخسر خمسين بالمئة في التي تليها. المتوسط يقول خمسة وعشرين بالمئة سنويا. لكن الحقيقة؟ مئة دولار أصبحت مئتين، ثم عادت مئة. العائد الفعلي صفر.",
+   "en": "Mistake two: trusting the average return. An investment gains one hundred percent one year and loses fifty percent the next. The average says twenty-five percent a year. The reality? A hundred dollars became two hundred, then back to a hundred. The real return is zero.",
+   "ar_tts": "الْخَطَأُ الثَّانِي: الثِّقَةُ بِمُتَوَسِّطِ الْعَائِدِ. اسْتِثْمَارٌ رَبِحَ مِئَةً بِالْمِئَةِ فِي سَنَةٍ، وَخَسِرَ خَمْسِينَ بِالْمِئَةِ فِي الَّتِي تَلِيهَا. الْمُتَوَسِّطُ يَقُولُ خَمْسَةً وَعِشْرِينَ بِالْمِئَةِ سَنَوِيًّا. لَكِنِ الْحَقِيقَةُ؟ مِئَةُ دُولَارٍ أَصْبَحَتْ مِئَتَيْنِ، ثُمَّ عَادَتْ مِئَةً. الْعَائِدُ الْفِعْلِيُّ صِفْرٌ."
+  },
+  {
+   "sid": 41,
+   "id": "c7c",
+   "chapter": 7,
+   "scene": "full",
+   "clip": "ZI4",
+   "camera": "pull_back_reveal",
+   "card": {
+    "type": "split",
+    "title_ar": "أثر رسم 1% سنوياً: 10,000 دولار بعائد 7% لمدة 30 عاماً",
+    "title_en": "The cost of a 1% fee: $10,000 at 7% for 30 years",
+    "left": {
+     "big": "بدون رسوم|No fee",
+     "ar": "≈ 76,123 دولار",
+     "en": "≈ $76,123"
+    },
+    "right": {
+     "big": "رسم 1%|1% fee",
+     "ar": "≈ 57,435 دولار (−24.5%)",
+     "en": "≈ $57,435 (−24.5%)"
+    }
+   },
+   "ar": "الخطأ الثالث: الاستهانة بالرسوم الصغيرة. رسم إدارة بنسبة واحد بالمئة سنويا يبدو تافها. لكن على ثلاثين عاما، استثمار عشرة آلاف بعائد سبعة بالمئة يصبح ستة وسبعين ألفا، ومع الرسم يصبح سبعة وخمسين ألفا فقط. الرسم أكل ربع الثروة تقريبا.",
+   "en": "Mistake three: underestimating small fees. A one percent annual management fee sounds trivial. But over thirty years, ten thousand invested at seven percent becomes seventy-six thousand, and with the fee only fifty-seven thousand. The fee ate almost a quarter of the wealth.",
+   "ar_tts": "الْخَطَأُ الثَّالِثُ: الِاسْتِهَانَةُ بِالرُّسُومِ الصَّغِيرَةِ. رَسْمُ إِدَارَةٍ بِنِسْبَةِ وَاحِدٍ بِالْمِئَةِ سَنَوِيًّا يَبْدُو تَافِهًا. لَكِنْ عَلَى ثَلَاثِينَ عَامًا، اسْتِثْمَارُ عَشَرَةِ آلَافٍ بِعَائِدِ سَبْعَةٍ بِالْمِئَةِ يُصْبِحُ سِتَّةً وَسَبْعِينَ أَلْفًا، وَمَعَ الرَّسْمِ يُصْبِحُ سَبْعَةً وَخَمْسِينَ أَلْفًا فَقَطْ. الرَّسْمُ أَكَلَ رُبُعَ الثَّرْوَةِ تَقْرِيبًا."
+  },
+  {
+   "sid": 42,
+   "id": "c7d",
+   "chapter": 7,
+   "scene": "char",
+   "clip": "ZO2",
+   "camera": "punch_in",
+   "card": {
+    "type": "term",
+    "ar": "شهري ≠ سنوي",
+    "en": "Monthly ≠ yearly",
+    "sub_ar": "2% شهرياً = 26.82% سنوياً فعلياً، لا 24%",
+    "sub_en": "2% a month = 26.82% a year effective, not 24%"
+   },
+   "ar": "الخطأ الرابع: خلط الشهري بالسنوي. اثنان بالمئة شهريا ليست أربعة وعشرين بالمئة سنويا، بل أكثر، كما رأينا. وبعض القروض تعلن فائدة شهرية صغيرة لتبدو رخيصة. لا تكتف بالضرب في اثني عشر، بل احسب التركيب، ثم احكم.",
+   "en": "Mistake four: mixing monthly and annual. Two percent a month isn't twenty-four percent a year, it's more, as we saw. Some loans advertise a small monthly rate to look cheap. Don't just multiply by twelve; work out the compounding, then decide.",
+   "ar_tts": "الْخَطَأُ الرَّابِعُ: خَلْطُ الشَّهْرِيِّ بِالسَّنَوِيِّ. اثْنَانِ بِالْمِئَةِ شَهْرِيًّا لَيْسَتْ أَرْبَعَةً وَعِشْرِينَ بِالْمِئَةِ سَنَوِيًّا، بَلْ أَكْثَرُ، كَمَا رَأَيْنَا. وَبَعْضُ الْقُرُوضِ تُعْلِنُ فَائِدَةً شَهْرِيَّةً صَغِيرَةً لِتَبْدُوَ رَخِيصَةً. لَا تَكْتَفِ بِالضَّرْبِ فِي اثْنَيْ عَشَرَ، بَلِ احْسُبِ التَّرْكِيبَ، ثُمَّ احْكُمْ."
+  },
+  {
+   "sid": 43,
+   "id": "c7e",
+   "chapter": 7,
+   "scene": "full",
+   "clip": "ZO5",
+   "camera": "drift_left",
+   "card": {
+    "type": "line",
+    "title_ar": "10,000 دولار بعائد 7% سنوياً على 40 عاماً",
+    "title_en": "$10,000 at 7% a year over 40 years",
+    "labels": [
+     "0",
+     "10",
+     "20",
+     "30",
+     "40"
+    ],
+    "values": [
+     10000,
+     19672,
+     38697,
+     76123,
+     149745
+    ],
+    "source": "10,000 × 1.07^t"
+   },
+   "ar": "الخطأ الخامس: قطع التركيب في منتصف الطريق. عشرة آلاف بسبعة بالمئة على أربعين عاما تصبح نحو مئة وخمسين ألفا. ونحو نصف هذا المبلغ يأتي في السنوات العشر الأخيرة وحدها. الذي يسحب أمواله مبكرا يقطع الشجرة قبل موسم الثمار.",
+   "en": "Mistake five: breaking the compounding halfway. Ten thousand at seven percent over forty years becomes about a hundred fifty thousand. And roughly half of that arrives in the last ten years alone. Withdrawing early is cutting down the tree before harvest season.",
+   "ar_tts": "الْخَطَأُ الْخَامِسُ: قَطْعُ التَّرْكِيبِ فِي مُنْتَصَفِ الطَّرِيقِ. عَشَرَةُ آلَافٍ بِسَبْعَةٍ بِالْمِئَةِ عَلَى أَرْبَعِينَ عَامًا تُصْبِحُ نَحْوَ مِئَةٍ وَخَمْسِينَ أَلْفًا. وَنَحْوُ نِصْفِ هَذَا الْمَبْلَغِ يَأْتِي فِي السَّنَوَاتِ الْعَشْرِ الْأَخِيرَةِ وَحْدَهَا. الَّذِي يَسْحَبُ أَمْوَالَهُ مُبَكِّرًا يَقْطَعُ الشَّجَرَةَ قَبْلَ مَوْسِمِ الثِّمَارِ."
+  },
+  {
+   "sid": 44,
+   "id": "c7f",
+   "chapter": 7,
+   "scene": "char",
+   "clip": "ZI3",
+   "camera": "push_in",
+   "card": {
+    "type": "stat",
+    "big": "+ ≠ ×",
+    "ar": "نفكر بالجمع… والمال يتحرك بالضرب",
+    "en": "We think in addition… money moves by multiplication"
+   },
+   "ar": "خمسة أخطاء، والقاسم المشترك بينها واحد: نفكر بالجمع، والمال يتحرك بالضرب. وحين تفهم هذا، تتغير طريقة نظرتك لكل قرض، ولكل حساب توفير. فما الخلاصة الكبرى؟",
+   "en": "Five mistakes, with one thing in common: we think in addition, while money moves by multiplication. Once you understand that, the way you see every loan and every savings account changes. So what's the big takeaway?",
+   "ar_tts": "خَمْسَةُ أَخْطَاءٍ، وَالْقَاسِمُ الْمُشْتَرَكُ بَيْنَهَا وَاحِدٌ: نُفَكِّرُ بِالْجَمْعِ، وَالْمَالُ يَتَحَرَّكُ بِالضَّرْبِ. وَحِينَ تَفْهَمُ هَذَا، تَتَغَيَّرُ طَرِيقَةُ نَظْرَتِكَ لِكُلِّ قَرْضٍ، وَلِكُلِّ حِسَابِ تَوْفِيرٍ. فَمَا الْخُلَاصَةُ الْكُبْرَى؟"
+  },
+  {
+   "sid": 45,
+   "id": "take",
+   "chapter": 0,
+   "scene": "char",
+   "clip": "ZO1",
+   "camera": "drift_right",
+   "card": {
+    "type": "takeaway",
+    "ar": "الفائدة المركبة تعمل لمن يملك الزمن: على المدخرات تبني، وعلى الديون تبتلع",
+    "en": "Compounding works for whoever owns time: it builds savings and crushes debtors"
+   },
+   "ar": "الخلاصة الكبرى: الفائدة المركبة محايدة. لا تحبك ولا تكرهك، بل تعمل لصالح من يملك الزمن. على مدخراتك، تبني ثروة بصبر. وعلى ديونك، تبتلع راتبك بصمت. لذلك: سدد الديون المرتفعة الفائدة أولا، وابدأ الادخار مبكرا ولو بالقليل، وقارن دائما بالنسبة الفعلية بعد التضخم.",
+   "en": "The big takeaway: compound interest is neutral. It doesn't love you or hate you; it works for whoever owns time. On your savings, it patiently builds wealth. On your debts, it quietly swallows your salary. So: pay off high-interest debt first, start saving early even with a little, and always compare using the effective rate after inflation.",
+   "ar_tts": "الْخُلَاصَةُ الْكُبْرَى: الْفَائِدَةُ الْمُرَكَّبَةُ مُحَايِدَةٌ. لَا تُحِبُّكَ وَلَا تَكْرَهُكَ، بَلْ تَعْمَلُ لِصَالِحِ مَنْ يَمْلِكُ الزَّمَنَ. عَلَى مُدَّخَرَاتِكَ، تَبْنِي ثَرْوَةً بِصَبْرٍ. وَعَلَى دُيُونِكَ، تَبْتَلِعُ رَاتِبَكَ بِصَمْتٍ. لِذَلِكَ: سَدِّدِ الدُّيُونَ الْمُرْتَفِعَةَ الْفَائِدَةِ أَوَّلًا، وَابْدَأِ الِادِّخَارَ مُبَكِّرًا وَلَوْ بِالْقَلِيلِ، وَقَارِنْ دَائِمًا بِالنِّسْبَةِ الْفِعْلِيَّةِ بَعْدَ التَّضَخُّمِ."
+  },
+  {
+   "sid": 46,
+   "id": "gift1",
+   "chapter": 0,
+   "scene": "full",
+   "clip": "ZO4",
+   "camera": "slow_push_hero",
+   "card": {
+    "type": "formula",
+    "title_ar": "قاعدة 72 للنمو والديون",
+    "title_en": "Rule of 72 for growth & debt",
+    "formula": "Years to double ≈ 72 ÷ rate   ·   72 ÷ 8 = 9   ·   72 ÷ 24 = 3",
+    "ar": "استثمار 8%: يتضاعف في 9 سنوات · دين 24%: يتضاعف في 3 سنوات",
+    "en": "8% investment doubles in 9 years · 24% debt doubles in 3 years"
+   },
+   "ar": "هديتك لأنك بقيت حتى النهاية! الأداة الأولى: قاعدة الاثنين والسبعين، في الاتجاهين. اقسم اثنين وسبعين على نسبة الفائدة، فتعرف كم سنة يحتاج المال ليتضاعف. استثمار بثمانية بالمئة: تسع سنوات. ودين بأربعة وعشرين بالمئة: ثلاث سنوات فقط.",
+   "en": "Your bonus for staying to the end. Tool one: the Rule of 72, both ways. Divide seventy-two by the interest rate to see how many years money takes to double. An investment at eight percent: nine years. A debt at twenty-four percent: just three years.",
+   "ar_tts": "هَدِيَّتُكَ لِأَنَّكَ بَقِيتَ حَتَّى النِّهَايَةِ! الْأَدَاةُ الْأُولَى: قَاعِدَةُ الِاثْنَيْنِ وَالسَّبْعِينَ، فِي الِاتِّجَاهَيْنِ. اقْسِمِ اثْنَيْنِ وَسَبْعِينَ عَلَى نِسْبَةِ الْفَائِدَةِ، فَتَعْرِفَ كَمْ سَنَةً يَحْتَاجُ الْمَالُ لِيَتَضَاعَفَ. اسْتِثْمَارٌ بِثَمَانِيَةٍ بِالْمِئَةِ: تِسْعُ سَنَوَاتٍ. وَدَيْنٌ بِأَرْبَعَةٍ وَعِشْرِينَ بِالْمِئَةِ: ثَلَاثُ سَنَوَاتٍ فَقَطْ."
+  },
+  {
+   "sid": 47,
+   "id": "gift2",
+   "chapter": 0,
+   "scene": "full",
+   "clip": "ZI2",
+   "camera": "push_in_tight",
+   "card": {
+    "type": "formula",
+    "title_ar": "محوّل APR إلى APY",
+    "title_en": "APR → APY converter",
+    "formula": "APY = (1 + APR ÷ n)ⁿ − 1   ·   (1 + 0.18 ÷ 12)¹² − 1 ≈ 19.56%",
+    "ar": "18% معلنة تُحسب شهرياً = 19.56% فعلية",
+    "en": "18% APR charged monthly = 19.56% APY"
+   },
+   "ar": "الأداة الثانية: محول النسبة المعلنة إلى الفعلية. اقسم النسبة المعلنة على عدد مرات التركيب، وأضف واحدا، وارفع الناتج إلى قوة عدد المرات، ثم اطرح واحدا. ثمانية عشر بالمئة تحسب شهريا، تصبح نحو تسعة عشر ونصف بالمئة فعليا.",
+   "en": "Tool two: the APR-to-APY converter. Divide the advertised rate by the number of compounding periods, add one, raise the result to the power of the periods, then subtract one. Eighteen percent charged monthly becomes about nineteen and a half percent in reality.",
+   "ar_tts": "الْأَدَاةُ الثَّانِيَةُ: مُحَوِّلُ النِّسْبَةِ الْمُعْلَنَةِ إِلَى الْفِعْلِيَّةِ. اقْسِمِ النِّسْبَةَ الْمُعْلَنَةَ عَلَى عَدَدِ مَرَّاتِ التَّرْكِيبِ، وَأَضِفْ وَاحِدًا، وَارْفَعِ النَّاتِجَ إِلَى قُوَّةِ عَدَدِ الْمَرَّاتِ، ثُمَّ اطْرَحْ وَاحِدًا. ثَمَانِيَةَ عَشَرَ بِالْمِئَةِ تُحْسَبُ شَهْرِيًّا، تُصْبِحُ نَحْوَ تِسْعَةَ عَشَرَ وَنِصْفٍ بِالْمِئَةِ فِعْلِيًّا."
+  },
+  {
+   "sid": 48,
+   "id": "gift3",
+   "chapter": 0,
+   "scene": "full",
+   "clip": "ZI5",
+   "camera": "pull_back_reveal",
+   "card": {
+    "type": "table",
+    "title_ar": "دين 5,000 دولار بفائدة 24%: كم تدفع؟",
+    "title_en": "$5,000 at 24% APR: what it really costs",
+    "headers": [
+     "الدفعة الشهرية|Monthly payment",
+     "المدة|Time",
+     "الفائدة ($)|Interest ($)"
+    ],
+    "rows": [
+     [
+      "الحد الأدنى (الفائدة + 1%)|Minimum (interest + 1%)",
+      "19.5 سنة|19.5 yrs",
+      "8,887"
+     ],
+     [
+      "150 $|$150",
+      "56 شهراً|56 mo",
+      "3,322"
+     ],
+     [
+      "250 $|$250",
+      "26 شهراً|26 mo",
+      "1,449"
+     ],
+     [
+      "500 $|$500",
+      "12 شهراً|12 mo",
+      "635"
+     ]
+    ]
+   },
+   "ar": "الأداة الثالثة: جدول فخ الحد الأدنى. دين خمسة آلاف دولار بفائدة أربعة وعشرين بالمئة. بالحد الأدنى: قرابة عشرين عاما، ونحو ثمانية آلاف وتسعمئة فائدة. بمئة وخمسين شهريا: أقل من خمس سنوات. وبمئتين وخمسين: سنتان وشهران فقط، وفائدة نحو ألف وأربعمئة وخمسين.",
+   "en": "Tool three: the minimum-payment trap table. A five-thousand-dollar debt at twenty-four percent. On minimum payments: almost twenty years and about eight thousand nine hundred in interest. At a hundred fifty a month: under five years. At two hundred fifty: just two years and two months, with about fourteen hundred fifty in interest.",
+   "ar_tts": "الْأَدَاةُ الثَّالِثَةُ: جَدْوَلُ فَخِّ الْحَدِّ الْأَدْنَى. دَيْنُ خَمْسَةِ آلَافِ دُولَارٍ بِفَائِدَةِ أَرْبَعَةٍ وَعِشْرِينَ بِالْمِئَةِ. بِالْحَدِّ الْأَدْنَى: قُرَابَةُ عِشْرِينَ عَامًا، وَنَحْوُ ثَمَانِيَةِ آلَافٍ وَتِسْعِمِئَةٍ فَائِدَةً. بِمِئَةٍ وَخَمْسِينَ شَهْرِيًّا: أَقَلُّ مِنْ خَمْسِ سَنَوَاتٍ. وَبِمِئَتَيْنِ وَخَمْسِينَ: سَنَتَانِ وَشَهْرَانِ فَقَطْ، وَفَائِدَةٌ نَحْوَ أَلْفٍ وَأَرْبَعِمِئَةٍ وَخَمْسِينَ."
+  },
+  {
+   "sid": 49,
+   "id": "outro",
+   "chapter": 0,
+   "scene": "char",
+   "clip": "ZO3",
+   "camera": "punch_in",
+   "card": {
+    "type": "gift",
+    "big": "EP03",
+    "ar": "الحلقة القادمة: البنوك المركزية والفائدة وسعر الصرف",
+    "en": "Next: central banks, interest rates & exchange rates"
+   },
+   "ar": "في الحلقة القادمة: كيف تتحكم البنوك المركزية بأسعار الفائدة، وكيف يصل قرارها إلى سعر الصرف وإلى جيبك مباشرة. اكتب في التعليقات: كم سنة يحتاج دينك أو استثمارك ليتضاعف بقاعدة الاثنين والسبعين؟ وتذكر: هذا محتوى تعليمي، وليس نصيحة مالية. تابع كابتن جنتلمان!",
+   "en": "Next episode: how central banks control interest rates, and how their decisions reach the exchange rate and your pocket directly. Tell me in the comments: how many years does your debt or investment take to double with the Rule of 72? Remember, this is educational content, not financial advice. Follow Captain Gentleman.",
+   "ar_tts": "فِي الْحَلْقَةِ الْقَادِمَةِ: كَيْفَ تَتَحَكَّمُ الْبُنُوكُ الْمَرْكَزِيَّةُ بِأَسْعَارِ الْفَائِدَةِ، وَكَيْفَ يَصِلُ قَرَارُهَا إِلَى سِعْرِ الصَّرْفِ وَإِلَى جَيْبِكَ مُبَاشَرَةً. اكْتُبْ فِي التَّعْلِيقَاتِ: كَمْ سَنَةً يَحْتَاجُ دَيْنُكَ أَوِ اسْتِثْمَارُكَ لِيَتَضَاعَفَ بِقَاعِدَةِ الِاثْنَيْنِ وَالسَّبْعِينَ؟ وَتَذَكَّرْ: هَذَا مُحْتَوًى تَعْلِيمِيٌّ، وَلَيْسَ نَصِيحَةً مَالِيَّةً. تَابِعْ كَابْتِن جِنتِل مَان!"
+  }
+ ],
+ "delivery": "Gemini TTS Charon (Omar 2026-12-13): Fusha read from ar_tts with full tashkeel; clean natural pauses only (no sigh, no synthetic breath); calm vs strong contrast; master -14.0 LUFS, TP <= -1 dBTP",
+ "yt_title_ar": "الفائدة المركبة بالأرقام: كيف تصنع ثروتك أو تبتلع راتبك؟",
+ "yt_title_en": "Compound Interest Explained: How It Builds Wealth or Crushes Debt",
+ "hook_line_ar": "الفائدة المركبة بشرح كابتن جنتلمان: 10,000 دولار بفائدة 8% تصبح أكثر من 217,000 بعد 40 عاماً… والمعادلة نفسها تُبقي دين بطاقة قيمته 5,000 دولار قرابة 20 عاماً.",
+ "hook_line_en": "Compound interest explained by Captain Gentleman: $10,000 at 8% grows past $217,000 in 40 years, and the same math can keep a $5,000 card balance alive for almost 20 years.",
+ "promise_ar": "في نحو {mins} دقيقة: 7 فصول من الفائدة على الفائدة ومعادلة النمو، إلى قوة الزمن وفخ بطاقات الائتمان وAPR مقابل APY والتضخم وأشهر أخطاء الحساب، ثم هديتك: 3 أدوات عملية (قاعدة 72، محوّل APR إلى APY، جدول فخ الحد الأدنى).",
+ "promise_en": "In about {mins} minutes: 7 chapters from interest on interest and the growth formula to the power of time, the credit card trap, APR vs APY, inflation and the most common math mistakes, then your bonus: 3 practical tools (Rule of 72, APR-to-APY converter, minimum-payment trap table).",
+ "hashtags": [
+  "#اقتصاد",
+  "#الفائدة_المركبة",
+  "#كابتن_جنتلمان",
+  "#اقتصاد_مبسط",
+  "#CompoundInterest",
+  "#PersonalFinance",
+  "#CaptainGentleman"
+ ],
+ "tags": [
+  "الفائدة المركبة",
+  "قاعدة 72",
+  "بطاقات الائتمان",
+  "APR",
+  "APY",
+  "العائد الحقيقي",
+  "الادخار",
+  "اقتصاد",
+  "شرح اقتصادي",
+  "compound interest explained",
+  "rule of 72",
+  "credit card interest",
+  "Captain Gentleman",
+  "كابتن جنتلمان",
+  "TREND CUT"
+ ],
+ "pinned_ar": "هديتك من الحلقة: عدد سنوات التضاعف ≈ 72 ÷ نسبة الفائدة\nاحسبها لدينك أو لاستثمارك واكتب النتيجة في التعليقات 👇 والحلقة القادمة: البنوك المركزية والفائدة وسعر الصرف.\nكل الحلقات: https://www.youtube.com/@Trende_plus/videos\nمحتوى تعليمي وليس نصيحة مالية.",
+ "pinned_en": "Your bonus from this episode: years to double ≈ 72 ÷ interest rate\nRun it for your debt or your investment and post the result in the comments 👇 Next episode: central banks, interest rates and exchange rates.\nAll episodes: https://www.youtube.com/@Trende_plus/videos\nEducational content, not financial advice.",
+ "meta_intro_ar": "المقدمة: 10 آلاف دولار أصبحت 217 ألفاً",
+ "meta_intro_en": "Intro: $10K became $217K",
+ "meta_gift_ar": "هديتك: 3 أدوات عملية (قاعدة 72، محوّل APR إلى APY، جدول فخ الحد الأدنى)",
+ "meta_gift_en": "Bonus toolkit: Rule of 72, APR-to-APY converter, minimum-payment trap table"
+}

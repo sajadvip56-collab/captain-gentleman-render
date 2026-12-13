@@ -1,0 +1,1089 @@
+{
+ "version": 1,
+ "created": "2026-12-12",
+ "rule": "Only the clothing changes daily. Odd days = formal suit (F1..F15), even days = sporty outfit (S1..S15). 30 distinct outfits, zero repeats within 30 days. Character identity NEVER changes: same master face (/workspace/captain-gentleman-local-videos/keyframes_front/captain_gentleman_master_ref.png), same subject mask/silhouette pipeline, same 3-second masked X-ray opening. Each day also has a unique (non-repeating within 30 days) main studio lighting setup + RGB accent combination: background glow behind the masked character, LED corner accents, white key on the character. Day 1 = green background + red corners + white character key.",
+ "how_to_use": "Before generating a new daily clip: take the first entry with status 'unused' (lowest day), put its outfit text into the wardrobe line of the keyframe prompt (replacing keep_line), pass the master face as reference image, then set status='used', used_on=<date>, used_for=<video id>. After day 30, start a new 30-day cycle. produce.py reads main_light/rgb_accents of the day assigned to the video (used_for) or assigns the next unused day.",
+ "note": "The 9 existing raw clips (ZI2..ZO5) were already generated in Outfit F1; the rotation applies to newly generated clips from day 2 on.",
+ "days": [
+  {
+   "day": 1,
+   "planned_date": "2026-12-12",
+   "category": "formal_suit",
+   "outfit_id": "F1",
+   "outfit": "Classic: deep navy velvet coat, blue-and-gold brocade tricorne with gold tassels, round gold-rimmed blue-stone brooch, blue-and-gold diamond waistcoat, dark cravat (as in ZI1.mp4)",
+   "status": "used",
+   "used_on": "2026-12-12",
+   "used_for": "ZI1",
+   "main_light": {
+    "setup": "45° front-left soft key, 5600K neutral white",
+    "key_side": "left",
+    "key_rgb": [
+     255,
+     255,
+     255
+    ],
+    "mood": "confident, clean",
+    "character_key": "white/neutral key shaping the character (applied inside subject mask only)"
+   },
+   "rgb_accents": {
+    "background": "green",
+    "background_rgb": [
+     40,
+     255,
+     120
+    ],
+    "corners": "red",
+    "corners_rgb": [
+     255,
+     40,
+     50
+    ],
+    "character_key": "white"
+   }
+  },
+  {
+   "day": 2,
+   "planned_date": "2026-12-13",
+   "category": "sporty",
+   "outfit_id": "S1",
+   "outfit": "Navy track jacket with thin gold stripes, white crew-neck tee",
+   "status": "unused",
+   "used_on": null,
+   "used_for": null,
+   "main_light": {
+    "setup": "45° front-right soft key, 5200K soft white",
+    "key_side": "right",
+    "key_rgb": [
+     255,
+     250,
+     242
+    ],
+    "mood": "warm storytelling",
+    "character_key": "white/neutral key shaping the character (applied inside subject mask only)"
+   },
+   "rgb_accents": {
+    "background": "teal",
+    "background_rgb": [
+     0,
+     220,
+     200
+    ],
+    "corners": "red",
+    "corners_rgb": [
+     255,
+     40,
+     50
+    ],
+    "character_key": "white"
+   }
+  },
+  {
+   "day": 3,
+   "planned_date": "2026-12-14",
+   "category": "formal_suit",
+   "outfit_id": "F2",
+   "outfit": "Charcoal three-piece wool suit, burgundy silk tie, gold tie bar, white pocket square",
+   "status": "unused",
+   "used_on": null,
+   "used_for": null,
+   "main_light": {
+    "setup": "30° high front-left key, 6000K crisp white",
+    "key_side": "left",
+    "key_rgb": [
+     246,
+     250,
+     255
+    ],
+    "mood": "sharp, analytical",
+    "character_key": "white/neutral key shaping the character (applied inside subject mask only)"
+   },
+   "rgb_accents": {
+    "background": "blue",
+    "background_rgb": [
+     50,
+     120,
+     255
+    ],
+    "corners": "gold",
+    "corners_rgb": [
+     255,
+     200,
+     60
+    ],
+    "character_key": "white"
+   }
+  },
+  {
+   "day": 4,
+   "planned_date": "2026-12-15",
+   "category": "sporty",
+   "outfit_id": "S2",
+   "outfit": "Grey merino quarter-zip pullover, navy chino-style joggers",
+   "status": "unused",
+   "used_on": null,
+   "used_for": null,
+   "main_light": {
+    "setup": "30° front-right key + top fill, 4800K warm white",
+    "key_side": "right",
+    "key_rgb": [
+     255,
+     244,
+     228
+    ],
+    "mood": "calm, trustworthy",
+    "character_key": "white/neutral key shaping the character (applied inside subject mask only)"
+   },
+   "rgb_accents": {
+    "background": "purple",
+    "background_rgb": [
+     150,
+     70,
+     255
+    ],
+    "corners": "gold",
+    "corners_rgb": [
+     255,
+     200,
+     60
+    ],
+    "character_key": "white"
+   }
+  },
+  {
+   "day": 5,
+   "planned_date": "2026-12-16",
+   "category": "formal_suit",
+   "outfit_id": "F3",
+   "outfit": "Midnight-blue double-breasted suit with peak lapels, crisp white shirt, navy grenadine tie",
+   "status": "unused",
+   "used_on": null,
+   "used_for": null,
+   "main_light": {
+    "setup": "frontal butterfly key, 5600K white",
+    "key_side": "left",
+    "key_rgb": [
+     255,
+     255,
+     255
+    ],
+    "mood": "premium host",
+    "character_key": "white/neutral key shaping the character (applied inside subject mask only)"
+   },
+   "rgb_accents": {
+    "background": "magenta",
+    "background_rgb": [
+     255,
+     60,
+     200
+    ],
+    "corners": "blue",
+    "corners_rgb": [
+     60,
+     110,
+     255
+    ],
+    "character_key": "white"
+   }
+  },
+  {
+   "day": 6,
+   "planned_date": "2026-12-17",
+   "category": "sporty",
+   "outfit_id": "S3",
+   "outfit": "Black technical windbreaker with gold zip pulls, dark grey hoodie underneath",
+   "status": "unused",
+   "used_on": null,
+   "used_for": null,
+   "main_light": {
+    "setup": "Rembrandt key 45° right, 5000K",
+    "key_side": "right",
+    "key_rgb": [
+     255,
+     248,
+     236
+    ],
+    "mood": "dramatic insight",
+    "character_key": "white/neutral key shaping the character (applied inside subject mask only)"
+   },
+   "rgb_accents": {
+    "background": "amber",
+    "background_rgb": [
+     255,
+     170,
+     40
+    ],
+    "corners": "orange",
+    "corners_rgb": [
+     255,
+     110,
+     30
+    ],
+    "character_key": "white"
+   }
+  },
+  {
+   "day": 7,
+   "planned_date": "2026-12-18",
+   "category": "formal_suit",
+   "outfit_id": "F4",
+   "outfit": "Dark green tweed three-piece with brass buttons, cream shirt, brown knit tie",
+   "status": "unused",
+   "used_on": null,
+   "used_for": null,
+   "main_light": {
+    "setup": "45° front-left soft key, 5600K neutral white",
+    "key_side": "left",
+    "key_rgb": [
+     255,
+     255,
+     255
+    ],
+    "mood": "confident, clean",
+    "character_key": "white/neutral key shaping the character (applied inside subject mask only)"
+   },
+   "rgb_accents": {
+    "background": "cyan",
+    "background_rgb": [
+     40,
+     220,
+     255
+    ],
+    "corners": "pink",
+    "corners_rgb": [
+     255,
+     80,
+     160
+    ],
+    "character_key": "white"
+   }
+  },
+  {
+   "day": 8,
+   "planned_date": "2026-12-19",
+   "category": "sporty",
+   "outfit_id": "S4",
+   "outfit": "White polo shirt with navy collar tipping, light grey sweat-shorts-style trousers kept off-frame",
+   "status": "unused",
+   "used_on": null,
+   "used_for": null,
+   "main_light": {
+    "setup": "45° front-right soft key, 5200K soft white",
+    "key_side": "right",
+    "key_rgb": [
+     255,
+     250,
+     242
+    ],
+    "mood": "warm storytelling",
+    "character_key": "white/neutral key shaping the character (applied inside subject mask only)"
+   },
+   "rgb_accents": {
+    "background": "emerald",
+    "background_rgb": [
+     20,
+     200,
+     90
+    ],
+    "corners": "red",
+    "corners_rgb": [
+     255,
+     40,
+     50
+    ],
+    "character_key": "white"
+   }
+  },
+  {
+   "day": 9,
+   "planned_date": "2026-12-20",
+   "category": "formal_suit",
+   "outfit_id": "F5",
+   "outfit": "Black tuxedo with satin shawl lapel, white wing-collar shirt, black bow tie",
+   "status": "unused",
+   "used_on": null,
+   "used_for": null,
+   "main_light": {
+    "setup": "30° high front-left key, 6000K crisp white",
+    "key_side": "left",
+    "key_rgb": [
+     246,
+     250,
+     255
+    ],
+    "mood": "sharp, analytical",
+    "character_key": "white/neutral key shaping the character (applied inside subject mask only)"
+   },
+   "rgb_accents": {
+    "background": "violet",
+    "background_rgb": [
+     120,
+     80,
+     255
+    ],
+    "corners": "gold",
+    "corners_rgb": [
+     255,
+     200,
+     60
+    ],
+    "character_key": "white"
+   }
+  },
+  {
+   "day": 10,
+   "planned_date": "2026-12-21",
+   "category": "sporty",
+   "outfit_id": "S5",
+   "outfit": "Forest-green fleece half-zip, cream thermal long-sleeve",
+   "status": "unused",
+   "used_on": null,
+   "used_for": null,
+   "main_light": {
+    "setup": "30° front-right key + top fill, 4800K warm white",
+    "key_side": "right",
+    "key_rgb": [
+     255,
+     244,
+     228
+    ],
+    "mood": "calm, trustworthy",
+    "character_key": "white/neutral key shaping the character (applied inside subject mask only)"
+   },
+   "rgb_accents": {
+    "background": "orange",
+    "background_rgb": [
+     255,
+     120,
+     30
+    ],
+    "corners": "purple",
+    "corners_rgb": [
+     170,
+     60,
+     255
+    ],
+    "character_key": "white"
+   }
+  },
+  {
+   "day": 11,
+   "planned_date": "2026-12-22",
+   "category": "formal_suit",
+   "outfit_id": "F6",
+   "outfit": "Light grey flannel suit, pale blue shirt, navy polka-dot tie, navy pocket square",
+   "status": "unused",
+   "used_on": null,
+   "used_for": null,
+   "main_light": {
+    "setup": "frontal butterfly key, 5600K white",
+    "key_side": "left",
+    "key_rgb": [
+     255,
+     255,
+     255
+    ],
+    "mood": "premium host",
+    "character_key": "white/neutral key shaping the character (applied inside subject mask only)"
+   },
+   "rgb_accents": {
+    "background": "green",
+    "background_rgb": [
+     40,
+     255,
+     120
+    ],
+    "corners": "blue",
+    "corners_rgb": [
+     60,
+     110,
+     255
+    ],
+    "character_key": "white"
+   }
+  },
+  {
+   "day": 12,
+   "planned_date": "2026-12-23",
+   "category": "sporty",
+   "outfit_id": "S6",
+   "outfit": "Navy baseball-style bomber jacket with gold cuffs, plain white tee",
+   "status": "unused",
+   "used_on": null,
+   "used_for": null,
+   "main_light": {
+    "setup": "Rembrandt key 45° right, 5000K",
+    "key_side": "right",
+    "key_rgb": [
+     255,
+     248,
+     236
+    ],
+    "mood": "dramatic insight",
+    "character_key": "white/neutral key shaping the character (applied inside subject mask only)"
+   },
+   "rgb_accents": {
+    "background": "teal",
+    "background_rgb": [
+     0,
+     220,
+     200
+    ],
+    "corners": "orange",
+    "corners_rgb": [
+     255,
+     110,
+     30
+    ],
+    "character_key": "white"
+   }
+  },
+  {
+   "day": 13,
+   "planned_date": "2026-12-24",
+   "category": "formal_suit",
+   "outfit_id": "F7",
+   "outfit": "Burgundy velvet dinner jacket, black trousers, black silk bow tie, gold cufflinks",
+   "status": "unused",
+   "used_on": null,
+   "used_for": null,
+   "main_light": {
+    "setup": "45° front-left soft key, 5600K neutral white",
+    "key_side": "left",
+    "key_rgb": [
+     255,
+     255,
+     255
+    ],
+    "mood": "confident, clean",
+    "character_key": "white/neutral key shaping the character (applied inside subject mask only)"
+   },
+   "rgb_accents": {
+    "background": "blue",
+    "background_rgb": [
+     50,
+     120,
+     255
+    ],
+    "corners": "pink",
+    "corners_rgb": [
+     255,
+     80,
+     160
+    ],
+    "character_key": "white"
+   }
+  },
+  {
+   "day": 14,
+   "planned_date": "2026-12-25",
+   "category": "sporty",
+   "outfit_id": "S7",
+   "outfit": "Charcoal crew-neck sweatshirt with subtle gold monogram, black joggers",
+   "status": "unused",
+   "used_on": null,
+   "used_for": null,
+   "main_light": {
+    "setup": "45° front-right soft key, 5200K soft white",
+    "key_side": "right",
+    "key_rgb": [
+     255,
+     250,
+     242
+    ],
+    "mood": "warm storytelling",
+    "character_key": "white/neutral key shaping the character (applied inside subject mask only)"
+   },
+   "rgb_accents": {
+    "background": "purple",
+    "background_rgb": [
+     150,
+     70,
+     255
+    ],
+    "corners": "red",
+    "corners_rgb": [
+     255,
+     40,
+     50
+    ],
+    "character_key": "white"
+   }
+  },
+  {
+   "day": 15,
+   "planned_date": "2026-12-26",
+   "category": "formal_suit",
+   "outfit_id": "F8",
+   "outfit": "Navy pinstripe two-piece suit, white spread-collar shirt, gold paisley tie",
+   "status": "unused",
+   "used_on": null,
+   "used_for": null,
+   "main_light": {
+    "setup": "30° high front-left key, 6000K crisp white",
+    "key_side": "left",
+    "key_rgb": [
+     246,
+     250,
+     255
+    ],
+    "mood": "sharp, analytical",
+    "character_key": "white/neutral key shaping the character (applied inside subject mask only)"
+   },
+   "rgb_accents": {
+    "background": "magenta",
+    "background_rgb": [
+     255,
+     60,
+     200
+    ],
+    "corners": "gold",
+    "corners_rgb": [
+     255,
+     200,
+     60
+    ],
+    "character_key": "white"
+   }
+  },
+  {
+   "day": 16,
+   "planned_date": "2026-12-27",
+   "category": "sporty",
+   "outfit_id": "S8",
+   "outfit": "Light-blue performance running jacket, white base layer",
+   "status": "unused",
+   "used_on": null,
+   "used_for": null,
+   "main_light": {
+    "setup": "30° front-right key + top fill, 4800K warm white",
+    "key_side": "right",
+    "key_rgb": [
+     255,
+     244,
+     228
+    ],
+    "mood": "calm, trustworthy",
+    "character_key": "white/neutral key shaping the character (applied inside subject mask only)"
+   },
+   "rgb_accents": {
+    "background": "amber",
+    "background_rgb": [
+     255,
+     170,
+     40
+    ],
+    "corners": "purple",
+    "corners_rgb": [
+     170,
+     60,
+     255
+    ],
+    "character_key": "white"
+   }
+  },
+  {
+   "day": 17,
+   "planned_date": "2026-12-28",
+   "category": "formal_suit",
+   "outfit_id": "F9",
+   "outfit": "Camel overcoat over a dark brown suit, cream turtleneck",
+   "status": "unused",
+   "used_on": null,
+   "used_for": null,
+   "main_light": {
+    "setup": "frontal butterfly key, 5600K white",
+    "key_side": "left",
+    "key_rgb": [
+     255,
+     255,
+     255
+    ],
+    "mood": "premium host",
+    "character_key": "white/neutral key shaping the character (applied inside subject mask only)"
+   },
+   "rgb_accents": {
+    "background": "cyan",
+    "background_rgb": [
+     40,
+     220,
+     255
+    ],
+    "corners": "blue",
+    "corners_rgb": [
+     60,
+     110,
+     255
+    ],
+    "character_key": "white"
+   }
+  },
+  {
+   "day": 18,
+   "planned_date": "2026-12-29",
+   "category": "sporty",
+   "outfit_id": "S9",
+   "outfit": "Burgundy zip-up hoodie, grey marl tee",
+   "status": "unused",
+   "used_on": null,
+   "used_for": null,
+   "main_light": {
+    "setup": "Rembrandt key 45° right, 5000K",
+    "key_side": "right",
+    "key_rgb": [
+     255,
+     248,
+     236
+    ],
+    "mood": "dramatic insight",
+    "character_key": "white/neutral key shaping the character (applied inside subject mask only)"
+   },
+   "rgb_accents": {
+    "background": "emerald",
+    "background_rgb": [
+     20,
+     200,
+     90
+    ],
+    "corners": "orange",
+    "corners_rgb": [
+     255,
+     110,
+     30
+    ],
+    "character_key": "white"
+   }
+  },
+  {
+   "day": 19,
+   "planned_date": "2026-12-30",
+   "category": "formal_suit",
+   "outfit_id": "F10",
+   "outfit": "Prince-of-Wales check grey suit, white shirt, forest-green tie",
+   "status": "unused",
+   "used_on": null,
+   "used_for": null,
+   "main_light": {
+    "setup": "45° front-left soft key, 5600K neutral white",
+    "key_side": "left",
+    "key_rgb": [
+     255,
+     255,
+     255
+    ],
+    "mood": "confident, clean",
+    "character_key": "white/neutral key shaping the character (applied inside subject mask only)"
+   },
+   "rgb_accents": {
+    "background": "violet",
+    "background_rgb": [
+     120,
+     80,
+     255
+    ],
+    "corners": "pink",
+    "corners_rgb": [
+     255,
+     80,
+     160
+    ],
+    "character_key": "white"
+   }
+  },
+  {
+   "day": 20,
+   "planned_date": "2026-12-31",
+   "category": "sporty",
+   "outfit_id": "S10",
+   "outfit": "Olive utility overshirt, black performance tee",
+   "status": "unused",
+   "used_on": null,
+   "used_for": null,
+   "main_light": {
+    "setup": "45° front-right soft key, 5200K soft white",
+    "key_side": "right",
+    "key_rgb": [
+     255,
+     250,
+     242
+    ],
+    "mood": "warm storytelling",
+    "character_key": "white/neutral key shaping the character (applied inside subject mask only)"
+   },
+   "rgb_accents": {
+    "background": "orange",
+    "background_rgb": [
+     255,
+     120,
+     30
+    ],
+    "corners": "red",
+    "corners_rgb": [
+     255,
+     40,
+     50
+    ],
+    "character_key": "white"
+   }
+  },
+  {
+   "day": 21,
+   "planned_date": "2027-01-01",
+   "category": "formal_suit",
+   "outfit_id": "F11",
+   "outfit": "Ivory linen summer suit, light blue shirt, tan knit tie, brown leather belt",
+   "status": "unused",
+   "used_on": null,
+   "used_for": null,
+   "main_light": {
+    "setup": "30° high front-left key, 6000K crisp white",
+    "key_side": "left",
+    "key_rgb": [
+     246,
+     250,
+     255
+    ],
+    "mood": "sharp, analytical",
+    "character_key": "white/neutral key shaping the character (applied inside subject mask only)"
+   },
+   "rgb_accents": {
+    "background": "green",
+    "background_rgb": [
+     40,
+     255,
+     120
+    ],
+    "corners": "gold",
+    "corners_rgb": [
+     255,
+     200,
+     60
+    ],
+    "character_key": "white"
+   }
+  },
+  {
+   "day": 22,
+   "planned_date": "2027-01-02",
+   "category": "sporty",
+   "outfit_id": "S11",
+   "outfit": "Cream cable-knit sport sweater with navy collar stripe",
+   "status": "unused",
+   "used_on": null,
+   "used_for": null,
+   "main_light": {
+    "setup": "30° front-right key + top fill, 4800K warm white",
+    "key_side": "right",
+    "key_rgb": [
+     255,
+     244,
+     228
+    ],
+    "mood": "calm, trustworthy",
+    "character_key": "white/neutral key shaping the character (applied inside subject mask only)"
+   },
+   "rgb_accents": {
+    "background": "teal",
+    "background_rgb": [
+     0,
+     220,
+     200
+    ],
+    "corners": "purple",
+    "corners_rgb": [
+     170,
+     60,
+     255
+    ],
+    "character_key": "white"
+   }
+  },
+  {
+   "day": 23,
+   "planned_date": "2027-01-03",
+   "category": "formal_suit",
+   "outfit_id": "F12",
+   "outfit": "Royal-blue frock coat with gold embroidery, white jabot cravat, gold waistcoat",
+   "status": "unused",
+   "used_on": null,
+   "used_for": null,
+   "main_light": {
+    "setup": "frontal butterfly key, 5600K white",
+    "key_side": "left",
+    "key_rgb": [
+     255,
+     255,
+     255
+    ],
+    "mood": "premium host",
+    "character_key": "white/neutral key shaping the character (applied inside subject mask only)"
+   },
+   "rgb_accents": {
+    "background": "blue",
+    "background_rgb": [
+     50,
+     120,
+     255
+    ],
+    "corners": "purple",
+    "corners_rgb": [
+     170,
+     60,
+     255
+    ],
+    "character_key": "white"
+   }
+  },
+  {
+   "day": 24,
+   "planned_date": "2027-01-04",
+   "category": "sporty",
+   "outfit_id": "S12",
+   "outfit": "Royal-blue rugby shirt with white collar and gold stripe",
+   "status": "unused",
+   "used_on": null,
+   "used_for": null,
+   "main_light": {
+    "setup": "Rembrandt key 45° right, 5000K",
+    "key_side": "right",
+    "key_rgb": [
+     255,
+     248,
+     236
+    ],
+    "mood": "dramatic insight",
+    "character_key": "white/neutral key shaping the character (applied inside subject mask only)"
+   },
+   "rgb_accents": {
+    "background": "purple",
+    "background_rgb": [
+     150,
+     70,
+     255
+    ],
+    "corners": "orange",
+    "corners_rgb": [
+     255,
+     110,
+     30
+    ],
+    "character_key": "white"
+   }
+  },
+  {
+   "day": 25,
+   "planned_date": "2027-01-05",
+   "category": "formal_suit",
+   "outfit_id": "F13",
+   "outfit": "Slate-blue three-piece with double-breasted waistcoat, white shirt, silver tie",
+   "status": "unused",
+   "used_on": null,
+   "used_for": null,
+   "main_light": {
+    "setup": "45° front-left soft key, 5600K neutral white",
+    "key_side": "left",
+    "key_rgb": [
+     255,
+     255,
+     255
+    ],
+    "mood": "confident, clean",
+    "character_key": "white/neutral key shaping the character (applied inside subject mask only)"
+   },
+   "rgb_accents": {
+    "background": "magenta",
+    "background_rgb": [
+     255,
+     60,
+     200
+    ],
+    "corners": "pink",
+    "corners_rgb": [
+     255,
+     80,
+     160
+    ],
+    "character_key": "white"
+   }
+  },
+  {
+   "day": 26,
+   "planned_date": "2027-01-06",
+   "category": "sporty",
+   "outfit_id": "S13",
+   "outfit": "Black puffer vest over a navy long-sleeve henley",
+   "status": "unused",
+   "used_on": null,
+   "used_for": null,
+   "main_light": {
+    "setup": "45° front-right soft key, 5200K soft white",
+    "key_side": "right",
+    "key_rgb": [
+     255,
+     250,
+     242
+    ],
+    "mood": "warm storytelling",
+    "character_key": "white/neutral key shaping the character (applied inside subject mask only)"
+   },
+   "rgb_accents": {
+    "background": "amber",
+    "background_rgb": [
+     255,
+     170,
+     40
+    ],
+    "corners": "red",
+    "corners_rgb": [
+     255,
+     40,
+     50
+    ],
+    "character_key": "white"
+   }
+  },
+  {
+   "day": 27,
+   "planned_date": "2027-01-07",
+   "category": "formal_suit",
+   "outfit_id": "F14",
+   "outfit": "Black Nehru-collar formal jacket with gold buttons, black trousers",
+   "status": "unused",
+   "used_on": null,
+   "used_for": null,
+   "main_light": {
+    "setup": "30° high front-left key, 6000K crisp white",
+    "key_side": "left",
+    "key_rgb": [
+     246,
+     250,
+     255
+    ],
+    "mood": "sharp, analytical",
+    "character_key": "white/neutral key shaping the character (applied inside subject mask only)"
+   },
+   "rgb_accents": {
+    "background": "cyan",
+    "background_rgb": [
+     40,
+     220,
+     255
+    ],
+    "corners": "gold",
+    "corners_rgb": [
+     255,
+     200,
+     60
+    ],
+    "character_key": "white"
+   }
+  },
+  {
+   "day": 28,
+   "planned_date": "2027-01-08",
+   "category": "sporty",
+   "outfit_id": "S14",
+   "outfit": "Sand-colored lightweight anorak, white crew tee",
+   "status": "unused",
+   "used_on": null,
+   "used_for": null,
+   "main_light": {
+    "setup": "30° front-right key + top fill, 4800K warm white",
+    "key_side": "right",
+    "key_rgb": [
+     255,
+     244,
+     228
+    ],
+    "mood": "calm, trustworthy",
+    "character_key": "white/neutral key shaping the character (applied inside subject mask only)"
+   },
+   "rgb_accents": {
+    "background": "emerald",
+    "background_rgb": [
+     20,
+     200,
+     90
+    ],
+    "corners": "purple",
+    "corners_rgb": [
+     170,
+     60,
+     255
+    ],
+    "character_key": "white"
+   }
+  },
+  {
+   "day": 29,
+   "planned_date": "2027-01-09",
+   "category": "formal_suit",
+   "outfit_id": "F15",
+   "outfit": "Oxblood herringbone suit, light pink shirt, navy knit tie",
+   "status": "unused",
+   "used_on": null,
+   "used_for": null,
+   "main_light": {
+    "setup": "frontal butterfly key, 5600K white",
+    "key_side": "left",
+    "key_rgb": [
+     255,
+     255,
+     255
+    ],
+    "mood": "premium host",
+    "character_key": "white/neutral key shaping the character (applied inside subject mask only)"
+   },
+   "rgb_accents": {
+    "background": "violet",
+    "background_rgb": [
+     120,
+     80,
+     255
+    ],
+    "corners": "blue",
+    "corners_rgb": [
+     60,
+     110,
+     255
+    ],
+    "character_key": "white"
+   }
+  },
+  {
+   "day": 30,
+   "planned_date": "2027-01-10",
+   "category": "sporty",
+   "outfit_id": "S15",
+   "outfit": "Teal training jacket with gold piping, grey tee",
+   "status": "unused",
+   "used_on": null,
+   "used_for": null,
+   "main_light": {
+    "setup": "Rembrandt key 45° right, 5000K",
+    "key_side": "right",
+    "key_rgb": [
+     255,
+     248,
+     236
+    ],
+    "mood": "dramatic insight",
+    "character_key": "white/neutral key shaping the character (applied inside subject mask only)"
+   },
+   "rgb_accents": {
+    "background": "orange",
+    "background_rgb": [
+     255,
+     120,
+     30
+    ],
+    "corners": "blue",
+    "corners_rgb": [
+     60,
+     110,
+     255
+    ],
+    "character_key": "white"
+   }
+  }
+ ]
+}
