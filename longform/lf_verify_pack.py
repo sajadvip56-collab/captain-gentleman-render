@@ -30,12 +30,12 @@ def text(d, xy, s, f, fill, rtl, anchor_right=None):
     if anchor_right is not None:
         w = d.textlength(s, font=f, **kw); xy = (anchor_right - w, xy[1])
     d.text(xy, s, font=f, fill=fill, **kw)
-mid = {s["id"]: (s["startMs"] + s["endMs"]) / 2000 for s in tl["segs"]}
+mid = {l: {s["id"]: (s["startMs"] + s["endMs"]) / 2000 for s in tl["langs"][l]["segs"]} for l in ("ar", "en")}
 res = {}
 for lang in ("ar", "en"):
     v = os.path.join(FINAL, f"{ep}_longform_{lang.upper()}.mp4"); rtl = lang == "ar"; tmp = os.path.join(out, "_frames"); os.makedirs(tmp, exist_ok=True)
     fx = [exact(v, n, os.path.join(tmp, f"{lang}_n{n}.png")) for n in (30, 31, 106)]
-    scenes = [grab(v, mid[k], os.path.join(tmp, f"{lang}_{k}.png")) for k in ("c1c", "c2a", "c4b", "gift2")]
+    scenes = [grab(v, mid[lang][k], os.path.join(tmp, f"{lang}_{k}.png")) for k in ("c1c", "c2a", "c4b", "gift2")]
     title = meta["title_ar" if rtl else "title_en"]; ch = "TREND CUT · كابتن جنتلمان" if rtl else "TREND CUT · Captain Gentleman"
     badge = "غير مدرج — نسخة تحقق خاصة" if rtl else "UNLISTED — private verification copy"
     dur = meta["duration_s"]; dtxt = f"{int(dur // 60)}:{int(dur % 60):02d}"
