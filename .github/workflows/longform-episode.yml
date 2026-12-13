@@ -322,7 +322,7 @@ jobs:
           import json, os
           ep = os.environ["EP"]; q = json.load(open(f"/workspace/captain-gentleman-final/qa/{ep}/qa_report.json"))
           print(f"### {ep} rendered - auto QA: {'PASS' if q['auto_pass'] else 'FAIL'}")
-          print(f"- Duration: {q['duration_min']} min (13-16 required: {q['duration_13_16_min']})")
+          print(f"- Duration AR: {q['duration_min']['ar']} min, EN: {q['duration_min']['en']} min (per-language gate: {q['duration_gate']})")
           for f, v in q["files"].items():
               print(f"- {f}: {v['I_LUFS']} LUFS, TP {v['TP_dBTP']} dBTP, checks {'ok' if all(v['checks'].values()) else v['checks']}")
           print(f"- Files: release **{ep.lower()}-assets** (AR/EN mp4, metadata, QA PNGs zip)")
