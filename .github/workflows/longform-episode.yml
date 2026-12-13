@@ -156,7 +156,8 @@ jobs:
         run: |
           set -euo pipefail
           DAY=${{ needs.tts.outputs.day }}
-          gh release download pipeline-assets-v1 -D /workspace/captain-gentleman-local-videos/videos_front --pattern '*.mp4' --clobber
+          (cd assets/source_clips && sha256sum -c SHA256SUMS.txt)
+          cp assets/source_clips/*.mp4 /workspace/captain-gentleman-local-videos/videos_front/
           ls /workspace/captain-gentleman-local-videos/videos_front
           python longform/build_plates.py                       # day 1: rembg masks + plates (reused by every other day)
           if [ "$DAY" != "1" ]; then python longform/build_plates.py --day "$DAY"; fi

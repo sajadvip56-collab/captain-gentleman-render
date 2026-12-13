@@ -68,3 +68,6 @@ longform/work/*/tts_groups/
 longform/work/plates*/
 remotion-zi1/public/lf/*
 !remotion-zi1/public/lf/.gitkeep
+
+# source clips are kept in git for the public render repo
+!assets/source_clips/*.mp4

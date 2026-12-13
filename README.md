@@ -11,7 +11,7 @@ Actions → **Long-form episode** → Run workflow:
 1. `stage = tts` — voice only (8 Gemini requests) + listening sample artifact and speech length in the run summary.
 2. `stage = full` — voice + plates + AR/EN renders in parallel + audio mix, mux, QA, metadata, verification pack.
 
-Needs the repository secret `GEMINI_API_KEY`. Source clips come from the release `pipeline-assets-v1`.
+Needs the repository secret `GEMINI_API_KEY`. Source clips live in `assets/source_clips/` (checked with `SHA256SUMS.txt`).
 
 ## Write a new episode
 Add `longform/epNN_script.json` with the same schema as `ep02_script.json` (50 segments, same ids/scenes as EP01), then check it:
