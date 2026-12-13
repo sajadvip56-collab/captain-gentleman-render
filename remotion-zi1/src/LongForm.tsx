@@ -1,11 +1,17 @@
 import React, { useEffect, useState } from "react";
 import { AbsoluteFill, OffthreadVideo, Sequence, Loop, continueRender, delayRender, interpolate, spring, staticFile, useCurrentFrame, useVideoConfig, Easing, registerRoot, Composition } from "remotion";
+import { Img } from "remotion";
+import { feature } from "topojson-client";
+import { geoMercator, geoPath, geoArea } from "d3-geo";
+import world from "world-atlas/countries-50m.json";
 
 // Captain Gentleman LONG-FORM composition: same ZI1 visual language (14px cards, Cairo RTL type, amber accents,
 // grade + grain, red LED corners, light leaks, flash cuts, masked-only X-ray in 0–3 s) + per-segment camera angle
 // switching across all 10 front clips + full-screen motion-graphics scenes with picture-in-picture character.
 type Word = { text: string; startMs: number; endMs: number };
-type Seg = { sid: number; id: string; chapter: number; scene: "char" | "full"; clip: string; camera: string; card: any; startMs: number; endMs: number; words: Word[] };
+// geo: flag + map shown when a country/region is named in the narration (Omar's standing rule, 13 Dec 2026)
+type Geo = { flag?: string; countries: string[]; label_ar: string; label_en: string; match_ar?: string[]; match_en?: string[]; hold_s?: number };
+type Seg = { sid: number; id: string; chapter: number; scene: "char" | "full"; clip: string; camera: string; card: any; startMs: number; endMs: number; words: Word[]; geo?: Geo[] };
 export type LFProps = { lang: "ar" | "en"; fps: number; durationInFrames: number; xray: string; xrayFrames: number; flashFrames: number[]; cornerRgb: number[]; loopFrames: number; brandAr: string; brandEn: string; disclaimer: string; chapters: [number, string, string][]; segments: Seg[] };
 
 const AMBER = "#F2C46D", MINT = "#7FE0C8", RADIUS = 14, FONT = "CairoLocal";
@@ -214,6 +220,58 @@ const FullScene: React.FC<{ s: Seg; lang: "ar" | "en"; p: LFProps }> = ({ s, lan
   return (<AbsoluteFill><FullBg rgb={p.cornerRgb} /><Pip clip={s.clip} loopFrames={p.loopFrames} lang={lang} /><Panel lang={lang} title={title} source={c.source} gift={c.gift}>{body}</Panel></AbsoluteFill>);
 };
 
+// ---------- geo: flag + map synced to the spoken country name ----------
+const WORLD: any = feature(world as any, (world as any).objects.countries);
+const norm = (t: string) => t.replace(/[\u064B-\u0652\u0670\u0640]/g, "").replace(/[^\p{L}\p{N}]+/gu, " ").trim().toLowerCase();
+const geoStart = (g: Geo, s: Seg, lang: string, fps: number) => {
+  const keys = ((lang === "ar" ? g.match_ar : g.match_en) || []).map(norm).filter(Boolean);
+  const w = s.words.find((x) => { const n = " " + norm(x.text) + " "; return keys.some((k) => n.includes(" " + k + " ") || norm(x.text).endsWith(k)); });
+  return w ? Math.max(0, f(w.startMs - s.startMs, fps) - 4) : 12;
+};
+const mainland = (ft: any) => {   // fit the map to the largest polygon (mainland), so Alaska/Hawaii or overseas islands do not zoom it out
+  if (ft.geometry.type !== "MultiPolygon") return ft;
+  let best: any = null, ba = -1;
+  for (const c of ft.geometry.coordinates) { const g = { type: "Feature", geometry: { type: "Polygon", coordinates: c } }; const a = geoArea(g as any); if (a > ba) { ba = a; best = g; } }
+  return best;
+};
+const GeoMap: React.FC<{ g: Geo; w: number; h: number; t: number }> = ({ g, w, h, t }) => {
+  const m = React.useMemo(() => {
+    const targets = WORLD.features.filter((x: any) => g.countries.includes(String(x.id)));
+    if (!targets.length) return null;
+    const fit = { type: "FeatureCollection", features: targets.map(mainland) };
+    const pr = geoMercator().fitExtent([[w * 0.28, h * 0.22], [w * 0.72, h * 0.78]], fit as any);   // target in the middle, neighbours around it
+    const path = geoPath(pr);
+    const near = WORLD.features.map((x: any) => ({ id: String(x.id), d: path(x) || "" })).filter((x: any) => x.d && !g.countries.includes(x.id));
+    const tg = targets.map((x: any) => path(x) || ""); const c = path.centroid(fit as any);
+    return { near, tg, c };
+  }, [g, w, h]);
+  if (!m) return null;
+  const pulse = (t * 1.6) % 1;
+  return (<svg width={w} height={h} style={{ display: "block", borderRadius: RADIUS, background: "radial-gradient(circle at 50% 50%, #1d2a3a, #0b1018)" }}>
+    {m.near.map((x: any) => <path key={x.id} d={x.d} fill="rgba(255,255,255,0.10)" stroke="rgba(255,255,255,0.28)" strokeWidth={0.8} />)}
+    {m.tg.map((d: string, i: number) => <path key={i} d={d} fill={AMBER} fillOpacity={0.35 + 0.55 * Math.min(1, t * 3)} stroke="#FFE1A3" strokeWidth={2} style={{ filter: "drop-shadow(0 0 10px rgba(242,196,109,0.75))" }} />)}
+    {isFinite(m.c[0]) ? <circle cx={m.c[0]} cy={m.c[1]} r={8 + pulse * 46} fill="none" stroke={AMBER} strokeWidth={3} opacity={1 - pulse} /> : null}
+  </svg>);
+};
+const GeoBadge: React.FC<{ s: Seg; lang: "ar" | "en" }> = ({ s, lang }) => {
+  const frame = useCurrentFrame(); const { fps } = useVideoConfig(); const len = f(s.endMs - s.startMs, fps);
+  if (!s.geo || !s.geo.length) return null;
+  const full = s.scene === "full"; const side = lang === "ar" ? { left: 56 } : { right: 56 };
+  return (<>{s.geo.map((g, i) => {
+    const st = geoStart(g, s, lang, fps); const en = Math.min(len - 6, st + Math.round((g.hold_s || 3.6) * fps));
+    if (frame < st || frame > en) return null;
+    const sp = spring({ frame: frame - st, fps, config: { damping: 13, stiffness: 150 } }); const out = interpolate(frame, [en - 8, en], [1, 0], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
+    const label = lang === "ar" ? g.label_ar : g.label_en; const t = (frame - st) / fps;
+    const flag = g.flag ? <Img src={staticFile("flags/" + g.flag + ".svg")} style={{ width: full ? 104 : 132, height: full ? 78 : 99, borderRadius: 8, objectFit: "cover", boxShadow: "0 6px 18px rgba(0,0,0,0.5)", border: "1px solid rgba(255,255,255,0.35)" }} /> : null;
+    const name = <Txt lang={lang} s={label} style={{ fontSize: full ? 30 : 36, fontWeight: 900, color: "#fff", lineHeight: 1.25 }} />;
+    return (<div key={i} style={{ position: "absolute", top: full ? 92 : 128, ...side, width: full ? 540 : 470, opacity: Math.min(1, sp) * out, transform: "translateY(" + (1 - sp) * -30 + "px) scale(" + (0.9 + 0.1 * sp) + ")", transformOrigin: "top center" }}>
+      <div style={{ ...cardShell, padding: 14, display: "flex", flexDirection: full ? (lang === "ar" ? "row-reverse" : "row") : "column", gap: 12, alignItems: full ? "center" : "stretch" }}>
+        <div dir={lang === "ar" ? "rtl" : "ltr"} style={{ display: "flex", flexDirection: full ? "column" : "row", alignItems: full ? "center" : "center", gap: 14, padding: full ? 0 : "2px 4px", width: full ? 200 : undefined }}>{flag}{name}</div>
+        <GeoMap g={g} w={full ? 300 : 442} h={full ? 166 : 240} t={t} />
+      </div></div>);
+  })}</>);
+};
+
 // ---------- captions / chrome ----------
 const Captions: React.FC<{ segs: Seg[]; lang: "ar" | "en" }> = ({ segs, lang }) => {
   const frame = useCurrentFrame(); const { fps } = useVideoConfig(); const ms = (frame / fps) * 1000; const per = lang === "ar" ? 4 : 5;
@@ -271,6 +329,8 @@ export const LongForm: React.FC<LFProps> = (p) => {
     {segs.map((s) => { const from = f(s.startMs, fps); const dur = Math.max(1, f(s.endMs, fps) - from);
       if (s.scene !== "char") return null;
       return <Sequence key={"c" + s.sid} from={from} durationInFrames={dur} layout="none">{s.card.type === "headline" ? <Headline s={s} lang={p.lang} /> : <SideCard s={s} lang={p.lang} />}</Sequence>; })}
+    {segs.map((s) => { if (!s.geo || !s.geo.length) return null; const from = f(s.startMs, fps); const dur = Math.max(1, f(s.endMs, fps) - from);
+      return <Sequence key={"g" + s.sid} from={from} durationInFrames={dur} layout="none"><GeoBadge s={s} lang={p.lang} /></Sequence>; })}
     <ChapterTag segs={segs} chapters={p.chapters} lang={p.lang} />
     <Brand text={p.lang === "ar" ? p.brandAr : p.brandEn} lang={p.lang} from={f(segs[1].startMs, fps)} />
     <Captions segs={segs} lang={p.lang} />

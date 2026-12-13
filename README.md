@@ -20,7 +20,9 @@ Add `longform/epNN_script.json` with the same schema as `ep02_script.json` (50 s
 python3 longform/check_script.py EP03
 ```
 
-The checker verifies the card/scene pairs, the case vowel on every `ة` in `ar_tts`, identical words in `ar` and `ar_tts`, the brand spelling `كَابْتِن جِنتِل مَان`, and the estimated length (13–16 min).
+Optional per segment: `"geo": [{"flag": "us", "countries": ["840"], "label_ar": "…", "label_en": "…", "match_ar": ["أمريكا"], "match_en": ["US"]}]` shows the flag and a map with the country (or several countries for a region) highlighted at the moment the matching word is spoken. Flags come from `flag-icons` (MIT), maps from `world-atlas` (Natural Earth, public domain).
+
+The checker verifies the card/scene pairs, geo cues, the case vowel on every `ة` in `ar_tts`, identical words in `ar` and `ar_tts`, the brand spelling `كَابْتِن جِنتِل مَان`, and the estimated length (13–16 min).
 
 ## Layout
 | Path | What |

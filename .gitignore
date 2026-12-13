@@ -71,3 +71,4 @@ remotion-zi1/public/lf/*
 
 # source clips are kept in git for the public render repo
 !assets/source_clips/*.mp4
+remotion-zi1/public/flags/

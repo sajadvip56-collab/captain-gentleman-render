@@ -30,7 +30,7 @@ for i, s in enumerate(doc["segments"]):
     d = max(W[l][-1]["endMs"] for l in W) / 1000
     st = t; en = st + d + 0.35
     if i == 0: en = max(en, 3.0)
-    segs.append({**{k: s[k] for k in ("sid", "id", "chapter", "scene", "clip", "camera", "card")}, "startMs": round(st * 1000, 1), "endMs": round(en * 1000, 1),
+    segs.append({**{k: s[k] for k in ("sid", "id", "chapter", "scene", "clip", "camera", "card")}, **({"geo": s["geo"]} if s.get("geo") else {}), "startMs": round(st * 1000, 1), "endMs": round(en * 1000, 1),
                  "words": {l: [{"text": w["text"], "startMs": round(st * 1000 + w["startMs"], 1), "endMs": round(st * 1000 + w["endMs"], 1)} for w in W[l]] for l in W}})
     t = en
 n_frames = int(np.ceil((t + 1.5) * FPS)); segs[-1]["endMs"] = round(n_frames / FPS * 1000, 1); dur = n_frames / FPS

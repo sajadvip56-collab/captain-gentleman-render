@@ -45,6 +45,16 @@ for s in doc["segments"]:
         i = next((i for i, (x, y) in enumerate(zip(a, b)) if x != y), min(len(a), len(b)))
         P.append(f"{s['id']}: ar and ar_tts differ at word {i}: {a[i:i + 1]} vs {b[i:i + 1]}")
     if "جنتل" in s["ar"] and "كَابْتِن جِنتِل مَان" not in tts: P.append(f"{s['id']}: brand must be written كَابْتِن جِنتِل مَان in ar_tts")
+# geo cues (flag + map when a country is named): fields present and the trigger word really occurs in that segment's text
+for s in doc["segments"]:
+    for g in s.get("geo") or []:
+        if not g.get("countries") or not all(str(c).isdigit() for c in g["countries"]): P.append(f"{s['id']}: geo needs numeric ISO 3166 country ids (world-atlas), got {g.get('countries')}")
+        if g.get("flag") and not re.fullmatch(r"[a-z]{2}(-[a-z]+)?", g["flag"]): P.append(f"{s['id']}: geo flag must be a flag-icons code like 'us'")
+        for k in ("label_ar", "label_en"):
+            if not g.get(k): P.append(f"{s['id']}: geo missing {k}")
+        for lang, key in (("ar", "match_ar"), ("en", "match_en")):
+            text = " " + " ".join(words(s[lang])).lower() + " "
+            if not any(" " + strip(m).lower() + " " in text or strip(m).lower() in text for m in g.get(key) or []): P.append(f"{s['id']}: geo {key} {g.get(key)} not found in the {lang} text (badge would appear at segment start)")
 wc = lambda d, l: sum(len(x[l].split()) for x in d["segments"])
 est = 15.28 * wc(doc, "ar") / wc(ref, "ar")
 print(f"{ep}: {len(doc['segments'])} segments, AR {wc(doc, 'ar')} words ≈ {est:.1f} min, EN {wc(doc, 'en')} words")
