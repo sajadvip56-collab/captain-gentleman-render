@@ -22,6 +22,11 @@ on:
         description: "Gemini TTS model (voice is always Charon)"
         required: true
         default: "gemini-2.5-flash-preview-tts"
+      voice_source:
+        description: "gemini = Gemini Charon TTS (default) | chatterbox = split the pre-generated Chatterbox master wav from release <episode>-voice"
+        type: choice
+        options: [gemini, chatterbox]
+        default: gemini
       redo:
         description: "Optional: regenerate cached voice groups, e.g. en:0 or ar:2,en:3 (each costs 1 request)"
         required: false
@@ -64,10 +69,16 @@ jobs:
           EPL=$(echo "$EP" | tr 'A-Z' 'a-z')
           test -f "longform/${EPL}_script.json" || { echo "::error::longform/${EPL}_script.json is missing - write the script first"; exit 1; }
           DAY=$(python3 -c "import json;print(next(e['rotation_day'] for e in json.load(open('longform/week1_longform_queue.json'))['episodes'] if e['id']=='$EP'))")
-          H=$(cat "longform/${EPL}_script.json" longform/gemini_tts.py | sha256sum | cut -c1-16)
-          echo "key=tts-$EP-$GEMINI_TTS_MODEL-$H" >> "$GITHUB_OUTPUT"
+          if [ "${{ inputs.voice_source }}" = "chatterbox" ]; then
+            H=$(cat "longform/${EPL}_script.json" longform/chatterbox_voice.py | sha256sum | cut -c1-16)
+            KEY="tts-$EP-chatterbox-$H"
+          else
+            H=$(cat "longform/${EPL}_script.json" longform/gemini_tts.py | sha256sum | cut -c1-16)
+            KEY="tts-$EP-$GEMINI_TTS_MODEL-$H"
+          fi
+          echo "key=$KEY" >> "$GITHUB_OUTPUT"
           echo "day=$DAY" >> "$GITHUB_OUTPUT"
-          echo "episode $EP, rotation day $DAY, cache key tts-$EP-$GEMINI_TTS_MODEL-$H"
+          echo "episode $EP, rotation day $DAY, cache key $KEY"
 
       - uses: actions/setup-python@v5
         with:
@@ -82,6 +93,7 @@ jobs:
         run: bash ci/lf_layout.sh
 
       - name: Restore finished voice groups
+        if: inputs.voice_source == 'gemini'
         uses: actions/cache/restore@v4
         with:
           path: longform/work/${{ inputs.episode }}/tts_groups
@@ -90,7 +102,17 @@ jobs:
             ${{ steps.k.outputs.key }}-
             tts-${{ inputs.episode }}-${{ inputs.tts_model }}-
 
+      - name: Restore Chatterbox split voice
+        if: inputs.voice_source == 'chatterbox'
+        uses: actions/cache/restore@v4
+        with:
+          path: longform/work/${{ inputs.episode }}/tts
+          key: ${{ steps.k.outputs.key }}
+          restore-keys: |
+            ${{ steps.k.outputs.key }}-
+
       - name: Gemini TTS - Charon
+        if: inputs.voice_source == 'gemini'
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: |
@@ -100,14 +122,33 @@ jobs:
           if [ -n "$REDO" ]; then [[ "$REDO" =~ ^((ar|en):[0-3],?)+$ ]] || { echo "::error::redo must look like en:0 or ar:2,en:3"; exit 1; }; OPT="$OPT --redo $REDO"; fi
           python longform/gemini_tts.py "$EP" $OPT | tee tts_out.json
 
+      - name: Chatterbox voice - split master (no API call)
+        if: inputs.voice_source == 'chatterbox'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -o pipefail
+          R=$(echo "$EP" | tr 'A-Z' 'a-z')-voice
+          gh release download "$R" -D "longform/work/$EP" --clobber
+          ls -la "longform/work/$EP"
+          python longform/chatterbox_voice.py "$EP" --offline | tee tts_out.json
+
       - name: Save voice groups (also after a quota stop)
-        if: always()
+        if: always() && inputs.voice_source == 'gemini'
         uses: actions/cache/save@v4
         with:
           path: longform/work/${{ inputs.episode }}/tts_groups
           key: ${{ steps.k.outputs.key }}-${{ github.run_id }}-${{ github.run_attempt }}
 
+      - name: Save Chatterbox split voice
+        if: always() && inputs.voice_source == 'chatterbox'
+        uses: actions/cache/save@v4
+        with:
+          path: longform/work/${{ inputs.episode }}/tts
+          key: ${{ steps.k.outputs.key }}-${{ github.run_id }}-${{ github.run_attempt }}
+
       - name: Listening sample (first ~3.5 min, AR and EN)
+        if: inputs.voice_source == 'gemini'
         run: |
           set -euo pipefail
           G=longform/work/$EP/tts_groups; mkdir -p sample
@@ -122,6 +163,21 @@ jobs:
           print(f"- Arabic: **{d['speech_min'].get('ar')} min**, English: **{d['speech_min'].get('en')} min**" + ("" if d.get("sample") else " (target 13-16 min with pauses)"))
           for g in d["groups"]:
               print(f"- {g['lang']} group {g['g']}: {g['segs']} segments, {g['dur_s']} s" + (f", {g['pauses']} pauses" if "pauses" in g else ""))
+          print("- Listening sample: artifact **voice-sample** below")
+          PY
+
+      - name: Listening sample (first ~3.5 min, EN Chatterbox master)
+        if: inputs.voice_source == 'chatterbox'
+        run: |
+          set -euo pipefail
+          G=longform/work/$EP; mkdir -p sample
+          EPL=$(echo "$EP" | tr 'A-Z' 'a-z')
+          ffmpeg -v error -y -i $G/${EPL}_en_master.wav -t 210 -ac 1 -b:a 96k sample/${EP}_EN_sample_chatterbox.mp3
+          python3 - <<'PY' >> "$GITHUB_STEP_SUMMARY"
+          import json, os
+          d = json.loads(open("tts_out.json").read().strip().splitlines()[-1])
+          print(f"### {os.environ['EP']} voice ready (Chatterbox Multilingual V3, voice default)")
+          print(f"- English: **{d['speech_min'].get('en')} min** (master {d['master_s']} s, {d['groups'][0]['segs']} segments)")
           print("- Listening sample: artifact **voice-sample** below")
           PY
 
@@ -212,9 +268,19 @@ jobs:
       - name: Workspace layout
         run: bash ci/lf_layout.sh
       - name: Restore voice groups
+        if: inputs.voice_source == 'gemini'
         uses: actions/cache/restore@v4
         with:
           path: longform/work/${{ inputs.episode }}/tts_groups
+          key: ${{ needs.tts.outputs.key }}
+          restore-keys: |
+            ${{ needs.tts.outputs.key }}-
+          fail-on-cache-miss: true
+      - name: Restore Chatterbox split voice
+        if: inputs.voice_source == 'chatterbox'
+        uses: actions/cache/restore@v4
+        with:
+          path: longform/work/${{ inputs.episode }}/tts
           key: ${{ needs.tts.outputs.key }}
           restore-keys: |
             ${{ needs.tts.outputs.key }}-
@@ -235,6 +301,7 @@ jobs:
           path: remotion-zi1/node_modules/.remotion
           key: remotion-browser-v1-${{ hashFiles('remotion-zi1/package-lock.json') }}
       - name: Split voice into segments (offline, no API call)
+        if: inputs.voice_source == 'gemini'
         run: python longform/gemini_tts.py "$EP" --offline
       - name: Render + camera-realism (${{ matrix.lang }})
         env:
@@ -269,9 +336,19 @@ jobs:
       - name: Workspace layout
         run: bash ci/lf_layout.sh
       - name: Restore voice groups
+        if: inputs.voice_source == 'gemini'
         uses: actions/cache/restore@v4
         with:
           path: longform/work/${{ inputs.episode }}/tts_groups
+          key: ${{ needs.tts.outputs.key }}
+          restore-keys: |
+            ${{ needs.tts.outputs.key }}-
+          fail-on-cache-miss: true
+      - name: Restore Chatterbox split voice
+        if: inputs.voice_source == 'chatterbox'
+        uses: actions/cache/restore@v4
+        with:
+          path: longform/work/${{ inputs.episode }}/tts
           key: ${{ needs.tts.outputs.key }}
           restore-keys: |
             ${{ needs.tts.outputs.key }}-
@@ -281,7 +358,7 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           set -euo pipefail
-          python longform/gemini_tts.py "$EP" --offline
+          if [ "${{ inputs.voice_source }}" = "gemini" ]; then python longform/gemini_tts.py "$EP" --offline; fi
           R=$(echo "$EP" | tr 'A-Z' 'a-z')-work
           gh release download "$R" -D "longform/work/$EP" --pattern 'video_*_real.mp4' --clobber
           ls -la "longform/work/$EP"
@@ -303,7 +380,10 @@ jobs:
           F=/workspace/captain-gentleman-final; R=$(echo "$EP" | tr 'A-Z' 'a-z')-assets
           (cd $F/qa && zip -qr "$GITHUB_WORKSPACE/${EP}_qa.zip" "$EP")
           gh release view "$R" >/dev/null 2>&1 || gh release create "$R" --title "$EP long-form (unlisted drafts only)" --notes "Final AR/EN renders, metadata and QA for $EP. Nothing here is published publicly." || true
-          gh release upload "$R" $F/${EP}_longform_AR.mp4 $F/${EP}_longform_EN.mp4 $F/${EP}_longform_metadata.json "$GITHUB_WORKSPACE/${EP}_qa.zip" --clobber
+          FILES="$F/${EP}_longform_metadata.json $GITHUB_WORKSPACE/${EP}_qa.zip"
+          for f in "$F/${EP}_longform_AR.mp4" "$F/${EP}_longform_EN.mp4"; do [ -f "$f" ] && FILES="$FILES $f"; done
+          # shellcheck disable=SC2086
+          gh release upload "$R" $FILES --clobber
       - name: Keep text outputs in the repo
         run: |
           set -euo pipefail
@@ -313,7 +393,8 @@ jobs:
           rm -f final-metadata/${EP}_longform_AR.mp4 final-metadata/${EP}_longform_EN.mp4
           cp $F/qa/$EP/qa_report.json final-metadata/qa/$EP/
           git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add final-metadata/ "longform/${EPL}_script.md" "longform/work/$EP/timeline.json" "longform/work/$EP/props_ar.json" "longform/work/$EP/props_en.json" "longform/work/$EP/stems.json" "longform/work/$EP/tts_report.json"
+          git add final-metadata/ "longform/${EPL}_script.md" "longform/work/$EP/timeline.json" "longform/work/$EP/stems.json" "longform/work/$EP/tts_report.json"
+          for f in "longform/work/$EP/props_ar.json" "longform/work/$EP/props_en.json"; do [ -f "$f" ] && git add "$f"; done
           git commit -m "chore($EP): long-form render outputs (metadata, QA report, timeline) [skip ci]" || exit 0
           for i in 1 2 3; do git pull --rebase -q && git push -q && break || sleep 5; done
       - name: Summary
@@ -322,7 +403,10 @@ jobs:
           import json, os
           ep = os.environ["EP"]; q = json.load(open(f"/workspace/captain-gentleman-final/qa/{ep}/qa_report.json"))
           print(f"### {ep} rendered - auto QA: {'PASS' if q['auto_pass'] else 'FAIL'}")
-          print(f"- Duration AR: {q['duration_min']['ar']} min, EN: {q['duration_min']['en']} min (per-language gate: {q['duration_gate']})")
+          if "ar" in q['duration_min'] and "en" in q['duration_min']:
+              print(f"- Duration AR: {q['duration_min']['ar']} min, EN: {q['duration_min']['en']} min (per-language gate: {q['duration_gate']})")
+          else:
+              print("- Duration: " + ", ".join(f"{l.upper()}: {v} min" for l, v in q['duration_min'].items()) + f" (per-language gate: {q['duration_gate']})")
           for f, v in q["files"].items():
               print(f"- {f}: {v['I_LUFS']} LUFS, TP {v['TP_dBTP']} dBTP, checks {'ok' if all(v['checks'].values()) else v['checks']}")
           print(f"- Files: release **{ep.lower()}-assets** (AR/EN mp4, metadata, QA PNGs zip)")
