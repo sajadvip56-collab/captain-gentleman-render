@@ -7,9 +7,18 @@ ep = sys.argv[1]; doc = json.load(open(os.path.join(LF, ep.lower() + "_script.js
 # Per-language timelines (lf_produce.py fix 2026-12-13): chapter timestamps
 # must come from each language's own timeline — the old shared tl["segs"]
 # put English chapters at Arabic timings.
-segs_ar = tl["langs"]["ar"]["segs"]; segs_en = tl["langs"]["en"]["segs"]
-dur_ar = tl["langs"]["ar"]["n_frames"] / 30; dur_en = tl["langs"]["en"]["n_frames"] / 30
-TTS_NAME = "Google Gemini TTS" if "gemini" in json.dumps(doc.get("voices", {})).lower() else "Microsoft Edge Neural TTS"
+# EN-only support (EP03 Chatterbox): a missing language falls back to the
+# rendered language's timeline for its chapter timestamps (the rendered
+# language's metadata stays exact); durations fall back the same way.
+_avail = [l for l in ("ar", "en") if l in tl["langs"]]
+if not _avail: raise SystemExit("timeline.json has no languages")
+_fb = _avail[0]
+segs_ar = tl["langs"].get("ar", {}).get("segs") or tl["langs"][_fb]["segs"]
+segs_en = tl["langs"].get("en", {}).get("segs") or tl["langs"][_fb]["segs"]
+dur_ar = tl["langs"].get("ar", {}).get("n_frames", tl["langs"][_fb]["n_frames"]) / 30
+dur_en = tl["langs"].get("en", {}).get("n_frames", tl["langs"][_fb]["n_frames"]) / 30
+_v = json.dumps(doc.get("voices", {})).lower()
+TTS_NAME = "Google Gemini TTS" if "gemini" in _v else ("Chatterbox Multilingual V3" if "chatterbox" in _v else "Microsoft Edge Neural TTS")
 def ts(ms):
     s = int(ms // 1000); return f"{s // 60}:{s % 60:02d}" if s < 3600 else f"{s // 3600}:{s % 3600 // 60:02d}:{s % 60:02d}"
 def first(segs, pred): return next(s for s in segs if pred(s))

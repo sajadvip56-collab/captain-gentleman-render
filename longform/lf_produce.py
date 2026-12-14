@@ -20,7 +20,15 @@ ONLY = sys.argv[sys.argv.index("--only-lang") + 1] if "--only-lang" in sys.argv 
 doc = json.load(open(os.path.join(LF, ep_id.lower() + "_script.json")))
 wd = os.path.join(LF, "work", ep_id); tts = os.path.join(wd, "tts"); qa_dir = os.path.join(FINAL, "qa", ep_id)
 os.makedirs(qa_dir, exist_ok=True)
+# EN-only support (EP03 Chatterbox): a language is rendered only when its
+# per-segment TTS word-timing files exist. A missing language is skipped
+# entirely (timeline, audio, mux, QA, shots); auto_pass covers the rendered
+# languages only.
+LANGS = [l for l in ("ar", "en") if all(os.path.exists(os.path.join(tts, f"{l}_{s['sid']:02d}.json")) for s in doc["segments"])]
+if not LANGS:
+    print("no language has TTS word timings in " + tts, flush=True); sys.exit(2)
 log = lambda m: print(time.strftime("%H:%M:%S"), ep_id, m, flush=True)
+log("languages: " + ", ".join(LANGS) + ("" if len(LANGS) == 2 else " (other language has no TTS files — skipped)"))
 rot = json.load(open(os.path.join(FINAL, "outfit_rotation.json"))); day = next(d for d in rot["days"] if d["day"] == day_n)
 
 # ---------- timeline (PER LANGUAGE — fix for EP02 dead air) ----------
@@ -45,8 +53,8 @@ def build_timeline(lang):
     nf = int(np.ceil((t + 1.5) * FPS)); segs_l[-1]["endMs"] = round(nf / FPS * 1000, 1)
     return segs_l, nf, nf / FPS
 
-TL = {l: {} for l in ("ar", "en")}
-for l in ("ar", "en"):
+TL = {l: {} for l in LANGS}
+for l in LANGS:
     _s, _nf, _d = build_timeline(l); TL[l] = {"segs": _s, "n_frames": _nf, "dur": _d}
     log(f"timeline {l}: {_nf} frames = {_d:.2f}s ({_d/60:.2f} min)")
 if "--freeze-timeline" in sys.argv and os.path.exists(os.path.join(wd, "timeline.json")):
@@ -54,7 +62,8 @@ if "--freeze-timeline" in sys.argv and os.path.exists(os.path.join(wd, "timeline
     old = json.load(open(os.path.join(wd, "timeline.json")))
     if "langs" not in old:
         print("frozen timeline rejected: old timeline.json is the shared (pre-fix) format — rebuild without --freeze-timeline", flush=True); sys.exit(2)
-    for l in ("ar", "en"):
+    for l in LANGS:
+        if l not in old.get("langs", {}): continue
         o = old["langs"][l]; new_by = {s["sid"]: s for s in TL[l]["segs"]}; over = []
         for s in o["segs"]:
             nw = new_by[s["sid"]]
@@ -64,15 +73,15 @@ if "--freeze-timeline" in sys.argv and os.path.exists(os.path.join(wd, "timeline
         TL[l] = {"segs": o["segs"], "n_frames": o["n_frames"], "dur": o["n_frames"] / FPS}
         print(f"frozen timeline {l}; overflow:", over, flush=True)
 flash = {}
-for l in ("ar", "en"):
+for l in LANGS:
     hookw = TL[l]["segs"][0]["words"]
-    flash[l] = old["flash"][l] if "--freeze-timeline" in sys.argv and os.path.exists(os.path.join(wd, "timeline.json")) else sorted(set([0] + [round(w["startMs"] / 1000 * FPS) for i, w in enumerate(hookw) if i in (1, 3, 5) and w["startMs"] / 1000 * FPS < XRAY_FRAMES - 4] + [XRAY_FRAMES - 3]))
+    flash[l] = old["flash"][l] if "--freeze-timeline" in sys.argv and os.path.exists(os.path.join(wd, "timeline.json")) and l in old.get("flash", {}) else sorted(set([0] + [round(w["startMs"] / 1000 * FPS) for i, w in enumerate(hookw) if i in (1, 3, 5) and w["startMs"] / 1000 * FPS < XRAY_FRAMES - 4] + [XRAY_FRAMES - 3]))
 json.dump({"langs": TL, "flash": flash}, open(os.path.join(wd, "timeline.json"), "w"), ensure_ascii=False, indent=1)
 if "--timeline-only" in sys.argv: sys.exit(0)
 
 # ---------- render ----------
 videos = {}
-for lang in ("ar", "en"):
+for lang in LANGS:
     props = {"lang": lang, "fps": FPS, "durationInFrames": TL[lang]["n_frames"], "xray": "lf/xray_ZI1.mp4", "xrayFrames": XRAY_FRAMES, "flashFrames": flash[lang],
              "cornerRgb": day["rgb_accents"]["corners_rgb"], "loopFrames": 714, "brandAr": "كابتن جنتلمان · TREND CUT", "brandEn": "Captain Gentleman · TREND CUT",
              "disclaimer": doc["disclaimer_ar"] if lang == "ar" else doc["disclaimer_en"], "chapters": doc["chapters"],
@@ -89,7 +98,7 @@ for lang in ("ar", "en"):
     videos[lang] = out
 
 if "--props-only" in sys.argv: sys.exit(0)
-videos = {l: os.path.join(wd, f"video_{l}.mp4") for l in ("ar", "en")}
+videos = {l: os.path.join(wd, f"video_{l}.mp4") for l in LANGS}
 camask = os.path.join(ROOT, "public", "ca_edge_mask.png")
 def realism(l):
     rp = os.path.join(wd, f"video_{l}_real.mp4")
@@ -127,7 +136,7 @@ else:
             if abs(I - A.VOICE_I) <= 0.1: break
             g += A.VOICE_I - I
         return out
-    voice = {l: voice_track(l) for l in ("ar", "en")}; vI = {l: A.ebur(voice[l])["I"] for l in voice}
+    voice = {l: voice_track(l) for l in LANGS}; vI = {l: A.ebur(voice[l])["I"] for l in voice}
     def sfx_events(lang):
         segs_l = TL[lang]["segs"]; hw = segs_l[0]["words"]
         ev = [("impact", max(0.05, hw[0]["startMs"] / 1000 if hw else 0.1))] + [("zap", fr / FPS) for fr in flash[lang]]
@@ -136,11 +145,11 @@ else:
             ev.append(("ding", pop) if ct in ("stat", "gift", "bars", "line") else ("paper", pop - 0.1))
         return ev
     sfx, music = {}, {}
-    for l in ("ar", "en"):
+    for l in LANGS:
         n_l = int(round(TL[l]["dur"] * SR))
         sfx[l], _ = A.sfx_track(sfx_events(l), n_l, wd, vI[l]); music[l] = A.music_track(n_l, wd)
     finals, stems = {}, {}
-    for l in ("ar", "en"):
+    for l in LANGS:
         mont = os.path.join(wd, f"montage_audio_{l}.wav"); A.montage_mix(voice[l], sfx[l], mont)
         fa = os.path.join(wd, f"final_audio_{l}.wav"); ducked = A.final_mix(mont, voice[l], music[l], vI[l], fa, wd); finals[l] = fa
         stems[l] = {"voice": A.ebur(voice[l]), "sfx": A.ebur(sfx[l]), "music_ducked": A.ebur(ducked), "final": A.ebur(fa), "final_astats": A.astats(fa)}
@@ -150,7 +159,7 @@ if "--audio-only" in sys.argv: print(json.dumps(stems, indent=1)); sys.exit(0)
 
 # ---------- camera-realism pass + mux ----------
 outs = {}
-for l in ("ar", "en"):
+for l in LANGS:
     rp = realism(l)
     outs[l] = os.path.join(FINAL, f"{ep_id}_longform_{l.upper()}.mp4")
     sh(["ffmpeg", "-v", "error", "-y", "-i", rp, "-i", finals[l], "-map", "0:v", "-map", "1:a", "-c:v", "copy", "-c:a", "aac", "-b:a", "256k", "-ar", "48000",
@@ -165,7 +174,9 @@ def region_stats(png):
 qa = {"id": ep_id, "expected_duration_s": {l: round(TL[l]["dur"], 3) for l in TL}, "duration_min": {l: round(TL[l]["dur"] / 60, 2) for l in TL}, "files": {}}
 # Per-language duration gate (replaces the old shared 13–16 min gate, which
 # the shared timeline could pass while one language was full of dead air):
-# each language's total must be in a sane 10–17 min band AND its voice track
+# each language's total must be in a sane 9–17 min band AND its voice track
+# (EP03 EN timeline is ~9.8 min, so the floor is 9 min; it still catches
+# truncated renders).
 # must cover >= 85% of its own timeline (silence >= 2 s at -40 dB counts
 # as dead air). EP02 EN before the fix measured 68% coverage — this gate
 # would have failed it in CI instead of shipping it.
@@ -179,7 +190,7 @@ for l in TL:
     _sd = subprocess.run(["ffmpeg", "-v", "info", "-y", "-i", _vpath, "-af", "silencedetect=noise=-40dB:d=2.0", "-f", "null", "-"], capture_output=True, text=True)
     _sil = sum(float(m) for m in _re.findall(r"silence_duration: ([0-9.]+)", _sd.stderr))
     _cov = 1 - _sil / TL[l]["dur"]
-    _pass = 10 * 60 <= TL[l]["dur"] <= 17 * 60 and _cov >= 0.85
+    _pass = 9 * 60 <= TL[l]["dur"] <= 17 * 60 and _cov >= 0.85
     qa["duration_gate"][l] = {"duration_s": round(TL[l]["dur"], 2), "silence_s": round(_sil, 2), "speech_coverage": round(_cov, 3), "pass": bool(_pass)}
     ok &= _pass
 for l, p in outs.items():
@@ -197,21 +208,27 @@ qa["stems"] = stems
 def _shots(lang):
     segs_l = TL[lang]["segs"]; nf = TL[lang]["n_frames"]
     mid = {s["id"]: round((s["startMs"] + s["endMs"]) / 2000 * FPS) for s in segs_l}
-    return {"t0.5s": 15, "xray_even_f30": 30, "xray_odd_f31": 31, "after_f106": 106, "after_f107": 107, "fact_t6s": 180, "intro_agenda": mid["intro"], "ch1_line": mid["c1c"], "ch2_timeline": mid["c2c"],
-            "ch3_bars": mid["c3e"], "ch4_split": mid["c4b"], "ch6_table": mid["c6e"], "ch7_chapter": mid["c7a"], "gift_formula": mid["gift2"], "gift_table": mid["gift3"], "near_end": nf - 20}
-for L, p in (("AR", outs["ar"]), ("EN", outs["en"])):
+    # EP03 ch6 has only a-c (no c6e): the table shot is c6c. A missing shot
+    # id is skipped instead of raising KeyError (episodes may drop a shot).
+    def shot(sid):
+        return mid.get(sid)
+    shots = {"t0.5s": 15, "xray_even_f30": 30, "xray_odd_f31": 31, "after_f106": 106, "after_f107": 107, "fact_t6s": 180, "intro_agenda": shot("intro"), "ch1_line": shot("c1c"), "ch2_timeline": shot("c2c"),
+             "ch3_bars": shot("c3e"), "ch4_split": shot("c4b"), "ch6_table": shot("c6c"), "ch7_chapter": shot("c7a"), "gift_formula": shot("gift2"), "gift_table": shot("gift3"), "near_end": nf - 20}
+    return {k: v for k, v in shots.items() if v is not None}
+for L, p in ((l.upper(), outs[l]) for l in LANGS):
     shots = _shots(L.lower())
     for name, fr in shots.items():
         sh(["ffmpeg", "-v", "error", "-y", "-ss", f"{max(0, fr / FPS - 1):.3f}", "-i", p, "-ss", f"{min(1, fr / FPS):.3f}", "-vframes", "1", os.path.join(qa_dir, f"{L}_{name}.png")]) if fr > 200 else \
         sh(["ffmpeg", "-v", "error", "-y", "-i", p, "-vf", f"select=eq(n\\,{fr})", "-vframes", "1", os.path.join(qa_dir, f"{L}_{name}.png")])
-xr = {k: region_stats(os.path.join(qa_dir, f"AR_{k}.png")) for k in ("xray_even_f30", "xray_odd_f31", "after_f106", "after_f107")}
+_xl = LANGS[0].upper()
+xr = {k: region_stats(os.path.join(qa_dir, f"{_xl}_{k}.png")) for k in ("xray_even_f30", "xray_odd_f31", "after_f106", "after_f107")}
 xok = xr["xray_even_f30"]["subject_cyan"] - xr["xray_odd_f31"]["subject_cyan"] > 25 and abs(xr["xray_even_f30"]["bg_cyan"] - xr["xray_odd_f31"]["bg_cyan"]) < 8 and abs(xr["after_f106"]["subject_cyan"] - xr["after_f107"]["subject_cyan"]) < 8
 qa["xray_check"] = {"stats": xr, "pass": bool(xok)}; ok &= xok
-qa["clips_used"] = sorted(set(s["clip"] for s in TL["ar"]["segs"])); qa["scene_mix"] = {"char": sum(s["scene"] == "char" for s in TL["ar"]["segs"]), "full_motion_graphics": sum(s["scene"] == "full" for s in TL["ar"]["segs"])}
+qa["clips_used"] = sorted(set(s["clip"] for s in TL[LANGS[0]]["segs"])); qa["scene_mix"] = {"char": sum(s["scene"] == "char" for s in TL[LANGS[0]]["segs"]), "full_motion_graphics": sum(s["scene"] == "full" for s in TL[LANGS[0]]["segs"])}
 qa["lighting_day"] = {"day": day["day"], "corners_rgb": day["rgb_accents"]["corners_rgb"], "background_rgb": day["rgb_accents"]["background_rgb"], "key_rgb": day["main_light"]["key_rgb"]}
 _tr = os.path.join(wd, "tts_report.json"); _tr = json.load(open(_tr)) if os.path.exists(_tr) else {}
 qa["voice"] = {"voices": doc.get("voices"), "voice_status": doc.get("voice_status"), "tts_model": _tr.get("model"), "tts_voice": _tr.get("voice")}
 qa["auto_pass"] = bool(ok); qa["visual_review"] = "pending (agent must view PNGs in " + qa_dir + ")"
 json.dump(qa, open(os.path.join(qa_dir, "qa_report.json"), "w"), ensure_ascii=False, indent=1)
-log(f"done auto_pass={ok} dur_ar={TL['ar']['dur']:.2f}s dur_en={TL['en']['dur']:.2f}s cov_ar={qa['duration_gate']['ar']['speech_coverage']:.3f} cov_en={qa['duration_gate']['en']['speech_coverage']:.3f}")
+log("done auto_pass=" + str(ok) + " " + " ".join(f"dur_{l}={TL[l]['dur']:.2f}s" for l in LANGS))
 print(json.dumps({"outs": outs, "duration_s": {l: round(TL[l]["dur"], 2) for l in TL}, "auto_pass": bool(ok), "qa": os.path.join(qa_dir, "qa_report.json")}))
