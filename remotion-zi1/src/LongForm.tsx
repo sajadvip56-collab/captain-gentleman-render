@@ -208,11 +208,56 @@ const Agenda: React.FC<{ c: any; lang: "ar" | "en" }> = ({ c, lang }) => {
   const frame = useCurrentFrame();
   // compact rows when titles wrap to 2 lines (always for EN; for AR when a title is longer than 24 chars, e.g. EP02), so all 7 chapters fit the panel
   const en = lang === "en" || c.items.some((it: string) => pick(it, "ar").length > 24);
-  return (<div dir={lang === "ar" ? "rtl" : "ltr"} style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: en ? 14 : 24, marginTop: en ? 12 : 20 }}>
-    {c.items.map((it: string, i: number) => { const g = ease(frame, 10 + i * 9, 26 + i * 9); return (<div key={i} style={{ display: "flex", alignItems: "center", gap: 18, borderRadius: RADIUS, padding: en ? "14px 24px" : "26px 24px", background: "rgba(255,255,255,0.06)", border: "1px solid rgba(242,196,109,0.35)", opacity: g, transform: "scale(" + (0.9 + 0.1 * g) + ")" }}>
-      <div style={{ minWidth: 54, height: 54, borderRadius: RADIUS, background: AMBER, color: "#111", fontWeight: 900, fontSize: 32, display: "flex", alignItems: "center", justifyContent: "center" }}>{i + 1}</div>
-      <Txt lang={lang} s={pick(it, lang)} style={{ fontSize: 38, fontWeight: 800 }} /></div>); })}
+  // Shrink the rows only when the 7 titles would overflow the panel's 560px
+  // content area (EP03 EN: ch.6 wraps to 3 lines at 38px, grid 742px, so the
+  // 7th card was clipped). Measure the real word widths (canvas, same
+  // font/weight as the render) and take the largest font 38..20 whose grid
+  // fits; episodes that already fit keep the exact current layout.
+  const fit = React.useMemo(() => fitAgenda(c.items, lang, en), [c.items, lang, en]);
+  return (<div dir={lang === "ar" ? "rtl" : "ltr"} style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: fit.gap, marginTop: fit.marginTop }}>
+    {c.items.map((it: string, i: number) => { const g = ease(frame, 10 + i * 9, 26 + i * 9); return (<div key={i} style={{ display: "flex", alignItems: "center", gap: 18, borderRadius: RADIUS, padding: fit.padV + "px 24px", background: "rgba(255,255,255,0.06)", border: "1px solid rgba(242,196,109,0.35)", opacity: g, transform: "scale(" + (0.9 + 0.1 * g) + ")" }}>
+      <div style={{ minWidth: fit.badge, height: fit.badge, borderRadius: RADIUS, background: AMBER, color: "#111", fontWeight: 900, fontSize: Math.round(fit.badge * 0.59), display: "flex", alignItems: "center", justifyContent: "center" }}>{i + 1}</div>
+      <Txt lang={lang} s={pick(it, lang)} style={{ fontSize: fit.font, fontWeight: 800 }} /></div>); })}
   </div>);
+};
+// Panel content area is 560px tall (Panel height 760 - padding - title -
+// margin). A row is 2x padV + max(badge, lines x line height); Cairo's
+// normal line height is ~1.89em, modelled as 1.95em, and the grid must fit
+// with an 8px safety margin. Panel inner width 1130, two columns, so each
+// cell is 558px and the text column is 558 - 48 (row padding) - badge - 18.
+const MAP_H = 560, MAP_SAFETY = 8;
+let mapCanvas: HTMLCanvasElement | null = null;
+const mapWordWidth = (word: string, font: number): number => {
+  if (typeof document !== "undefined" && (document as any).fonts && (document as any).fonts.check && (document as any).fonts.check("800 38px CairoLocal")) {
+    if (!mapCanvas) mapCanvas = document.createElement("canvas");
+    const ctx = mapCanvas.getContext("2d"); if (ctx) { ctx.font = "800 " + font + "px CairoLocal"; return ctx.measureText(word).width; }
+  }
+  return word.length * 0.55 * font;   // font not loaded yet: conservative estimate, can only pick a smaller font, never a larger one
+};
+const mapLines = (title: string, font: number, textW: number): number => {
+  let lines = 1, cur = 0; const space = mapWordWidth(" ", font);
+  for (const w of title.split(" ")) {
+    const wl = mapWordWidth(w, font);
+    if (cur > 0 && cur + space + wl > textW) { lines++; cur = wl; }
+    else cur += (cur > 0 ? space : 0) + wl;
+  }
+  return lines;
+};
+const fitAgenda = (items: string[], lang: string, compact: boolean) => {
+  const marginTop = compact ? 12 : 20, basePadV = compact ? 14 : 26, baseGap = compact ? 14 : 24;
+  for (let font = 38; font >= 20; font--) {
+    const padV = font >= 34 ? basePadV : font >= 30 ? 10 : 8;
+    const gap = font >= 34 ? baseGap : font >= 30 ? 10 : 8;
+    const badge = Math.max(36, Math.round(font * 1.42));
+    const textW = 558 - 48 - badge - 18, lh = 1.95 * font;
+    const rows = [0, 1, 2, 3].map((r) => {
+      const pair = [2 * r, 2 * r + 1].filter((i) => i < items.length);
+      const lines = Math.max(...pair.map((i) => mapLines(pick(items[i], lang), font, textW)));
+      return 2 * padV + Math.max(badge, lines * lh);
+    });
+    if (marginTop + rows.reduce((a, b) => a + b, 0) + (rows.length - 1) * gap <= MAP_H - MAP_SAFETY) return { font, padV, gap, badge, marginTop };
+  }
+  return { font: 20, padV: 8, gap: 8, badge: 36, marginTop };
 };
 const FullScene: React.FC<{ s: Seg; lang: "ar" | "en"; p: LFProps }> = ({ s, lang, p }) => {
   const c = s.card; const title = lang === "ar" ? c.title_ar : c.title_en;
