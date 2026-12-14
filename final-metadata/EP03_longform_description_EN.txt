@@ -1,0 +1,40 @@
+One decision from a central bank: a company loses hundreds of millions, a broker goes bust, and an $830 million fund vanishes in minutes — the Swiss franc shock of 2015, told by Captain Gentleman.
+In about 9 minutes: 7 chapters from what an exchange rate is and the 1.20 floor promise, to the morning of 15 January 2015 and Swatch's decision, then why financial firms die and real companies survive, then your bonus: 3 practical tools (the 29% test, the promise test, your currency map).
+
+Chapters:
+0:00 Intro: one decision wiped out $830M
+0:17 Episode map
+0:39 Chapter 1: What is an exchange rate?
+1:42 Chapter 2: The promise
+2:42 Chapter 3: The morning everything broke
+4:07 Chapter 4: The company
+5:22 Chapter 5: The decision
+6:31 Chapter 6: Why financial firms die and real companies survive
+7:16 Chapter 7: What does this mean for you?
+7:57 The big takeaway
+8:20 Bonus toolkit: the 29% test, the promise test, your currency map
+
+Sources:
+• SNB press release 15 Jan 2015 (floor abandoned 10:30 CET, deposit rate cut 0.5pp to −0.75%): https://www.snb.ch/public/asset/en/www-snb-ch/publications/communication/press-releases/2015/pre_20150115/publications0_en/pre_20150115.en.pdf
+• SNB: floor reaffirmed 18 Dec 2014, only 4 weeks before abandonment; FX reserves ~CHF 203.8bn end-2010 → ~CHF 510.1bn end-2014: https://www.getswoopr.com/market-history/swiss-franc-shock-2015/
+• Intraday low EUR/CHF ~0.8517; euro −29%, franc +41%; settled near parity same day: https://riskhub.org/blogs/the-2015-swiss-franc-shock ; https://app.slicyfolio.com/wiki/end-of-the-swiss-franc-floor
+• Franc rose >15% that day vs 150+ currencies (Bloomberg): https://note.com/gostockexchange/n/n79653826d1d4?hl=en
+• SMI −8.7% on the day, intraday low −14% (7,932.23 vs 9,198.20 prior close): https://www.getswoopr.com/market-history/swiss-franc-shock-2015/
+• Alpari UK insolvent 16 Jan 2015; FXCM ~$225m negative balances, shares −90% pre-market, $300m Leucadia loan: https://www.lse.co.uk/news/HSBA/wrapup-5-swiss-franc-shock-shuts-some-fx-brokers-regulators-move-in-u26q73h9yts3zas.html
+• Everest Capital ~$830m fund wiped in one day; exposure 400–900% of assets (SEC IA-5491, 2020): https://www.sec.gov/enforcement-litigation/administrative-proceedings/ia-5491-s
+• 50:1 US leverage on CHF — a 2% move wipes a position: https://www.lse.co.uk/news/HSBA/wrapup-5-swiss-franc-shock-shuts-some-fx-brokers-regulators-move-in-u26q73h9yts3zas.html
+• Swatch Group 2015 results (press release 3 Feb 2016): sales CHF 8,451m vs 8,709m (−3.0%, −0.9% constant); currency hit −CHF 185m; cumulative currency loss >CHF 4bn since 2010, >CHF 1bn in 2015; operating profit CHF 1,451m vs 1,752m (−17.2%), margin 17.2% vs 20.1%; net income CHF 1,119m vs 1,416m (−21.0%); sales in euros +10.3%: https://e1.marco.ch/publish/swatchgroup/8_1531/PR_Key_Figures_en.pdf
+• Swatch decision: defensive price rises 5–10% on luxury brands in Europe only, volume brands unchanged; ~700 new jobs in 2015, headcount >36,000; strategy unchanged: https://www.zeit-fragen.ch/en/archives/2016/no-819-april-2016/we-should-be-somewhat-more-confident ; https://gulfbusiness.com/en/2015/interviews/interview-nayla-hayek-charting-swatchs-future/
+• Swiss watch exports 2015 CHF 21.5bn, −3.3%, first full-year decline since 2009; Swatch share −16% on 15 Jan: https://fashionunited.uk/news/business/hit-by-strong-franc-swatch-profits-tick-lower/2016020319276
+• SNB full-year 2015 loss CHF 23.3bn vs CHF 38.3bn profit in 2014; CHF 19.9bn loss on FX positions: https://www.snb.ch/public/publication/en/www-snb-ch/publications/communication/press-releases/2016/pre_20160108/publications0_en/pre_20160108.en.pdf
+• Deliberately NOT used (disputed/unverified): intraday low 0.805; Deutsche Bank loss figure (~$150m vs ~$50m in different sources); CHF 50bn H1-2015 SNB loss claim; any Swatch currency-derivatives hedging programme (none documented — only the natural hedge above).
+• All computed examples verified arithmetically: 200 EUR × 1.20 = CHF 240; × 0.85 = CHF 170 (−29.2%); (1/0.85 − 1/1.20)/(1/1.20) = +41.2%.
+
+TREND CUT channel: https://www.youtube.com/@Trende_plus
+All episodes: https://www.youtube.com/@Trende_plus/videos
+
+Disclaimer: Educational economic analysis only. Not financial or investment advice.
+Disclosure: This video contains altered or synthetic (AI-generated) visuals and voice (the Captain Gentleman character and Chatterbox Multilingual V3 narration) for educational purposes.
+Music & SFX: original, generated locally in code, released CC0.
+
+#اقتصاد #سعر_الصرف #الفرنك_السويسري #كابتن_جنتلمان #SwissFranc #ExchangeRate #CaptainGentleman

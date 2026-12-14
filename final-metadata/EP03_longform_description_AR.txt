@@ -1,0 +1,40 @@
+قرار واحد من بنك مركزي: شركة تخسر مئات الملايين، وسيط يُفلس، وصندوق بـ830 مليون دولار يتبخّر في دقائق — قصة صدمة الفرنك السويسري 2015 كما يرويها كابتن جنتلمان.
+في نحو 9 دقيقة: 7 فصول من معنى سعر الصرف والوعد بالحد الأدنى 1.20، إلى صباح 15 يناير 2015 وقرار سواتش، ثم لماذا تموت الشركات المالية وتنجو الشركات الحقيقية، ثم هديتك: 3 أدوات عملية (اختبار الـ29%، اختبار الوعد، خريطة عملاتك).
+
+الفصول:
+0:00 المقدمة: قرار واحد محا 830 مليون دولار
+0:17 خريطة الحلقة
+0:39 الفصل 1: ما هو سعر الصرف؟
+1:42 الفصل 2: الوعد
+2:42 الفصل 3: الصباح الذي انكسر فيه كل شيء
+4:07 الفصل 4: الشركة
+5:22 الفصل 5: القرار
+6:31 الفصل 6: لماذا تموت الشركات المالية وتنجو الشركات الحقيقية؟
+7:16 الفصل 7: ماذا يعني هذا لك؟
+7:57 الخلاصة الكبرى
+8:20 هديتك: 3 أدوات عملية (اختبار الـ29%، اختبار الوعد، خريطة عملاتك)
+
+المصادر:
+• SNB press release 15 Jan 2015 (floor abandoned 10:30 CET, deposit rate cut 0.5pp to −0.75%): https://www.snb.ch/public/asset/en/www-snb-ch/publications/communication/press-releases/2015/pre_20150115/publications0_en/pre_20150115.en.pdf
+• SNB: floor reaffirmed 18 Dec 2014, only 4 weeks before abandonment; FX reserves ~CHF 203.8bn end-2010 → ~CHF 510.1bn end-2014: https://www.getswoopr.com/market-history/swiss-franc-shock-2015/
+• Intraday low EUR/CHF ~0.8517; euro −29%, franc +41%; settled near parity same day: https://riskhub.org/blogs/the-2015-swiss-franc-shock ; https://app.slicyfolio.com/wiki/end-of-the-swiss-franc-floor
+• Franc rose >15% that day vs 150+ currencies (Bloomberg): https://note.com/gostockexchange/n/n79653826d1d4?hl=en
+• SMI −8.7% on the day, intraday low −14% (7,932.23 vs 9,198.20 prior close): https://www.getswoopr.com/market-history/swiss-franc-shock-2015/
+• Alpari UK insolvent 16 Jan 2015; FXCM ~$225m negative balances, shares −90% pre-market, $300m Leucadia loan: https://www.lse.co.uk/news/HSBA/wrapup-5-swiss-franc-shock-shuts-some-fx-brokers-regulators-move-in-u26q73h9yts3zas.html
+• Everest Capital ~$830m fund wiped in one day; exposure 400–900% of assets (SEC IA-5491, 2020): https://www.sec.gov/enforcement-litigation/administrative-proceedings/ia-5491-s
+• 50:1 US leverage on CHF — a 2% move wipes a position: https://www.lse.co.uk/news/HSBA/wrapup-5-swiss-franc-shock-shuts-some-fx-brokers-regulators-move-in-u26q73h9yts3zas.html
+• Swatch Group 2015 results (press release 3 Feb 2016): sales CHF 8,451m vs 8,709m (−3.0%, −0.9% constant); currency hit −CHF 185m; cumulative currency loss >CHF 4bn since 2010, >CHF 1bn in 2015; operating profit CHF 1,451m vs 1,752m (−17.2%), margin 17.2% vs 20.1%; net income CHF 1,119m vs 1,416m (−21.0%); sales in euros +10.3%: https://e1.marco.ch/publish/swatchgroup/8_1531/PR_Key_Figures_en.pdf
+• Swatch decision: defensive price rises 5–10% on luxury brands in Europe only, volume brands unchanged; ~700 new jobs in 2015, headcount >36,000; strategy unchanged: https://www.zeit-fragen.ch/en/archives/2016/no-819-april-2016/we-should-be-somewhat-more-confident ; https://gulfbusiness.com/en/2015/interviews/interview-nayla-hayek-charting-swatchs-future/
+• Swiss watch exports 2015 CHF 21.5bn, −3.3%, first full-year decline since 2009; Swatch share −16% on 15 Jan: https://fashionunited.uk/news/business/hit-by-strong-franc-swatch-profits-tick-lower/2016020319276
+• SNB full-year 2015 loss CHF 23.3bn vs CHF 38.3bn profit in 2014; CHF 19.9bn loss on FX positions: https://www.snb.ch/public/publication/en/www-snb-ch/publications/communication/press-releases/2016/pre_20160108/publications0_en/pre_20160108.en.pdf
+• Deliberately NOT used (disputed/unverified): intraday low 0.805; Deutsche Bank loss figure (~$150m vs ~$50m in different sources); CHF 50bn H1-2015 SNB loss claim; any Swatch currency-derivatives hedging programme (none documented — only the natural hedge above).
+• All computed examples verified arithmetically: 200 EUR × 1.20 = CHF 240; × 0.85 = CHF 170 (−29.2%); (1/0.85 − 1/1.20)/(1/1.20) = +41.2%.
+
+قناة TREND CUT: https://www.youtube.com/@Trende_plus
+كل الحلقات: https://www.youtube.com/@Trende_plus/videos
+
+إخلاء مسؤولية: هذا المحتوى تحليل اقتصادي تعليمي ولا يُعد نصيحة مالية أو استثمارية.
+إفصاح الشفافية: يحتوي هذا الفيديو على مشاهد وصوت مولّدين بالذكاء الاصطناعي (شخصية كابتن جنتلمان وتعليق صوتي بتقنية Chatterbox Multilingual V3) لأغراض تعليمية وتوضيحية.
+الموسيقى والمؤثرات: أصلية مولّدة محلياً بالكود ومُتاحة CC0.
+
+#اقتصاد #سعر_الصرف #الفرنك_السويسري #كابتن_جنتلمان #SwissFranc #ExchangeRate #CaptainGentleman
