@@ -326,7 +326,7 @@ const Captions: React.FC<{ segs: Seg[]; lang: "ar" | "en" }> = ({ segs, lang }) 
     const st = chunks[c][0].startMs - 60; const en = c + 1 < chunks.length ? chunks[c + 1][0].startMs - 60 : Math.min(s.endMs - 40, chunks[c][chunks[c].length - 1].endMs + 450);
     if (ms >= st && ms < en) { const sp = spring({ frame: frame - f(st, fps), fps, config: { damping: 15, stiffness: 200 } });
       return (<div style={{ position: "absolute", bottom: 70, width: "100%", display: "flex", justifyContent: "center" }}>
-        <div dir={lang === "ar" ? "rtl" : "ltr"} style={{ display: "flex", gap: 16, padding: "8px 30px", borderRadius: RADIUS, background: "rgba(8,9,14,0.66)", border: "1px solid rgba(242,196,109,0.25)", fontFamily: FONT, transform: "translateY(" + (1 - sp) * 24 + "px)", opacity: sp }}>
+        <div dir={lang === "ar" ? "rtl" : "ltr"} style={{ display: "flex", gap: 40, padding: "8px 30px", borderRadius: RADIUS, background: "rgba(8,9,14,0.66)", border: "1px solid rgba(242,196,109,0.25)", fontFamily: FONT, transform: "translateY(" + (1 - sp) * 24 + "px)", opacity: sp }}>
           {chunks[c].map((w, i) => { const active = ms >= w.startMs - 30 && ms < w.endMs + 60; const done = ms >= w.endMs + 60;
             return <span key={i} style={{ fontSize: 54, fontWeight: 800, lineHeight: 1.5, color: active ? AMBER : "#fff", opacity: active || done ? 1 : 0.55, transform: active ? "scale(1.08)" : "scale(1)", display: "inline-block", textShadow: "0 3px 12px rgba(0,0,0,0.7)" }}>{w.text}</span>; })}
         </div></div>); }
