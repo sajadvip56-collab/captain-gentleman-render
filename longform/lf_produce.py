@@ -116,7 +116,7 @@ if ONLY:   # CI render job: one language = render + camera-realism pass, then st
 stems_p = os.path.join(wd, "stems.json"); tl_p = os.path.join(wd, "timeline.json")
 import hashlib
 tl_hash = hashlib.md5(open(tl_p, "rb").read()).hexdigest()
-if os.path.exists(stems_p) and json.load(open(stems_p)).get("tl_hash") == tl_hash and "--redo-audio" not in sys.argv:
+if os.path.exists(stems_p) and json.load(open(stems_p)).get("tl_hash") == tl_hash and "--redo-audio" not in sys.argv and all(os.path.exists(p) for p in json.load(open(stems_p)).get('finals',{}).values()):
     _s = json.load(open(stems_p)); stems = _s["stems"]; finals = _s["finals"]; log("audio: cached")
 else:
     log("audio: voice chain -14 LUFS, SFX 25%, CC0 music topmost ducked")
