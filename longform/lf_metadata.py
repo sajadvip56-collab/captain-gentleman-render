@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """YouTube metadata (AR + EN) for a long-form episode from its script + timeline: titles, descriptions with chapter
-timestamps, AI-disclosure line, disclaimer, TREND CUT links, hashtags, tags, pinned comments. Usage: lf_metadata.py EP01"""
+timestamps, AI-disclosure line, disclaimer, Quantum Gentleman links, hashtags, tags, pinned comments. Usage: lf_metadata.py EP01"""
 import json, os, sys
 LF = "/workspace/captain-gentleman-longform"; FINAL = "/workspace/captain-gentleman-final"
 ep = sys.argv[1]; doc = json.load(open(os.path.join(LF, ep.lower() + "_script.json"))); tl = json.load(open(os.path.join(LF, "work", ep, "timeline.json")))
@@ -29,8 +29,8 @@ for n, a, e in doc["chapters"]:
 for key, a, e in (("take", "الخلاصة الكبرى", "The big takeaway"), ("gift1", doc.get("meta_gift_ar", "هديتك: 3 أدوات عملية (قاعدة 72، الراتب الحقيقي، جدول التآكل)"), doc.get("meta_gift_en", "Bonus toolkit: Rule of 72, real-wage check, erosion table"))):
     st = first(segs_ar, lambda s: s["id"] == key)["startMs"]; chap_ar.append((ts(st), a)); chap_en.append((ts(first(segs_en, lambda s: s["id"] == key)["startMs"]), e))
 tags_h = doc.get("hashtags", ["#اقتصاد", "#التضخم", "#كابتن_جنتلمان", "#Inflation", "#Economy", "#CaptainGentleman"])
-links = ["قناة TREND CUT: https://www.youtube.com/@Trende_plus", "كل الحلقات: https://www.youtube.com/@Trende_plus/videos"]
-links_en = ["TREND CUT channel: https://www.youtube.com/@Trende_plus", "All episodes: https://www.youtube.com/@Trende_plus/videos"]
+links = ["قناة Quantum Gentleman: https://www.youtube.com/@quantumgentleman", "كل الحلقات: https://www.youtube.com/@quantumgentleman/videos"]
+links_en = ["Quantum Gentleman channel: https://www.youtube.com/@quantumgentleman", "All episodes: https://www.youtube.com/@quantumgentleman/videos"]
 mins_ar = int(round(dur_ar / 60)); mins_en = int(round(dur_en / 60))
 desc_ar = "\n".join([doc["hook_line_ar"], doc["promise_ar"].format(mins=mins_ar), "", "الفصول:"] + [f"{t} {x}" for t, x in chap_ar] + ["", "المصادر:"] + ["• " + s for s in doc["sources"]] + ["", *links, "",
     "إخلاء مسؤولية: هذا المحتوى تحليل اقتصادي تعليمي ولا يُعد نصيحة مالية أو استثمارية.",
