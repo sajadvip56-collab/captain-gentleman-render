@@ -1,0 +1,1233 @@
+{
+ "id": "EP04",
+ "day": 4,
+ "title_ar": "الديون السيادية وطباعة النقود: لماذا لا تنهار الدول كما ينهار الأفراد؟",
+ "title_en": "Sovereign Debt & Money Printing: Why Nations Don't Go Bankrupt Like People",
+ "voices": {
+  "ar": "Chatterbox Multilingual V3 (dub — voice TBD)",
+  "en": "Chatterbox Multilingual V3 (master)"
+ },
+ "voice_status": {
+  "en": "Chatterbox Multilingual V3, approved",
+  "ar": "unresolved — needs a new option (another Chatterbox voice/settings, or a different engine)"
+ },
+ "chapters": [
+  [
+   1,
+   "دين الدولة ليس كدين الفرد",
+   "State debt ≠ household debt"
+  ],
+  [
+   2,
+   "من يملك الدين؟",
+   "Who holds the debt?"
+  ],
+  [
+   3,
+   "الدين إلى الناتج",
+   "Debt-to-GDP"
+  ],
+  [
+   4,
+   "معادلة r مقابل g",
+   "r vs g"
+  ],
+  [
+   5,
+   "العملة المحلية مقابل الدين بالدولار",
+   "The currency trap"
+  ],
+  [
+   6,
+   "حالات التعثر عبر التاريخ",
+   "When nations stop paying"
+  ],
+  [
+   7,
+   "الطباعة: حلّ أم فخ؟",
+   "Printing: fix or trap?"
+  ]
+ ],
+ "disclaimer_ar": "محتوى تعليمي — ليس نصيحة مالية · يحتوي مشاهد وصوت مولّدة بالذكاء الاصطناعي",
+ "disclaimer_en": "Educational — not financial advice · Contains AI-generated visuals & voice",
+ "sources": [
+  "US debt & interest: CBO Monthly Budget Review FY2025 (cbo.gov/publication/61307) via EconoFact — receipts $5.2T, outlays $7.0T, deficit $1.8T (5.9% of GDP), net interest ~$1T (3.3% of GDP), primary deficit ~$0.8T; gross interest $970.4B (FRED FYOINT); gross debt $38T crossed 21 Oct 2025 (Treasury, via AP/RAND); debt held by the public $30.3–30.8T, ~100% of GDP; CBO baseline: 118% by 2035.",
+  "Who holds it: CRS RS22331 \"Foreign Holdings of Federal Debt\" (updated 22 Apr 2026) — foreigners $9.2T, 31% of publicly held debt, Dec 2025; Japan $1,185.5B (12.8% of foreign), UK $866.0B, China $683.5B (peak ~$1.31T, June 2011 survey); interest paid to foreigners 2025: $282.4B. Fed SOMA ~$4.5T.",
+  "Japan: IMF World Economic Outlook Oct 2025 — general government gross debt ~230% of GDP, highest among major economies; Italy ~137%, US ~124% gross. (Note: some IMF series show Japan at ~205% on a different definition — the script uses the 230% gross figure, labelled \"gross, IMF Oct 2025\".)",
+  "Greece PSI: Reserve Bank of Australia, Statement on Monetary Policy May 2012 Box B; ESM history — €206B eligible (€177B Greek-law + €29B foreign-law), 53.5% nominal haircut, ~€107B relief, 96.9% participation, Mar 2012; NPV losses 59–65%.",
+  "Argentina: CRS figures via RiskHub summary — 2001 default $81.8B principal + $20.8B past-due interest; 2005/2010 restructurings ~65% haircut; 2014 selective default ($539M missed payment, NML pari passu ruling); 2016 settlement ~$9.3B; 2020 ninth default, ~$65B restructured at ~54.8 cents, 99% participation. Nine defaults since independence (1827–2020) on the broad count; Reinhart & Rogoff count five up to 2002 on a narrower definition — the script says \"nine times since independence\" (broad count) and \"three times since 2001\".",
+  "r vs g: Blanchard's debt-dynamics framework (r − g); US FY2025 interest $345B (2020, net) → ~$1T (2025, net); rate sensitivity: Bank of America analysts estimate ~$95B a year for every 100 basis points (one full percentage point) of Fed hikes (Fortune, 20 Oct 2026) — see Flags #4.",
+  "Interest-to-revenue ~19 cents: arithmetic from the outline's own verified figures — net interest ~$1T ÷ receipts $5.2T = 19.2%. No new source needed."
+ ],
+ "segments": [
+  {
+   "sid": 1,
+   "id": "hook1",
+   "chapter": 0,
+   "scene": "char",
+   "clip": "ZO1",
+   "camera": "punch_in",
+   "card": {
+    "type": "headline",
+    "ar": "",
+    "en": "$38T · 230% · 53.5%"
+   },
+   "ar": "",
+   "en": "The United States owes thirty-eight trillion dollars. Japan owes more than twice everything it makes in a year. And yet neither one has gone bankrupt. Meanwhile Greece — a country the size of a rounding error in those numbers — lost half its debt in a single weekend. The size of the debt was never the point.",
+   "ar_tts": ""
+  },
+  {
+   "sid": 2,
+   "id": "hook2",
+   "chapter": 0,
+   "scene": "char",
+   "clip": "ZI5",
+   "camera": "slow_push_hero",
+   "card": {
+    "type": "headline",
+    "ar": "",
+    "en": "WHY NATIONS DON'T GO BANKRUPT"
+   },
+   "ar": "",
+   "en": "This is the story of sovereign debt — why nations don't go bankrupt like people, and the three ways they actually do break.",
+   "ar_tts": ""
+  },
+  {
+   "sid": 3,
+   "id": "intro",
+   "chapter": 0,
+   "scene": "full",
+   "clip": "ZO4",
+   "camera": "drift_left",
+   "card": {
+    "type": "agenda",
+    "title_ar": "",
+    "title_en": "Episode map",
+    "items": [
+     "|State debt ≠ household debt",
+     "|Who holds the debt?",
+     "|Debt-to-GDP",
+     "|r vs g",
+     "|The currency trap",
+     "|When nations stop paying",
+     "|Printing: fix or trap?"
+    ]
+   },
+   "ar": "",
+   "en": "Welcome, I'm Captain Gentleman. Last episode we saw how one central-bank decision wiped out eight hundred and thirty million dollars in minutes. Today we go bigger: the debt of entire nations. Seven chapters: why a state's debt is not your debt, who really holds it, the one ratio that matters, the equation that decides everything, the currency trap, the defaults of history, and printing — fix or trap? This is educational content, not financial advice. Let's begin.",
+   "ar_tts": ""
+  },
+  {
+   "sid": 4,
+   "id": "c1a",
+   "chapter": 1,
+   "scene": "char",
+   "clip": "ZI5",
+   "camera": "punch_in",
+   "card": {
+    "type": "chapter",
+    "n": 1,
+    "ar": "",
+    "en": "State debt ≠ household debt"
+   },
+   "ar": "",
+   "en": "Chapter one: a country's debt is not your debt — the household analogy is wrong in three ways.",
+   "ar_tts": ""
+  },
+  {
+   "sid": 5,
+   "id": "c1b",
+   "chapter": 1,
+   "scene": "char",
+   "clip": "ZO5",
+   "camera": "slow_push_hero",
+   "card": {
+    "type": "term",
+    "ar": "",
+    "en": "NO DEATH · NO FINAL BILL",
+    "sub_ar": "",
+    "sub_en": "A state never has to die — and never has to repay everything."
+   },
+   "ar": "",
+   "en": "First: you have one working life, and the bill comes due. A state never has to die — and never has to repay everything.",
+   "ar_tts": ""
+  },
+  {
+   "sid": 6,
+   "id": "c1c",
+   "chapter": 1,
+   "scene": "char",
+   "clip": "ZO2",
+   "camera": "push_in_tight",
+   "card": {
+    "type": "term",
+    "ar": "",
+    "en": "THE TAX BASE IS THE COLLATERAL",
+    "sub_ar": "",
+    "sub_en": "A state can tax the economy it borrows against — your income is the collateral."
+   },
+   "ar": "",
+   "en": "Second: a state can tax the economy it borrows against — your income is the collateral.",
+   "ar_tts": ""
+  },
+  {
+   "sid": 7,
+   "id": "c1d",
+   "chapter": 1,
+   "scene": "char",
+   "clip": "ZO1",
+   "camera": "pull_back_reveal",
+   "card": {
+    "type": "term",
+    "ar": "",
+    "en": "ROLL OVER · NEW BONDS PAY OLD BONDS",
+    "sub_ar": "",
+    "sub_en": "New bonds pay off old bonds, as long as buyers keep showing up."
+   },
+   "ar": "",
+   "en": "Third: it can roll the debt over forever — new bonds pay off old bonds, as long as buyers keep showing up.",
+   "ar_tts": ""
+  },
+  {
+   "sid": 8,
+   "id": "c1e",
+   "chapter": 1,
+   "scene": "char",
+   "clip": "ZO4",
+   "camera": "slow_push_hero",
+   "card": {
+    "type": "term",
+    "ar": "",
+    "en": "THE QUESTION IS THE INTEREST",
+    "sub_ar": "",
+    "sub_en": "Can the interest be paid out of what the economy earns?"
+   },
+   "ar": "",
+   "en": "So the real question is never how much is owed. It is: can the interest be paid out of what the economy earns?",
+   "ar_tts": ""
+  },
+  {
+   "sid": 9,
+   "id": "c1f",
+   "chapter": 1,
+   "scene": "full",
+   "clip": "ZI2",
+   "camera": "push_in",
+   "card": {
+    "type": "formula",
+    "title_ar": "",
+    "title_en": "Net interest: a trillion a year",
+    "formula": "NET INTEREST ~$1T",
+    "ar": "",
+    "en": "FY2025 (CBO) — a trillion a year, just to stand still. A first in American history."
+   },
+   "ar": "",
+   "en": "Look at America. In the year to September 2025, the government paid about a trillion dollars in net interest alone. A trillion a year, just to stand still — a first in American history.",
+   "ar_tts": ""
+  },
+  {
+   "sid": 10,
+   "id": "c1g",
+   "chapter": 1,
+   "scene": "char",
+   "clip": "ZI3",
+   "camera": "drift_right",
+   "card": {
+    "type": "takeaway",
+    "ar": "",
+    "en": "THE QUESTION IS THE INTEREST, NOT THE TOTAL"
+   },
+   "ar": "",
+   "en": "And yet America keeps going — because the question is the interest, not the total.",
+   "ar_tts": ""
+  },
+  {
+   "sid": 11,
+   "id": "c2a",
+   "chapter": 2,
+   "scene": "char",
+   "clip": "ZI1",
+   "camera": "drift_left",
+   "card": {
+    "type": "chapter",
+    "n": 2,
+    "ar": "",
+    "en": "Who holds the debt?"
+   },
+   "ar": "",
+   "en": "Chapter two: who holds the debt? Who you owe matters more than how much you owe.",
+   "ar_tts": ""
+  },
+  {
+   "sid": 12,
+   "id": "c2b",
+   "chapter": 2,
+   "scene": "char",
+   "clip": "ZO3",
+   "camera": "slow_push_hero",
+   "card": {
+    "type": "term",
+    "ar": "",
+    "en": "AMERICA MOSTLY OWES AMERICA",
+    "sub_ar": "",
+    "sub_en": "Who you owe matters more than how much you owe."
+   },
+   "ar": "",
+   "en": "The surprise: America mostly owes America.",
+   "ar_tts": ""
+  },
+  {
+   "sid": 13,
+   "id": "c2c",
+   "chapter": 2,
+   "scene": "full",
+   "clip": "ZI4",
+   "camera": "push_in",
+   "card": {
+    "type": "formula",
+    "title_ar": "",
+    "title_en": "Who holds it: mostly America",
+    "formula": "$30.8T PUBLIC | $7.7T TO ITSELF",
+    "ar": "",
+    "en": "Of about $38.5T gross debt, $30.8T is held by the public — and $7.7T is owed to itself (trust funds)."
+   },
+   "ar": "",
+   "en": "Of about thirty-eight and a half trillion of gross debt, thirty point eight trillion is held by the public — and seven point seven trillion is owed to itself.",
+   "ar_tts": ""
+  },
+  {
+   "sid": 14,
+   "id": "c2d",
+   "chapter": 2,
+   "scene": "char",
+   "clip": "ZO5",
+   "camera": "drift_right",
+   "card": {
+    "type": "stat",
+    "big": "$9.2T",
+    "ar": "",
+    "en": "Foreigners hold about $9.2T — about 31% of the debt held by the public."
+   },
+   "ar": "",
+   "en": "Foreigners hold about nine point two trillion — about thirty-one percent of the debt held by the public.",
+   "ar_tts": ""
+  },
+  {
+   "sid": 15,
+   "id": "c2e",
+   "chapter": 2,
+   "scene": "char",
+   "clip": "ZI5",
+   "camera": "drift_left",
+   "card": {
+    "type": "stat",
+    "big": "$1.19T",
+    "ar": "",
+    "en": "Japan $1.19T · UK $0.87T · China $0.68T · peak $1.31T (2011)."
+   },
+   "ar": "",
+   "en": "The three biggest foreign holders: Japan, about one point one nine trillion; the United Kingdom, about zero point eight seven; and China, about zero point six eight — from a peak of one point three one trillion in 2011.",
+   "ar_tts": ""
+  },
+  {
+   "sid": 16,
+   "id": "c2f",
+   "chapter": 2,
+   "scene": "char",
+   "clip": "ZI1",
+   "camera": "drift_right",
+   "card": {
+    "type": "stat",
+    "big": "$4.5T",
+    "ar": "",
+    "en": "The Fed holds ~$4.5T in Treasury bonds — and sends the interest straight back to the Treasury."
+   },
+   "ar": "",
+   "en": "The Federal Reserve holds about four point five trillion in Treasury bonds — and sends the interest straight back to the Treasury. Interest the government pays to itself.",
+   "ar_tts": ""
+  },
+  {
+   "sid": 17,
+   "id": "c2g",
+   "chapter": 2,
+   "scene": "char",
+   "clip": "ZI3",
+   "camera": "punch_in",
+   "card": {
+    "type": "takeaway",
+    "ar": "",
+    "en": "AMERICA MOSTLY OWES AMERICA · 31% FOREIGN"
+   },
+   "ar": "",
+   "en": "Domestic holders are patient. Foreign holders can walk away. The holder list — not the total — is the first vulnerability check.",
+   "ar_tts": ""
+  },
+  {
+   "sid": 18,
+   "id": "c3a",
+   "chapter": 3,
+   "scene": "char",
+   "clip": "ZO4",
+   "camera": "push_in_tight",
+   "card": {
+    "type": "chapter",
+    "n": 3,
+    "ar": "",
+    "en": "Debt-to-GDP"
+   },
+   "ar": "",
+   "en": "Chapter three: the one ratio that matters — debt divided by everything the country produces in a year. How many years of output to repay everything?",
+   "ar_tts": ""
+  },
+  {
+   "sid": 19,
+   "id": "c3b",
+   "chapter": 3,
+   "scene": "char",
+   "clip": "ZO3",
+   "camera": "drift_right",
+   "card": {
+    "type": "stat",
+    "big": "~230%",
+    "ar": "",
+    "en": "Japan ~230% gross — highest among majors · IMF Oct 2025."
+   },
+   "ar": "",
+   "en": "Here is the 2025 scoreboard, from the International Monetary Fund, October 2025 — general government gross debt. Japan: about two hundred and thirty percent of GDP — and no crisis.",
+   "ar_tts": ""
+  },
+  {
+   "sid": 20,
+   "id": "c3c",
+   "chapter": 3,
+   "scene": "char",
+   "clip": "ZI2",
+   "camera": "punch_in",
+   "card": {
+    "type": "stat",
+    "big": "~137%",
+    "ar": "",
+    "en": "Italy ~137% · USA ~124% gross · world ~95%."
+   },
+   "ar": "",
+   "en": "Italy: about one hundred and thirty-seven percent. The United States: about one hundred and twenty-four percent gross.",
+   "ar_tts": ""
+  },
+  {
+   "sid": 21,
+   "id": "c3d",
+   "chapter": 3,
+   "scene": "char",
+   "clip": "ZO2",
+   "camera": "pull_back_reveal",
+   "card": {
+    "type": "term",
+    "ar": "",
+    "en": "DOMESTIC · IN YEN · HELD AT HOME",
+    "sub_ar": "",
+    "sub_en": "Japan's debt is overwhelmingly domestic, in yen, held by Japanese savers and the Bank of Japan."
+   },
+   "ar": "",
+   "en": "Because Japan's debt is overwhelmingly domestic, in yen, held by Japanese savers and the Bank of Japan.",
+   "ar_tts": ""
+  },
+  {
+   "sid": 22,
+   "id": "c3e",
+   "chapter": 3,
+   "scene": "char",
+   "clip": "ZO1",
+   "camera": "push_in_tight",
+   "card": {
+    "type": "stat",
+    "big": "~100%",
+    "ar": "",
+    "en": "USA ~100% public · first time since WWII · CBO ~118% by 2035."
+   },
+   "ar": "",
+   "en": "America's debt held by the public is about one hundred percent of GDP — a first outside the Second World War.",
+   "ar_tts": ""
+  },
+  {
+   "sid": 23,
+   "id": "c3f",
+   "chapter": 3,
+   "scene": "char",
+   "clip": "ZI4",
+   "camera": "push_in",
+   "card": {
+    "type": "takeaway",
+    "ar": "",
+    "en": "JAPAN 230% · USA ~124% · THE RATIO IS A CLUE, NOT A VERDICT"
+   },
+   "ar": "",
+   "en": "The ratio is a clue, not a verdict.",
+   "ar_tts": ""
+  },
+  {
+   "sid": 24,
+   "id": "c4a",
+   "chapter": 4,
+   "scene": "char",
+   "clip": "ZI3",
+   "camera": "drift_left",
+   "card": {
+    "type": "chapter",
+    "n": 4,
+    "ar": "",
+    "en": "r vs g"
+   },
+   "ar": "",
+   "en": "Chapter four: the equation that decides everything — r against g.",
+   "ar_tts": ""
+  },
+  {
+   "sid": 25,
+   "id": "c4b",
+   "chapter": 4,
+   "scene": "char",
+   "clip": "ZO4",
+   "camera": "pull_back_reveal",
+   "card": {
+    "type": "term",
+    "ar": "",
+    "en": "r = INTEREST RATE · g = GROWTH RATE",
+    "sub_ar": "",
+    "sub_en": "The idea comes from economist Olivier Blanchard."
+   },
+   "ar": "",
+   "en": "The idea comes from economist Olivier Blanchard: r is the interest rate the government pays, and g is how fast the economy grows.",
+   "ar_tts": ""
+  },
+  {
+   "sid": 26,
+   "id": "c4c",
+   "chapter": 4,
+   "scene": "char",
+   "clip": "ZO2",
+   "camera": "slow_push_hero",
+   "card": {
+    "type": "term",
+    "ar": "",
+    "en": "r < g · THE RATIO SHRINKS ITSELF",
+    "sub_ar": "",
+    "sub_en": "If growth beats the interest rate, the debt ratio shrinks on its own, even with a deficit."
+   },
+   "ar": "",
+   "en": "If r is below g — if growth beats the interest rate — the debt ratio shrinks on its own, even with a deficit.",
+   "ar_tts": ""
+  },
+  {
+   "sid": 27,
+   "id": "c4d",
+   "chapter": 4,
+   "scene": "char",
+   "clip": "ZO5",
+   "camera": "drift_right",
+   "card": {
+    "type": "term",
+    "ar": "",
+    "en": "r > g · IT COMPOUNDS UNLESS YOU SURPLUS",
+    "sub_ar": "",
+    "sub_en": "If r is above g, the ratio grows — unless the government runs a primary surplus. And the gap compounds."
+   },
+   "ar": "",
+   "en": "If r is above g, the ratio grows — unless the government runs a primary surplus. And the gap compounds.",
+   "ar_tts": ""
+  },
+  {
+   "sid": 28,
+   "id": "c4e",
+   "chapter": 4,
+   "scene": "char",
+   "clip": "ZI4",
+   "camera": "slow_push_hero",
+   "card": {
+    "type": "stat",
+    "big": "$1.8T",
+    "ar": "",
+    "en": "Deficit $1.8T · 5.9% of GDP (FY2025)."
+   },
+   "ar": "",
+   "en": "In the 2025 fiscal year, America's deficit was one point eight trillion — five point nine percent of GDP.",
+   "ar_tts": ""
+  },
+  {
+   "sid": 29,
+   "id": "c4f",
+   "chapter": 4,
+   "scene": "full",
+   "clip": "ZI1",
+   "camera": "push_in",
+   "card": {
+    "type": "formula",
+    "title_ar": "",
+    "title_en": "Where the deficit goes",
+    "formula": "NET INTEREST ~$1T · 3.3% OF GDP",
+    "ar": "",
+    "en": "Of the $1.8T deficit, ~$1T was net interest and ~$0.8T the primary deficit. Interest alone: 3.3% of GDP — the #2 budget line after Social Security."
+   },
+   "ar": "",
+   "en": "Of that, about one trillion was net interest, and about zero point eight trillion was the primary deficit — the interest alone, about three point three percent of GDP.",
+   "ar_tts": ""
+  },
+  {
+   "sid": 30,
+   "id": "c4g",
+   "chapter": 4,
+   "scene": "char",
+   "clip": "ZI2",
+   "camera": "pull_back_reveal",
+   "card": {
+    "type": "stat",
+    "big": "$345B → ~$1T",
+    "ar": "",
+    "en": "Net interest 2020 → 2025 · nearly ×3 in five years."
+   },
+   "ar": "",
+   "en": "In 2020, net interest was three hundred and forty-five billion dollars. In 2025, about a trillion. Nearly tripled in five years.",
+   "ar_tts": ""
+  },
+  {
+   "sid": 31,
+   "id": "c4h",
+   "chapter": 4,
+   "scene": "char",
+   "clip": "ZO3",
+   "camera": "slow_push_hero",
+   "card": {
+    "type": "stat",
+    "big": "+$95B / YEAR",
+    "ar": "",
+    "en": "Every full percentage point of higher rates costs ~$95B more a year (BofA estimate)."
+   },
+   "ar": "",
+   "en": "Why? Because rates rose on debt that must be refinanced constantly. Bank of America analysts estimate that every full percentage point of higher rates costs the Treasury roughly ninety-five billion dollars more a year.",
+   "ar_tts": ""
+  },
+  {
+   "sid": 32,
+   "id": "c4i",
+   "chapter": 4,
+   "scene": "char",
+   "clip": "ZI5",
+   "camera": "punch_in",
+   "card": {
+    "type": "takeaway",
+    "ar": "",
+    "en": "r < g · THE DEBT SHRINKS ITSELF — r > g · IT COMPOUNDS"
+   },
+   "ar": "",
+   "en": "Growth against interest. And when interest wins, the debt feeds on itself.",
+   "ar_tts": ""
+  },
+  {
+   "sid": 33,
+   "id": "c5a",
+   "chapter": 5,
+   "scene": "char",
+   "clip": "ZO1",
+   "camera": "push_in",
+   "card": {
+    "type": "chapter",
+    "n": 5,
+    "ar": "",
+    "en": "The currency trap"
+   },
+   "ar": "",
+   "en": "Chapter five: the currency trap — borrow in what you print, or the market owns you.",
+   "ar_tts": ""
+  },
+  {
+   "sid": 34,
+   "id": "c5b",
+   "chapter": 5,
+   "scene": "char",
+   "clip": "ZO4",
+   "camera": "slow_push_hero",
+   "card": {
+    "type": "term",
+    "ar": "",
+    "en": "OWN CURRENCY · YOU CAN ALWAYS PAY (NOMINALLY)",
+    "sub_ar": "",
+    "sub_en": "A country that borrows in its own currency can always pay in nominal terms. It can print."
+   },
+   "ar": "",
+   "en": "A country that borrows in its own currency can always pay in nominal terms. It can print.",
+   "ar_tts": ""
+  },
+  {
+   "sid": 35,
+   "id": "c5c",
+   "chapter": 5,
+   "scene": "char",
+   "clip": "ZO2",
+   "camera": "push_in_tight",
+   "card": {
+    "type": "term",
+    "ar": "",
+    "en": "DOLLAR DEBT · YOU CANNOT PRINT DOLLARS",
+    "sub_ar": "",
+    "sub_en": "A country that borrows in dollars cannot print dollars. The original sin of sovereign debt."
+   },
+   "ar": "",
+   "en": "A country that borrows in dollars cannot print dollars. This is the original sin of sovereign debt.",
+   "ar_tts": ""
+  },
+  {
+   "sid": 36,
+   "id": "c5d",
+   "chapter": 5,
+   "scene": "char",
+   "clip": "ZI3",
+   "camera": "punch_in",
+   "card": {
+    "type": "term",
+    "ar": "",
+    "en": "JAPAN · NEVER DEFAULTED — ARGENTINA · 9 TIMES",
+    "sub_ar": "",
+    "sub_en": "Japan borrows in yen and has never defaulted. Argentina borrowed dollars it could not print."
+   },
+   "ar": "",
+   "en": "Japan borrows in yen and has never defaulted. Argentina borrowed dollars it could not print — and defaulted nine times since independence.",
+   "ar_tts": ""
+  },
+  {
+   "sid": 37,
+   "id": "c5e",
+   "chapter": 5,
+   "scene": "char",
+   "clip": "ZO1",
+   "camera": "slow_push_hero",
+   "card": {
+    "type": "stat",
+    "big": "9 TIMES",
+    "ar": "",
+    "en": "Argentina · 9 defaults since independence · 3 since 2001. 1827 · 1890 · 1951 · 1956 · 1982 · 1989 · 2001 · 2014 · 2020."
+   },
+   "ar": "",
+   "en": "Nine times since independence, three since 2001 alone.",
+   "ar_tts": ""
+  },
+  {
+   "sid": 38,
+   "id": "c5f",
+   "chapter": 5,
+   "scene": "char",
+   "clip": "ZI5",
+   "camera": "pull_back_reveal",
+   "card": {
+    "type": "term",
+    "ar": "",
+    "en": "GREECE · BORROWS IN EUROS IT DOES NOT CONTROL",
+    "sub_ar": "",
+    "sub_en": "Greece borrows in euros — a currency it uses, but does not control."
+   },
+   "ar": "",
+   "en": "Greece is the middle case. It borrows in euros — a currency it uses, but does not control.",
+   "ar_tts": ""
+  },
+  {
+   "sid": 39,
+   "id": "c5g",
+   "chapter": 5,
+   "scene": "char",
+   "clip": "ZI4",
+   "camera": "punch_in",
+   "card": {
+    "type": "term",
+    "ar": "",
+    "en": "NO PRESS · NO DEVALUATION · NO ESCAPE",
+    "sub_ar": "",
+    "sub_en": "No printing press of its own, no devaluation. That is why a euro member could face a default that a yen borrower never would."
+   },
+   "ar": "",
+   "en": "No printing press of its own, no devaluation. That is why a euro member could face a default that a yen borrower never would.",
+   "ar_tts": ""
+  },
+  {
+   "sid": 40,
+   "id": "c5h",
+   "chapter": 5,
+   "scene": "char",
+   "clip": "ZI1",
+   "camera": "pull_back_reveal",
+   "card": {
+    "type": "takeaway",
+    "ar": "",
+    "en": "BORROW IN WHAT YOU PRINT — OR THE MARKET OWNS YOU"
+   },
+   "ar": "",
+   "en": "Same problem, opposite outcomes. The currency decides who gets to survive.",
+   "ar_tts": ""
+  },
+  {
+   "sid": 41,
+   "id": "c6a",
+   "chapter": 6,
+   "scene": "char",
+   "clip": "ZO3",
+   "camera": "drift_left",
+   "card": {
+    "type": "chapter",
+    "n": 6,
+    "ar": "",
+    "en": "When nations stop paying"
+   },
+   "ar": "",
+   "en": "Chapter six: when nations stop paying — Greece, and Argentina.",
+   "ar_tts": ""
+  },
+  {
+   "sid": 42,
+   "id": "c6b",
+   "chapter": 6,
+   "scene": "char",
+   "clip": "ZI2",
+   "camera": "push_in",
+   "card": {
+    "type": "stat",
+    "big": "€206B",
+    "ar": "",
+    "en": "Greece · Mar 2012 · €206B on the table — the biggest sovereign restructuring in history."
+   },
+   "ar": "",
+   "en": "Greece, March 2012 — the biggest sovereign restructuring in history: two hundred and six billion euros of bonds.",
+   "ar_tts": ""
+  },
+  {
+   "sid": 43,
+   "id": "c6c",
+   "chapter": 6,
+   "scene": "char",
+   "clip": "ZO5",
+   "camera": "pull_back_reveal",
+   "card": {
+    "type": "stat",
+    "big": "−53.5%",
+    "ar": "",
+    "en": "−53.5% haircut · ~€107B written off."
+   },
+   "ar": "",
+   "en": "The deal: a fifty-three point five percent cut in face value, about one hundred and seven billion euros written off.",
+   "ar_tts": ""
+  },
+  {
+   "sid": 44,
+   "id": "c6d",
+   "chapter": 6,
+   "scene": "char",
+   "clip": "ZI4",
+   "camera": "push_in_tight",
+   "card": {
+    "type": "stat",
+    "big": "96.9%",
+    "ar": "",
+    "en": "96.9% participation · debt cut in half."
+   },
+   "ar": "",
+   "en": "Ninety-six point nine percent took part, after new clauses forced the holdouts in.",
+   "ar_tts": ""
+  },
+  {
+   "sid": 45,
+   "id": "c6e",
+   "chapter": 6,
+   "scene": "char",
+   "clip": "ZI3",
+   "camera": "drift_left",
+   "card": {
+    "type": "term",
+    "ar": "",
+    "en": "REAL LOSS · 59–65% IN PRESENT VALUE",
+    "sub_ar": "",
+    "sub_en": "The real loss was worse than the headline — between 59% and 65% in present-value terms."
+   },
+   "ar": "",
+   "en": "But the real loss was worse than the headline — between fifty-nine and sixty-five percent in present-value terms.",
+   "ar_tts": ""
+  },
+  {
+   "sid": 46,
+   "id": "c6f",
+   "chapter": 6,
+   "scene": "char",
+   "clip": "ZO3",
+   "camera": "slow_push_hero",
+   "card": {
+    "type": "stat",
+    "big": "$81.8B",
+    "ar": "",
+    "en": "Argentina · Dec 2001 · $81.8B + $20.8B past-due interest."
+   },
+   "ar": "",
+   "en": "Argentina, December 2001 — then the largest default in history: eighty-one point eight billion dollars of bonds.",
+   "ar_tts": ""
+  },
+  {
+   "sid": 47,
+   "id": "c6g",
+   "chapter": 6,
+   "scene": "char",
+   "clip": "ZI1",
+   "camera": "push_in_tight",
+   "card": {
+    "type": "term",
+    "ar": "",
+    "en": "5 PRESIDENTS IN 2 WEEKS · ACCOUNTS FROZEN",
+    "sub_ar": "",
+    "sub_en": "A country that could not pay, and a people who could not get their money."
+   },
+   "ar": "",
+   "en": "Five presidents in under two weeks, bank accounts frozen — a country that could not pay, and a people who could not get their money.",
+   "ar_tts": ""
+  },
+  {
+   "sid": 48,
+   "id": "c6h",
+   "chapter": 6,
+   "scene": "full",
+   "clip": "ZO2",
+   "camera": "drift_left",
+   "card": {
+    "type": "timeline",
+    "title_ar": "",
+    "title_en": "Argentina: restructure, sue, default again",
+    "events": [
+     [
+      "2005",
+      "",
+      "~65% haircut"
+     ],
+     [
+      "2010",
+      "",
+      "~65% haircut"
+     ],
+     [
+      "2014",
+      "",
+      "2nd default"
+     ],
+     [
+      "2016",
+      "",
+      "Settled"
+     ],
+     [
+      "2020",
+      "",
+      "9th default"
+     ]
+    ]
+   },
+   "ar": "",
+   "en": "Argentina restructured in 2005 and 2010 at cuts of about sixty-five percent. Holdouts sued in New York and forced a second default in 2014 — settled in 2016 — and defaulted again in May 2020, the ninth time.",
+   "ar_tts": ""
+  },
+  {
+   "sid": 49,
+   "id": "c6i",
+   "chapter": 6,
+   "scene": "char",
+   "clip": "ZO4",
+   "camera": "slow_push_hero",
+   "card": {
+    "type": "stat",
+    "big": "54.8¢",
+    "ar": "",
+    "en": "2020 · ~$65B · 54.8¢ on the dollar · 99% taking part."
+   },
+   "ar": "",
+   "en": "The ninth default restructured about sixty-five billion dollars at fifty-four point eight cents on the dollar, with ninety-nine percent taking part.",
+   "ar_tts": ""
+  },
+  {
+   "sid": 50,
+   "id": "c6j",
+   "chapter": 6,
+   "scene": "char",
+   "clip": "ZO5",
+   "camera": "push_in",
+   "card": {
+    "type": "term",
+    "ar": "",
+    "en": "A HAIRCUT FIXES THE STOCK, NEVER THE FLOW",
+    "sub_ar": "",
+    "sub_en": "Argentina restructured — and borrowed again. Greece's ratio barely moved, because the economy shrank."
+   },
+   "ar": "",
+   "en": "A restructuring fixes the stock, never the flow. Argentina restructured — and borrowed again. Greece's ratio barely moved, because the economy shrank.",
+   "ar_tts": ""
+  },
+  {
+   "sid": 51,
+   "id": "c6k",
+   "chapter": 6,
+   "scene": "char",
+   "clip": "ZI2",
+   "camera": "pull_back_reveal",
+   "card": {
+    "type": "takeaway",
+    "ar": "",
+    "en": "GREECE −53.5% · ARGENTINA ×9 · A HAIRCUT IS A PAUSE, NOT A CURE"
+   },
+   "ar": "",
+   "en": "A haircut without fixing the deficit is a pause, not a cure.",
+   "ar_tts": ""
+  },
+  {
+   "sid": 52,
+   "id": "c7a",
+   "chapter": 7,
+   "scene": "char",
+   "clip": "ZO1",
+   "camera": "drift_right",
+   "card": {
+    "type": "chapter",
+    "n": 7,
+    "ar": "",
+    "en": "Printing: fix or trap?"
+   },
+   "ar": "",
+   "en": "Chapter seven: printing — fix or trap? Printing pays the debt in nominal terms, and taxes everyone who holds the currency — silently, through inflation, the hidden tax from episode one.",
+   "ar_tts": ""
+  },
+  {
+   "sid": 53,
+   "id": "c7b",
+   "chapter": 7,
+   "scene": "char",
+   "clip": "ZI5",
+   "camera": "pull_back_reveal",
+   "card": {
+    "type": "term",
+    "ar": "",
+    "en": "POST-WWII · DEBT >100% OF GDP · GROWN AWAY",
+    "sub_ar": "",
+    "sub_en": "After WWII, America and Britain carried debt above 100% of GDP — and inflated and grew it away over decades."
+   },
+   "ar": "",
+   "en": "Sometimes it works: after the Second World War, America and Britain carried debt above one hundred percent of GDP — and inflated and grew it away over decades.",
+   "ar_tts": ""
+  },
+  {
+   "sid": 54,
+   "id": "c7c",
+   "chapter": 7,
+   "scene": "char",
+   "clip": "ZI3",
+   "camera": "punch_in",
+   "card": {
+    "type": "term",
+    "ar": "",
+    "en": "r < g · GROWTH + FINANCIAL REPRESSION · DEBT SHRINKS",
+    "sub_ar": "",
+    "sub_en": "Growth beat the interest rate. Low rates squeezed savers, and the economy grew into the debt."
+   },
+   "ar": "",
+   "en": "Growth beat the interest rate. Low rates squeezed savers, and the economy grew into the debt.",
+   "ar_tts": ""
+  },
+  {
+   "sid": 55,
+   "id": "c7d",
+   "chapter": 7,
+   "scene": "char",
+   "clip": "ZO2",
+   "camera": "drift_left",
+   "card": {
+    "type": "term",
+    "ar": "",
+    "en": "PRINT IN A CURRENCY NOBODY TRUSTS · MONEY FLEES",
+    "sub_ar": "",
+    "sub_en": "Print to fund a deficit in a currency nobody trusts, and the money flees, and the exchange rate collapses."
+   },
+   "ar": "",
+   "en": "But when it fails, it fails completely: print to fund a deficit in a currency nobody trusts, and the money flees, and the exchange rate collapses.",
+   "ar_tts": ""
+  },
+  {
+   "sid": 56,
+   "id": "c7e",
+   "chapter": 7,
+   "scene": "char",
+   "clip": "ZO1",
+   "camera": "slow_push_hero",
+   "card": {
+    "type": "term",
+    "ar": "",
+    "en": "THE ARGENTINA LOOP · NOT THE POST-WAR LOOP",
+    "sub_ar": "",
+    "sub_en": "And you get the Argentina loop — not the post-war loop."
+   },
+   "ar": "",
+   "en": "And you get the Argentina loop — not the post-war loop.",
+   "ar_tts": ""
+  },
+  {
+   "sid": 57,
+   "id": "c7f",
+   "chapter": 7,
+   "scene": "char",
+   "clip": "ZO4",
+   "camera": "drift_left",
+   "card": {
+    "type": "term",
+    "ar": "",
+    "en": "GROW · SURPLUS · INFLATE · DEFAULT",
+    "sub_ar": "",
+    "sub_en": "Four ways out of a debt mountain."
+   },
+   "ar": "",
+   "en": "Four ways out of a debt mountain. Grow faster than the interest. Run a surplus. Inflate it away. Or default.",
+   "ar_tts": ""
+  },
+  {
+   "sid": 58,
+   "id": "c7g",
+   "chapter": 7,
+   "scene": "char",
+   "clip": "ZI1",
+   "camera": "push_in_tight",
+   "card": {
+    "type": "takeaway",
+    "ar": "",
+    "en": "GROW · SURPLUS · INFLATE · DEFAULT — SOMEBODY ALWAYS PAYS"
+   },
+   "ar": "",
+   "en": "Every country in this episode chose one — and the bill always arrived somewhere: in taxes, in prices, or in a weekend in March 2012.",
+   "ar_tts": ""
+  },
+  {
+   "sid": 59,
+   "id": "take",
+   "chapter": 0,
+   "scene": "char",
+   "clip": "ZI5",
+   "camera": "push_in",
+   "card": {
+    "type": "takeaway",
+    "ar": "",
+    "en": "OWN CURRENCY · r < g · BELIEF — BREAK ONE, START THE COUNTDOWN"
+   },
+   "ar": "",
+   "en": "Four exits, one rule. A nation can owe a fortune and survive — if it borrows in its own currency, if its economy grows faster than its interest, and if the people who hold its debt believe tomorrow will be bigger than today. Break any one of those three, and the number on the screen stops being a statistic and starts being a countdown.",
+   "ar_tts": ""
+  },
+  {
+   "sid": 60,
+   "id": "gift1",
+   "chapter": 0,
+   "scene": "full",
+   "clip": "ZI2",
+   "camera": "punch_in",
+   "card": {
+    "type": "formula",
+    "title_ar": "",
+    "title_en": "Tool 1: the debt-dynamics formula",
+    "formula": "r − g · THE GAP THAT DECIDES",
+    "ar": "",
+    "en": "Take the interest rate, subtract the growth rate. Negative: the ratio shrinks by itself. Positive: you need a primary surplus of exactly that gap."
+   },
+   "ar": "",
+   "en": "Your bonus for staying to the end. Tool one: the debt-dynamics formula. Take the interest rate, subtract the growth rate. If the result is negative, the debt ratio shrinks by itself. If it is positive, you need a primary surplus of exactly that gap. One subtraction tells you if the debt is healing or compounding.",
+   "ar_tts": ""
+  },
+  {
+   "sid": 61,
+   "id": "gift2",
+   "chapter": 0,
+   "scene": "full",
+   "clip": "ZO3",
+   "camera": "drift_right",
+   "card": {
+    "type": "formula",
+    "title_ar": "",
+    "title_en": "Tool 2: the interest-to-revenue ratio",
+    "formula": "~19¢ OF EVERY TAX DOLLAR",
+    "ar": "",
+    "en": "Interest divided by tax revenue. In America in 2025, about nineteen cents of every tax dollar went to interest alone."
+   },
+   "ar": "",
+   "en": "Tool two: the interest-to-revenue ratio — interest divided by tax revenue. In America in 2025, about nineteen cents of every tax dollar went to interest alone. When that number rises, the budget belongs to the lenders.",
+   "ar_tts": ""
+  },
+  {
+   "sid": 62,
+   "id": "gift3",
+   "chapter": 0,
+   "scene": "full",
+   "clip": "ZO5",
+   "camera": "push_in",
+   "card": {
+    "type": "formula",
+    "title_ar": "",
+    "title_en": "Tool 3: read a budget",
+    "formula": "RECEIPTS $5.2T · OUTLAYS $7.0T · DEFICIT $1.8T · PRIMARY ~$0.8T",
+    "ar": "",
+    "en": "Subtract the interest — one trillion — and the primary deficit is zero point eight trillion. If it is positive, the debt grows even before interest."
+   },
+   "ar": "",
+   "en": "Tool three: read a budget. Receipts — in: five point two trillion. Outlays — out: seven point zero trillion. Deficit: one point eight trillion. Subtract the interest — one trillion — and the primary deficit is zero point eight trillion. If it is positive, the debt grows even before interest.",
+   "ar_tts": ""
+  },
+  {
+   "sid": 63,
+   "id": "outro",
+   "chapter": 0,
+   "scene": "char",
+   "clip": "ZI4",
+   "camera": "drift_left",
+   "card": {
+    "type": "gift",
+    "big": "EP05",
+    "ar": "",
+    "en": "Next: bubbles — how they form in the same five stages every time, from tulips to dot-com to housing 2008."
+   },
+   "ar": "",
+   "en": "Next episode: bubbles — how they form in the same five stages every time, from tulips to dot-com to housing 2008. Tell me in the comments: which country on today's list would you lend to — and which one would you never lend to again? Remember, this is educational content, not financial advice. Follow Captain Gentleman.",
+   "ar_tts": ""
+  }
+ ],
+ "delivery": "Chatterbox Multilingual V3 (Omar 2026-12-13): English master first, Arabic dub after the AR voice is decided; master -14.0 LUFS, TP <= -1 dBTP",
+ "yt_title_ar": "الديون السيادية: لماذا لا تنهار الدول كما ينهار الأفراد؟ | دين 38 تريليون دولار",
+ "yt_title_en": "Sovereign Debt & Money Printing: Why Nations Don't Go Bankrupt Like People",
+ "hook_line_ar": "الولايات المتحدة مدينة بثمانية وثلاثين تريليون دولار، واليابان مدينة بأكثر من ضعف كل ما تنتجه في عام — ومع ذلك لم تُفلس أي منهما. هذه قصة الديون السيادية: لماذا لا تنهار الدول كما ينهار الأفراد، والطرق الثلاث التي تنكسر بها فعلًا.",
+ "hook_line_en": "The United States owes thirty-eight trillion dollars. Japan owes more than twice everything it makes in a year. And yet neither one has gone bankrupt. This is the story of sovereign debt — why nations don't go bankrupt like people, and the three ways they actually do break.",
+ "promise_ar": "في نحو {mins} دقائق: 7 فصول من دين الدولة، إلى من يملك الدين، والنسبة الوحيدة التي تهم، والمعادلة التي تقرر كل شيء، وفخ العملة، وحالات التعثر عبر التاريخ، والطباعة — حلّ أم فخ؟ — ثم هديتك: 3 أدوات عملية (معادلة ديناميكيات الدين، ونسبة الفائدة إلى الإيرادات، وقراءة الميزانية).",
+ "promise_en": "In about {mins} minutes: 7 chapters from why a state's debt is not your debt, to who really holds it, the one ratio that matters, the equation that decides everything, the currency trap, the defaults of history, and printing — fix or trap? — then your bonus: 3 practical tools (the debt-dynamics formula, the interest-to-revenue ratio, reading a budget).",
+ "hashtags": [
+  "#اقتصاد",
+  "#الديون_السيادية",
+  "#الدين_العام",
+  "#كابتن_جنتلمان",
+  "#SovereignDebt",
+  "#DebtExplained",
+  "#CaptainGentleman"
+ ],
+ "tags": [
+  "sovereign debt",
+  "debt to GDP",
+  "Greece debt crisis",
+  "Argentina default",
+  "money printing",
+  "central bank",
+  "business documentary",
+  "Captain Gentleman",
+  "Quantum Gentleman",
+  "US national debt",
+  "Japan debt",
+  "government debt",
+  "national debt explained",
+  "interest rates",
+  "r vs g",
+  "Olivier Blanchard"
+ ],
+ "pinned_ar": "هديتك من الحلقة: 3 أدوات — (1) معادلة ديناميكيات الدين: r ناقص g؛ (2) نسبة الفائدة إلى الإيرادات: نحو 19 سنتًا من كل دولار ضرائب أمريكي ذهب للفائدة في 2025؛ (3) اقرأ الميزانية: إيرادات 5.2 تريليون، نفقات 7.0 تريليون، عجز 1.8 تريليون.\nأي دولة من قائمة اليوم تُقرضها — وأي دولة لن تُقرضها أبدًا؟ اكتب في التعليقات 👇 الحلقة القادمة: الفقاعات.\nكل الحلقات: https://www.youtube.com/@quantumgentleman/videos\nمحتوى تعليمي وليس نصيحة مالية.",
+ "pinned_en": "Your bonus from this episode: 3 tools — (1) the debt-dynamics formula: r minus g; (2) the interest-to-revenue ratio: ~19¢ of every US tax dollar went to interest in 2025; (3) read a budget: receipts $5.2T, outlays $7.0T, deficit $1.8T, primary ~$0.8T.\nWhich country on today's list would you lend to — and which one would you never lend to again? Tell me in the comments 👇 Next episode: bubbles.\nAll episodes: https://www.youtube.com/@quantumgentleman/videos\nEducational content, not financial advice.",
+ "meta_intro_ar": "المقدمة: الحجم لم يكن هو القضية أبدًا",
+ "meta_intro_en": "Intro: the size was never the point",
+ "meta_gift_ar": "هديتك: 3 أدوات عملية (معادلة ديناميكيات الدين، نسبة الفائدة إلى الإيرادات، قراءة الميزانية)",
+ "meta_gift_en": "Bonus toolkit: the debt-dynamics formula, the interest-to-revenue ratio, reading a budget"
+}
