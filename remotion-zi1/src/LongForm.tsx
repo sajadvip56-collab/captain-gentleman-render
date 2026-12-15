@@ -320,7 +320,7 @@ const GeoBadge: React.FC<{ s: Seg; lang: "ar" | "en" }> = ({ s, lang }) => {
 // ---------- captions / chrome ----------
 const Captions: React.FC<{ segs: Seg[]; lang: "ar" | "en" }> = ({ segs, lang }) => {
   const frame = useCurrentFrame(); const { fps } = useVideoConfig(); const ms = (frame / fps) * 1000; const per = lang === "ar" ? 4 : 5;
-  const s = segs.find((x) => ms >= x.startMs && ms < x.endMs); if (!s || s.id === "hook" || !s.words.length) return null;
+  const s = segs.find((x) => ms >= x.startMs && ms < x.endMs); if (!s || s.card.type === "headline" || !s.words.length) return null;
   const chunks: Word[][] = []; for (let i = 0; i < s.words.length; i += per) chunks.push(s.words.slice(i, i + per));
   for (let c = 0; c < chunks.length; c++) {
     const st = chunks[c][0].startMs - 60; const en = c + 1 < chunks.length ? chunks[c + 1][0].startMs - 60 : Math.min(s.endMs - 40, chunks[c][chunks[c].length - 1].endMs + 450);
