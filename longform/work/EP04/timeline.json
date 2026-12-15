@@ -1,0 +1,8931 @@
+{
+ "langs": {
+  "en": {
+   "segs": [
+    {
+     "sid": 1,
+     "id": "hook1",
+     "chapter": 0,
+     "scene": "char",
+     "clip": "ZO1",
+     "camera": "punch_in",
+     "card": {
+      "type": "headline",
+      "ar": "",
+      "en": "$38T · 230% · 53.5%"
+     },
+     "startMs": 120.0,
+     "endMs": 15630.0,
+     "words": [
+      {
+       "text": "The",
+       "startMs": 150.0,
+       "endMs": 342.4
+      },
+      {
+       "text": "United",
+       "startMs": 342.4,
+       "endMs": 679.1
+      },
+      {
+       "text": "States",
+       "startMs": 679.1,
+       "endMs": 1015.7
+      },
+      {
+       "text": "owes",
+       "startMs": 1015.7,
+       "endMs": 1256.2
+      },
+      {
+       "text": "thirty-eight",
+       "startMs": 1256.2,
+       "endMs": 1881.5
+      },
+      {
+       "text": "trillion",
+       "startMs": 1881.5,
+       "endMs": 2314.4
+      },
+      {
+       "text": "dollars.",
+       "startMs": 2314.4,
+       "endMs": 2747.2
+      },
+      {
+       "text": "Japan",
+       "startMs": 2747.2,
+       "endMs": 3035.8
+      },
+      {
+       "text": "owes",
+       "startMs": 3035.8,
+       "endMs": 3276.3
+      },
+      {
+       "text": "more",
+       "startMs": 3276.3,
+       "endMs": 3516.8
+      },
+      {
+       "text": "than",
+       "startMs": 3516.8,
+       "endMs": 3757.3
+      },
+      {
+       "text": "twice",
+       "startMs": 3757.3,
+       "endMs": 4045.8
+      },
+      {
+       "text": "everything",
+       "startMs": 4045.8,
+       "endMs": 4574.9
+      },
+      {
+       "text": "it",
+       "startMs": 4574.9,
+       "endMs": 4719.2
+      },
+      {
+       "text": "makes",
+       "startMs": 4719.2,
+       "endMs": 5007.8
+      },
+      {
+       "text": "in",
+       "startMs": 5007.8,
+       "endMs": 5152.1
+      },
+      {
+       "text": "a",
+       "startMs": 5152.1,
+       "endMs": 5248.3
+      },
+      {
+       "text": "year.",
+       "startMs": 5248.3,
+       "endMs": 5536.8
+      },
+      {
+       "text": "And",
+       "startMs": 5536.8,
+       "endMs": 5729.2
+      },
+      {
+       "text": "yet",
+       "startMs": 5729.2,
+       "endMs": 5921.6
+      },
+      {
+       "text": "neither",
+       "startMs": 5921.6,
+       "endMs": 6306.4
+      },
+      {
+       "text": "one",
+       "startMs": 6306.4,
+       "endMs": 6498.8
+      },
+      {
+       "text": "has",
+       "startMs": 6498.8,
+       "endMs": 6691.2
+      },
+      {
+       "text": "gone",
+       "startMs": 6691.2,
+       "endMs": 6931.6
+      },
+      {
+       "text": "bankrupt.",
+       "startMs": 6931.6,
+       "endMs": 7412.6
+      },
+      {
+       "text": "Meanwhile",
+       "startMs": 7412.6,
+       "endMs": 8113.6
+      },
+      {
+       "text": "Greece",
+       "startMs": 8113.6,
+       "endMs": 8450.3
+      },
+      {
+       "text": "—",
+       "startMs": 8450.3,
+       "endMs": 8546.5
+      },
+      {
+       "text": "a",
+       "startMs": 8546.5,
+       "endMs": 8642.6
+      },
+      {
+       "text": "country",
+       "startMs": 8642.6,
+       "endMs": 9027.4
+      },
+      {
+       "text": "the",
+       "startMs": 9027.4,
+       "endMs": 9219.8
+      },
+      {
+       "text": "size",
+       "startMs": 9219.8,
+       "endMs": 9460.3
+      },
+      {
+       "text": "of",
+       "startMs": 9460.3,
+       "endMs": 9604.6
+      },
+      {
+       "text": "a",
+       "startMs": 9604.6,
+       "endMs": 9700.8
+      },
+      {
+       "text": "rounding",
+       "startMs": 9700.8,
+       "endMs": 10133.6
+      },
+      {
+       "text": "error",
+       "startMs": 10133.6,
+       "endMs": 10422.2
+      },
+      {
+       "text": "in",
+       "startMs": 10422.2,
+       "endMs": 10566.5
+      },
+      {
+       "text": "those",
+       "startMs": 10566.5,
+       "endMs": 10855.1
+      },
+      {
+       "text": "numbers",
+       "startMs": 10855.1,
+       "endMs": 11239.9
+      },
+      {
+       "text": "—",
+       "startMs": 11239.9,
+       "endMs": 11336.1
+      },
+      {
+       "text": "lost",
+       "startMs": 11336.1,
+       "endMs": 11576.5
+      },
+      {
+       "text": "half",
+       "startMs": 11576.5,
+       "endMs": 11817.0
+      },
+      {
+       "text": "its",
+       "startMs": 11817.0,
+       "endMs": 12009.4
+      },
+      {
+       "text": "debt",
+       "startMs": 12009.4,
+       "endMs": 12249.9
+      },
+      {
+       "text": "in",
+       "startMs": 12249.9,
+       "endMs": 12394.2
+      },
+      {
+       "text": "a",
+       "startMs": 12394.2,
+       "endMs": 12490.4
+      },
+      {
+       "text": "single",
+       "startMs": 12490.4,
+       "endMs": 12827.1
+      },
+      {
+       "text": "weekend.",
+       "startMs": 12827.1,
+       "endMs": 13259.9
+      },
+      {
+       "text": "The",
+       "startMs": 13259.9,
+       "endMs": 13452.3
+      },
+      {
+       "text": "size",
+       "startMs": 13452.3,
+       "endMs": 13692.8
+      },
+      {
+       "text": "of",
+       "startMs": 13692.8,
+       "endMs": 13837.1
+      },
+      {
+       "text": "the",
+       "startMs": 13837.1,
+       "endMs": 14029.5
+      },
+      {
+       "text": "debt",
+       "startMs": 14029.5,
+       "endMs": 14270.0
+      },
+      {
+       "text": "was",
+       "startMs": 14270.0,
+       "endMs": 14462.4
+      },
+      {
+       "text": "never",
+       "startMs": 14462.4,
+       "endMs": 14750.9
+      },
+      {
+       "text": "the",
+       "startMs": 14750.9,
+       "endMs": 14943.3
+      },
+      {
+       "text": "point.",
+       "startMs": 14943.3,
+       "endMs": 15280.0
+      }
+     ]
+    },
+    {
+     "sid": 2,
+     "id": "hook2",
+     "chapter": 0,
+     "scene": "char",
+     "clip": "ZI5",
+     "camera": "slow_push_hero",
+     "card": {
+      "type": "headline",
+      "ar": "",
+      "en": "WHY NATIONS DON'T GO BANKRUPT"
+     },
+     "startMs": 15630.0,
+     "endMs": 20900.0,
+     "words": [
+      {
+       "text": "This",
+       "startMs": 15660.0,
+       "endMs": 15857.2
+      },
+      {
+       "text": "is",
+       "startMs": 15857.2,
+       "endMs": 15975.5
+      },
+      {
+       "text": "the",
+       "startMs": 15975.5,
+       "endMs": 16133.2
+      },
+      {
+       "text": "story",
+       "startMs": 16133.2,
+       "endMs": 16369.8
+      },
+      {
+       "text": "of",
+       "startMs": 16369.8,
+       "endMs": 16488.1
+      },
+      {
+       "text": "sovereign",
+       "startMs": 16488.1,
+       "endMs": 16882.5
+      },
+      {
+       "text": "debt",
+       "startMs": 16882.5,
+       "endMs": 17079.7
+      },
+      {
+       "text": "—",
+       "startMs": 17079.7,
+       "endMs": 17158.5
+      },
+      {
+       "text": "why",
+       "startMs": 17158.5,
+       "endMs": 17316.3
+      },
+      {
+       "text": "nations",
+       "startMs": 17316.3,
+       "endMs": 17631.8
+      },
+      {
+       "text": "don't",
+       "startMs": 17631.8,
+       "endMs": 17868.4
+      },
+      {
+       "text": "go",
+       "startMs": 17868.4,
+       "endMs": 17986.7
+      },
+      {
+       "text": "bankrupt",
+       "startMs": 17986.7,
+       "endMs": 18341.6
+      },
+      {
+       "text": "like",
+       "startMs": 18341.6,
+       "endMs": 18538.8
+      },
+      {
+       "text": "people,",
+       "startMs": 18538.8,
+       "endMs": 18854.3
+      },
+      {
+       "text": "and",
+       "startMs": 18854.3,
+       "endMs": 19012.0
+      },
+      {
+       "text": "the",
+       "startMs": 19012.0,
+       "endMs": 19169.8
+      },
+      {
+       "text": "three",
+       "startMs": 19169.8,
+       "endMs": 19406.4
+      },
+      {
+       "text": "ways",
+       "startMs": 19406.4,
+       "endMs": 19603.5
+      },
+      {
+       "text": "they",
+       "startMs": 19603.5,
+       "endMs": 19800.7
+      },
+      {
+       "text": "actually",
+       "startMs": 19800.7,
+       "endMs": 20155.6
+      },
+      {
+       "text": "do",
+       "startMs": 20155.6,
+       "endMs": 20274.0
+      },
+      {
+       "text": "break.",
+       "startMs": 20274.0,
+       "endMs": 20550.0
+      }
+     ]
+    },
+    {
+     "sid": 3,
+     "id": "intro",
+     "chapter": 0,
+     "scene": "full",
+     "clip": "ZO4",
+     "camera": "drift_left",
+     "card": {
+      "type": "agenda",
+      "title_ar": "",
+      "title_en": "Episode map",
+      "items": [
+       "|State debt ≠ household debt",
+       "|Who holds the debt?",
+       "|Debt-to-GDP",
+       "|r vs g",
+       "|The currency trap",
+       "|When nations stop paying",
+       "|Printing: fix or trap?"
+      ]
+     },
+     "startMs": 20900.0,
+     "endMs": 61250.0,
+     "words": [
+      {
+       "text": "Welcome,",
+       "startMs": 20930.0,
+       "endMs": 21653.6
+      },
+      {
+       "text": "I'm",
+       "startMs": 21653.6,
+       "endMs": 21975.3
+      },
+      {
+       "text": "Captain",
+       "startMs": 21975.3,
+       "endMs": 22618.5
+      },
+      {
+       "text": "Gentleman.",
+       "startMs": 22618.5,
+       "endMs": 23503.0
+      },
+      {
+       "text": "Last",
+       "startMs": 23503.0,
+       "endMs": 23905.0
+      },
+      {
+       "text": "episode",
+       "startMs": 23905.0,
+       "endMs": 24548.2
+      },
+      {
+       "text": "we",
+       "startMs": 24548.2,
+       "endMs": 24789.4
+      },
+      {
+       "text": "saw",
+       "startMs": 24789.4,
+       "endMs": 25111.1
+      },
+      {
+       "text": "how",
+       "startMs": 25111.1,
+       "endMs": 25432.7
+      },
+      {
+       "text": "one",
+       "startMs": 25432.7,
+       "endMs": 25754.3
+      },
+      {
+       "text": "central-bank",
+       "startMs": 25754.3,
+       "endMs": 26799.6
+      },
+      {
+       "text": "decision",
+       "startMs": 26799.6,
+       "endMs": 27523.2
+      },
+      {
+       "text": "wiped",
+       "startMs": 27523.2,
+       "endMs": 28005.7
+      },
+      {
+       "text": "out",
+       "startMs": 28005.7,
+       "endMs": 28327.3
+      },
+      {
+       "text": "eight",
+       "startMs": 28327.3,
+       "endMs": 28809.7
+      },
+      {
+       "text": "hundred",
+       "startMs": 28809.7,
+       "endMs": 29452.9
+      },
+      {
+       "text": "and",
+       "startMs": 29452.9,
+       "endMs": 29774.6
+      },
+      {
+       "text": "thirty",
+       "startMs": 29774.6,
+       "endMs": 30337.4
+      },
+      {
+       "text": "million",
+       "startMs": 30337.4,
+       "endMs": 30980.6
+      },
+      {
+       "text": "dollars",
+       "startMs": 30980.6,
+       "endMs": 31623.9
+      },
+      {
+       "text": "in",
+       "startMs": 31623.9,
+       "endMs": 31865.1
+      },
+      {
+       "text": "minutes.",
+       "startMs": 31865.1,
+       "endMs": 32588.7
+      },
+      {
+       "text": "Today",
+       "startMs": 32588.7,
+       "endMs": 33071.2
+      },
+      {
+       "text": "we",
+       "startMs": 33071.2,
+       "endMs": 33532.4
+      },
+      {
+       "text": "go",
+       "startMs": 33532.4,
+       "endMs": 33773.6
+      },
+      {
+       "text": "bigger:",
+       "startMs": 33773.6,
+       "endMs": 34416.8
+      },
+      {
+       "text": "the",
+       "startMs": 34416.8,
+       "endMs": 34738.5
+      },
+      {
+       "text": "debt",
+       "startMs": 34738.5,
+       "endMs": 35140.5
+      },
+      {
+       "text": "of",
+       "startMs": 35140.5,
+       "endMs": 35381.7
+      },
+      {
+       "text": "entire",
+       "startMs": 35381.7,
+       "endMs": 35944.5
+      },
+      {
+       "text": "nations.",
+       "startMs": 35944.5,
+       "endMs": 36888.2
+      },
+      {
+       "text": "Seven",
+       "startMs": 36888.2,
+       "endMs": 37370.6
+      },
+      {
+       "text": "chapters:",
+       "startMs": 37370.6,
+       "endMs": 38174.7
+      },
+      {
+       "text": "why",
+       "startMs": 38174.7,
+       "endMs": 38496.3
+      },
+      {
+       "text": "a",
+       "startMs": 38496.3,
+       "endMs": 38657.1
+      },
+      {
+       "text": "state's",
+       "startMs": 38657.1,
+       "endMs": 39300.3
+      },
+      {
+       "text": "debt",
+       "startMs": 39300.3,
+       "endMs": 39702.4
+      },
+      {
+       "text": "is",
+       "startMs": 39702.4,
+       "endMs": 39943.6
+      },
+      {
+       "text": "not",
+       "startMs": 39943.6,
+       "endMs": 40265.2
+      },
+      {
+       "text": "your",
+       "startMs": 40265.2,
+       "endMs": 40667.2
+      },
+      {
+       "text": "debt,",
+       "startMs": 40667.2,
+       "endMs": 41149.7
+      },
+      {
+       "text": "who",
+       "startMs": 41149.7,
+       "endMs": 41471.3
+      },
+      {
+       "text": "really",
+       "startMs": 41471.3,
+       "endMs": 42034.1
+      },
+      {
+       "text": "holds",
+       "startMs": 42034.1,
+       "endMs": 42936.5
+      },
+      {
+       "text": "it,",
+       "startMs": 42936.5,
+       "endMs": 43258.2
+      },
+      {
+       "text": "the",
+       "startMs": 43258.2,
+       "endMs": 43579.8
+      },
+      {
+       "text": "one",
+       "startMs": 43579.8,
+       "endMs": 43901.4
+      },
+      {
+       "text": "ratio",
+       "startMs": 43901.4,
+       "endMs": 44383.8
+      },
+      {
+       "text": "that",
+       "startMs": 44383.8,
+       "endMs": 44785.9
+      },
+      {
+       "text": "matters,",
+       "startMs": 44785.9,
+       "endMs": 45509.5
+      },
+      {
+       "text": "the",
+       "startMs": 45509.5,
+       "endMs": 46431.1
+      },
+      {
+       "text": "equation",
+       "startMs": 46431.1,
+       "endMs": 47654.8
+      },
+      {
+       "text": "that",
+       "startMs": 47654.8,
+       "endMs": 48356.8
+      },
+      {
+       "text": "decides",
+       "startMs": 48356.8,
+       "endMs": 49000.0
+      },
+      {
+       "text": "everything,",
+       "startMs": 49000.0,
+       "endMs": 49964.9
+      },
+      {
+       "text": "the",
+       "startMs": 49964.9,
+       "endMs": 50286.5
+      },
+      {
+       "text": "currency",
+       "startMs": 50286.5,
+       "endMs": 51010.2
+      },
+      {
+       "text": "trap,",
+       "startMs": 51010.2,
+       "endMs": 51492.6
+      },
+      {
+       "text": "the",
+       "startMs": 51492.6,
+       "endMs": 51814.2
+      },
+      {
+       "text": "defaults",
+       "startMs": 51814.2,
+       "endMs": 52537.9
+      },
+      {
+       "text": "of",
+       "startMs": 52537.9,
+       "endMs": 52779.1
+      },
+      {
+       "text": "history,",
+       "startMs": 52779.1,
+       "endMs": 53502.7
+      },
+      {
+       "text": "and",
+       "startMs": 53502.7,
+       "endMs": 53824.3
+      },
+      {
+       "text": "printing",
+       "startMs": 53824.3,
+       "endMs": 54548.0
+      },
+      {
+       "text": "—",
+       "startMs": 54548.0,
+       "endMs": 54708.8
+      },
+      {
+       "text": "fix",
+       "startMs": 54708.8,
+       "endMs": 55030.4
+      },
+      {
+       "text": "or",
+       "startMs": 55030.4,
+       "endMs": 55271.6
+      },
+      {
+       "text": "trap?",
+       "startMs": 55271.6,
+       "endMs": 55754.1
+      },
+      {
+       "text": "This",
+       "startMs": 55754.1,
+       "endMs": 56156.1
+      },
+      {
+       "text": "is",
+       "startMs": 56156.1,
+       "endMs": 56397.3
+      },
+      {
+       "text": "educational",
+       "startMs": 56397.3,
+       "endMs": 57362.2
+      },
+      {
+       "text": "content,",
+       "startMs": 57362.2,
+       "endMs": 58085.8
+      },
+      {
+       "text": "not",
+       "startMs": 58085.8,
+       "endMs": 58407.4
+      },
+      {
+       "text": "financial",
+       "startMs": 58407.4,
+       "endMs": 59211.5
+      },
+      {
+       "text": "advice.",
+       "startMs": 59211.5,
+       "endMs": 59854.7
+      },
+      {
+       "text": "Let's",
+       "startMs": 59854.7,
+       "endMs": 60337.2
+      },
+      {
+       "text": "begin.",
+       "startMs": 60337.2,
+       "endMs": 60900.0
+      }
+     ]
+    },
+    {
+     "sid": 4,
+     "id": "c1a",
+     "chapter": 1,
+     "scene": "char",
+     "clip": "ZI5",
+     "camera": "punch_in",
+     "card": {
+      "type": "chapter",
+      "n": 1,
+      "ar": "",
+      "en": "State debt ≠ household debt"
+     },
+     "startMs": 61250.0,
+     "endMs": 66650.0,
+     "words": [
+      {
+       "text": "Chapter",
+       "startMs": 61280.0,
+       "endMs": 61646.3
+      },
+      {
+       "text": "one:",
+       "startMs": 61646.3,
+       "endMs": 62155.3
+      },
+      {
+       "text": "a",
+       "startMs": 62155.3,
+       "endMs": 62246.8
+      },
+      {
+       "text": "country's",
+       "startMs": 62246.8,
+       "endMs": 62704.7
+      },
+      {
+       "text": "debt",
+       "startMs": 62704.7,
+       "endMs": 62933.7
+      },
+      {
+       "text": "is",
+       "startMs": 62933.7,
+       "endMs": 63071.1
+      },
+      {
+       "text": "not",
+       "startMs": 63071.1,
+       "endMs": 63254.2
+      },
+      {
+       "text": "your",
+       "startMs": 63254.2,
+       "endMs": 63483.2
+      },
+      {
+       "text": "debt",
+       "startMs": 63483.2,
+       "endMs": 63712.1
+      },
+      {
+       "text": "—",
+       "startMs": 63712.1,
+       "endMs": 64193.7
+      },
+      {
+       "text": "the",
+       "startMs": 64193.7,
+       "endMs": 64376.8
+      },
+      {
+       "text": "household",
+       "startMs": 64376.8,
+       "endMs": 64834.7
+      },
+      {
+       "text": "analogy",
+       "startMs": 64834.7,
+       "endMs": 65201.1
+      },
+      {
+       "text": "is",
+       "startMs": 65201.1,
+       "endMs": 65338.4
+      },
+      {
+       "text": "wrong",
+       "startMs": 65338.4,
+       "endMs": 65613.2
+      },
+      {
+       "text": "in",
+       "startMs": 65613.2,
+       "endMs": 65750.5
+      },
+      {
+       "text": "three",
+       "startMs": 65750.5,
+       "endMs": 66025.3
+      },
+      {
+       "text": "ways.",
+       "startMs": 66025.3,
+       "endMs": 66300.0
+      }
+     ]
+    },
+    {
+     "sid": 5,
+     "id": "c1b",
+     "chapter": 1,
+     "scene": "char",
+     "clip": "ZO5",
+     "camera": "slow_push_hero",
+     "card": {
+      "type": "term",
+      "ar": "",
+      "en": "NO DEATH · NO FINAL BILL",
+      "sub_ar": "",
+      "sub_en": "A state never has to die — and never has to repay everything."
+     },
+     "startMs": 66650.0,
+     "endMs": 73320.0,
+     "words": [
+      {
+       "text": "First:",
+       "startMs": 66690.0,
+       "endMs": 66999.2
+      },
+      {
+       "text": "you",
+       "startMs": 66999.2,
+       "endMs": 67175.8
+      },
+      {
+       "text": "have",
+       "startMs": 67175.8,
+       "endMs": 67396.7
+      },
+      {
+       "text": "one",
+       "startMs": 67396.7,
+       "endMs": 67573.3
+      },
+      {
+       "text": "working",
+       "startMs": 67573.3,
+       "endMs": 67926.7
+      },
+      {
+       "text": "life,",
+       "startMs": 67926.7,
+       "endMs": 68441.7
+      },
+      {
+       "text": "and",
+       "startMs": 68441.7,
+       "endMs": 68618.3
+      },
+      {
+       "text": "the",
+       "startMs": 68618.3,
+       "endMs": 68795.0
+      },
+      {
+       "text": "bill",
+       "startMs": 68795.0,
+       "endMs": 69015.8
+      },
+      {
+       "text": "comes",
+       "startMs": 69015.8,
+       "endMs": 69600.8
+      },
+      {
+       "text": "due.",
+       "startMs": 69600.8,
+       "endMs": 69821.7
+      },
+      {
+       "text": "A",
+       "startMs": 69821.7,
+       "endMs": 69910.0
+      },
+      {
+       "text": "state",
+       "startMs": 69910.0,
+       "endMs": 70175.0
+      },
+      {
+       "text": "never",
+       "startMs": 70175.0,
+       "endMs": 70440.0
+      },
+      {
+       "text": "has",
+       "startMs": 70440.0,
+       "endMs": 70616.7
+      },
+      {
+       "text": "to",
+       "startMs": 70616.7,
+       "endMs": 70749.2
+      },
+      {
+       "text": "die",
+       "startMs": 70749.2,
+       "endMs": 70925.8
+      },
+      {
+       "text": "—",
+       "startMs": 70925.8,
+       "endMs": 71014.2
+      },
+      {
+       "text": "and",
+       "startMs": 71014.2,
+       "endMs": 71190.8
+      },
+      {
+       "text": "never",
+       "startMs": 71190.8,
+       "endMs": 71455.8
+      },
+      {
+       "text": "has",
+       "startMs": 71455.8,
+       "endMs": 71632.5
+      },
+      {
+       "text": "to",
+       "startMs": 71632.5,
+       "endMs": 71765.0
+      },
+      {
+       "text": "repay",
+       "startMs": 71765.0,
+       "endMs": 72440.0
+      },
+      {
+       "text": "everything.",
+       "startMs": 72440.0,
+       "endMs": 72970.0
+      }
+     ]
+    },
+    {
+     "sid": 6,
+     "id": "c1c",
+     "chapter": 1,
+     "scene": "char",
+     "clip": "ZO2",
+     "camera": "push_in_tight",
+     "card": {
+      "type": "term",
+      "ar": "",
+      "en": "THE TAX BASE IS THE COLLATERAL",
+      "sub_ar": "",
+      "sub_en": "A state can tax the economy it borrows against — your income is the collateral."
+     },
+     "startMs": 73320.0,
+     "endMs": 78010.0,
+     "words": [
+      {
+       "text": "Second:",
+       "startMs": 73350.0,
+       "endMs": 73741.8
+      },
+      {
+       "text": "a",
+       "startMs": 73741.8,
+       "endMs": 73839.8
+      },
+      {
+       "text": "state",
+       "startMs": 73839.8,
+       "endMs": 74133.6
+      },
+      {
+       "text": "can",
+       "startMs": 74133.6,
+       "endMs": 74329.5
+      },
+      {
+       "text": "tax",
+       "startMs": 74329.5,
+       "endMs": 74525.5
+      },
+      {
+       "text": "the",
+       "startMs": 74525.5,
+       "endMs": 74721.4
+      },
+      {
+       "text": "economy",
+       "startMs": 74721.4,
+       "endMs": 75113.2
+      },
+      {
+       "text": "it",
+       "startMs": 75113.2,
+       "endMs": 75260.1
+      },
+      {
+       "text": "borrows",
+       "startMs": 75260.1,
+       "endMs": 75651.9
+      },
+      {
+       "text": "against",
+       "startMs": 75651.9,
+       "endMs": 76043.7
+      },
+      {
+       "text": "—",
+       "startMs": 76043.7,
+       "endMs": 76141.7
+      },
+      {
+       "text": "your",
+       "startMs": 76141.7,
+       "endMs": 76386.6
+      },
+      {
+       "text": "income",
+       "startMs": 76386.6,
+       "endMs": 76729.4
+      },
+      {
+       "text": "is",
+       "startMs": 76729.4,
+       "endMs": 76876.4
+      },
+      {
+       "text": "the",
+       "startMs": 76876.4,
+       "endMs": 77072.3
+      },
+      {
+       "text": "collateral.",
+       "startMs": 77072.3,
+       "endMs": 77660.0
+      }
+     ]
+    },
+    {
+     "sid": 7,
+     "id": "c1d",
+     "chapter": 1,
+     "scene": "char",
+     "clip": "ZO1",
+     "camera": "pull_back_reveal",
+     "card": {
+      "type": "term",
+      "ar": "",
+      "en": "ROLL OVER · NEW BONDS PAY OLD BONDS",
+      "sub_ar": "",
+      "sub_en": "New bonds pay off old bonds, as long as buyers keep showing up."
+     },
+     "startMs": 78010.0,
+     "endMs": 83140.0,
+     "words": [
+      {
+       "text": "Third:",
+       "startMs": 78040.0,
+       "endMs": 78350.7
+      },
+      {
+       "text": "it",
+       "startMs": 78350.7,
+       "endMs": 78483.9
+      },
+      {
+       "text": "can",
+       "startMs": 78483.9,
+       "endMs": 78661.5
+      },
+      {
+       "text": "roll",
+       "startMs": 78661.5,
+       "endMs": 78883.5
+      },
+      {
+       "text": "the",
+       "startMs": 78883.5,
+       "endMs": 79061.0
+      },
+      {
+       "text": "debt",
+       "startMs": 79061.0,
+       "endMs": 79283.0
+      },
+      {
+       "text": "over",
+       "startMs": 79283.0,
+       "endMs": 79505.0
+      },
+      {
+       "text": "forever",
+       "startMs": 79505.0,
+       "endMs": 79860.1
+      },
+      {
+       "text": "—",
+       "startMs": 79860.1,
+       "endMs": 79948.9
+      },
+      {
+       "text": "new",
+       "startMs": 79948.9,
+       "endMs": 80126.4
+      },
+      {
+       "text": "bonds",
+       "startMs": 80126.4,
+       "endMs": 80392.8
+      },
+      {
+       "text": "pay",
+       "startMs": 80392.8,
+       "endMs": 80570.4
+      },
+      {
+       "text": "off",
+       "startMs": 80570.4,
+       "endMs": 80747.9
+      },
+      {
+       "text": "old",
+       "startMs": 80747.9,
+       "endMs": 80925.5
+      },
+      {
+       "text": "bonds,",
+       "startMs": 80925.5,
+       "endMs": 81236.3
+      },
+      {
+       "text": "as",
+       "startMs": 81236.3,
+       "endMs": 81369.4
+      },
+      {
+       "text": "long",
+       "startMs": 81369.4,
+       "endMs": 81591.4
+      },
+      {
+       "text": "as",
+       "startMs": 81591.4,
+       "endMs": 81724.6
+      },
+      {
+       "text": "buyers",
+       "startMs": 81724.6,
+       "endMs": 82035.3
+      },
+      {
+       "text": "keep",
+       "startMs": 82035.3,
+       "endMs": 82257.3
+      },
+      {
+       "text": "showing",
+       "startMs": 82257.3,
+       "endMs": 82612.4
+      },
+      {
+       "text": "up.",
+       "startMs": 82612.4,
+       "endMs": 82790.0
+      }
+     ]
+    },
+    {
+     "sid": 8,
+     "id": "c1e",
+     "chapter": 1,
+     "scene": "char",
+     "clip": "ZO4",
+     "camera": "slow_push_hero",
+     "card": {
+      "type": "term",
+      "ar": "",
+      "en": "THE QUESTION IS THE INTEREST",
+      "sub_ar": "",
+      "sub_en": "Can the interest be paid out of what the economy earns?"
+     },
+     "startMs": 83140.0,
+     "endMs": 88700.0,
+     "words": [
+      {
+       "text": "So",
+       "startMs": 83220.0,
+       "endMs": 83358.6
+      },
+      {
+       "text": "the",
+       "startMs": 83358.6,
+       "endMs": 83543.5
+      },
+      {
+       "text": "real",
+       "startMs": 83543.5,
+       "endMs": 83774.6
+      },
+      {
+       "text": "question",
+       "startMs": 83774.6,
+       "endMs": 84190.5
+      },
+      {
+       "text": "is",
+       "startMs": 84190.5,
+       "endMs": 84329.2
+      },
+      {
+       "text": "never",
+       "startMs": 84329.2,
+       "endMs": 84606.5
+      },
+      {
+       "text": "how",
+       "startMs": 84606.5,
+       "endMs": 84791.4
+      },
+      {
+       "text": "much",
+       "startMs": 84791.4,
+       "endMs": 85022.4
+      },
+      {
+       "text": "is",
+       "startMs": 85022.4,
+       "endMs": 85161.1
+      },
+      {
+       "text": "owed.",
+       "startMs": 85161.1,
+       "endMs": 85438.4
+      },
+      {
+       "text": "It",
+       "startMs": 85438.4,
+       "endMs": 85577.0
+      },
+      {
+       "text": "is:",
+       "startMs": 85577.0,
+       "endMs": 85761.9
+      },
+      {
+       "text": "can",
+       "startMs": 85761.9,
+       "endMs": 85946.8
+      },
+      {
+       "text": "the",
+       "startMs": 85946.8,
+       "endMs": 86131.6
+      },
+      {
+       "text": "interest",
+       "startMs": 86131.6,
+       "endMs": 86547.6
+      },
+      {
+       "text": "be",
+       "startMs": 86547.6,
+       "endMs": 86686.2
+      },
+      {
+       "text": "paid",
+       "startMs": 86686.2,
+       "endMs": 86917.3
+      },
+      {
+       "text": "out",
+       "startMs": 86917.3,
+       "endMs": 87102.2
+      },
+      {
+       "text": "of",
+       "startMs": 87102.2,
+       "endMs": 87240.8
+      },
+      {
+       "text": "what",
+       "startMs": 87240.8,
+       "endMs": 87471.9
+      },
+      {
+       "text": "the",
+       "startMs": 87471.9,
+       "endMs": 87656.8
+      },
+      {
+       "text": "economy",
+       "startMs": 87656.8,
+       "endMs": 88026.5
+      },
+      {
+       "text": "earns?",
+       "startMs": 88026.5,
+       "endMs": 88350.0
+      }
+     ]
+    },
+    {
+     "sid": 9,
+     "id": "c1f",
+     "chapter": 1,
+     "scene": "full",
+     "clip": "ZI2",
+     "camera": "push_in",
+     "card": {
+      "type": "formula",
+      "title_ar": "",
+      "title_en": "Net interest: a trillion a year",
+      "formula": "NET INTEREST ~$1T",
+      "ar": "",
+      "en": "FY2025 (CBO) — a trillion a year, just to stand still. A first in American history."
+     },
+     "startMs": 88700.0,
+     "endMs": 98130.0,
+     "words": [
+      {
+       "text": "Look",
+       "startMs": 88730.0,
+       "endMs": 88953.9
+      },
+      {
+       "text": "at",
+       "startMs": 88953.9,
+       "endMs": 89088.3
+      },
+      {
+       "text": "America.",
+       "startMs": 89088.3,
+       "endMs": 89931.3
+      },
+      {
+       "text": "In",
+       "startMs": 89931.3,
+       "endMs": 90065.7
+      },
+      {
+       "text": "the",
+       "startMs": 90065.7,
+       "endMs": 90244.8
+      },
+      {
+       "text": "year",
+       "startMs": 90244.8,
+       "endMs": 90468.8
+      },
+      {
+       "text": "to",
+       "startMs": 90468.8,
+       "endMs": 90603.1
+      },
+      {
+       "text": "September",
+       "startMs": 90603.1,
+       "endMs": 91051.0
+      },
+      {
+       "text": "2025,",
+       "startMs": 91051.0,
+       "endMs": 91319.7
+      },
+      {
+       "text": "the",
+       "startMs": 91319.7,
+       "endMs": 91498.8
+      },
+      {
+       "text": "government",
+       "startMs": 91498.8,
+       "endMs": 91991.5
+      },
+      {
+       "text": "paid",
+       "startMs": 91991.5,
+       "endMs": 92215.4
+      },
+      {
+       "text": "about",
+       "startMs": 92215.4,
+       "endMs": 92484.1
+      },
+      {
+       "text": "a",
+       "startMs": 92484.1,
+       "endMs": 92573.7
+      },
+      {
+       "text": "trillion",
+       "startMs": 92573.7,
+       "endMs": 92976.7
+      },
+      {
+       "text": "dollars",
+       "startMs": 92976.7,
+       "endMs": 93335.0
+      },
+      {
+       "text": "in",
+       "startMs": 93335.0,
+       "endMs": 93469.4
+      },
+      {
+       "text": "net",
+       "startMs": 93469.4,
+       "endMs": 93648.5
+      },
+      {
+       "text": "interest",
+       "startMs": 93648.5,
+       "endMs": 94331.6
+      },
+      {
+       "text": "alone.",
+       "startMs": 94331.6,
+       "endMs": 94645.1
+      },
+      {
+       "text": "A",
+       "startMs": 94645.1,
+       "endMs": 94734.6
+      },
+      {
+       "text": "trillion",
+       "startMs": 94734.6,
+       "endMs": 95137.7
+      },
+      {
+       "text": "a",
+       "startMs": 95137.7,
+       "endMs": 95227.3
+      },
+      {
+       "text": "year,",
+       "startMs": 95227.3,
+       "endMs": 95496.0
+      },
+      {
+       "text": "just",
+       "startMs": 95496.0,
+       "endMs": 95719.9
+      },
+      {
+       "text": "to",
+       "startMs": 95719.9,
+       "endMs": 95854.2
+      },
+      {
+       "text": "stand",
+       "startMs": 95854.2,
+       "endMs": 96123.0
+      },
+      {
+       "text": "still",
+       "startMs": 96123.0,
+       "endMs": 96391.7
+      },
+      {
+       "text": "—",
+       "startMs": 96391.7,
+       "endMs": 96481.2
+      },
+      {
+       "text": "a",
+       "startMs": 96481.2,
+       "endMs": 96570.8
+      },
+      {
+       "text": "first",
+       "startMs": 96570.8,
+       "endMs": 96839.5
+      },
+      {
+       "text": "in",
+       "startMs": 96839.5,
+       "endMs": 96973.9
+      },
+      {
+       "text": "American",
+       "startMs": 96973.9,
+       "endMs": 97376.9
+      },
+      {
+       "text": "history.",
+       "startMs": 97376.9,
+       "endMs": 97780.0
+      }
+     ]
+    },
+    {
+     "sid": 10,
+     "id": "c1g",
+     "chapter": 1,
+     "scene": "char",
+     "clip": "ZI3",
+     "camera": "drift_right",
+     "card": {
+      "type": "takeaway",
+      "ar": "",
+      "en": "THE QUESTION IS THE INTEREST, NOT THE TOTAL"
+     },
+     "startMs": 98130.0,
+     "endMs": 102690.0,
+     "words": [
+      {
+       "text": "And",
+       "startMs": 98160.0,
+       "endMs": 98348.9
+      },
+      {
+       "text": "yet",
+       "startMs": 98348.9,
+       "endMs": 98537.8
+      },
+      {
+       "text": "America",
+       "startMs": 98537.8,
+       "endMs": 98915.7
+      },
+      {
+       "text": "keeps",
+       "startMs": 98915.7,
+       "endMs": 99199.0
+      },
+      {
+       "text": "going",
+       "startMs": 99199.0,
+       "endMs": 99482.4
+      },
+      {
+       "text": "—",
+       "startMs": 99482.4,
+       "endMs": 99576.9
+      },
+      {
+       "text": "because",
+       "startMs": 99576.9,
+       "endMs": 100214.7
+      },
+      {
+       "text": "the",
+       "startMs": 100214.7,
+       "endMs": 100403.6
+      },
+      {
+       "text": "question",
+       "startMs": 100403.6,
+       "endMs": 100828.7
+      },
+      {
+       "text": "is",
+       "startMs": 100828.7,
+       "endMs": 100970.4
+      },
+      {
+       "text": "the",
+       "startMs": 100970.4,
+       "endMs": 101159.3
+      },
+      {
+       "text": "interest,",
+       "startMs": 101159.3,
+       "endMs": 101631.6
+      },
+      {
+       "text": "not",
+       "startMs": 101631.6,
+       "endMs": 101820.5
+      },
+      {
+       "text": "the",
+       "startMs": 101820.5,
+       "endMs": 102009.4
+      },
+      {
+       "text": "total.",
+       "startMs": 102009.4,
+       "endMs": 102340.0
+      }
+     ]
+    },
+    {
+     "sid": 11,
+     "id": "c2a",
+     "chapter": 2,
+     "scene": "char",
+     "clip": "ZI1",
+     "camera": "drift_left",
+     "card": {
+      "type": "chapter",
+      "n": 2,
+      "ar": "",
+      "en": "Who holds the debt?"
+     },
+     "startMs": 102690.0,
+     "endMs": 107760.0,
+     "words": [
+      {
+       "text": "Chapter",
+       "startMs": 102730.0,
+       "endMs": 103168.5
+      },
+      {
+       "text": "two:",
+       "startMs": 103168.5,
+       "endMs": 103442.6
+      },
+      {
+       "text": "who",
+       "startMs": 103442.6,
+       "endMs": 103661.9
+      },
+      {
+       "text": "holds",
+       "startMs": 103661.9,
+       "endMs": 103990.7
+      },
+      {
+       "text": "the",
+       "startMs": 103990.7,
+       "endMs": 104210.0
+      },
+      {
+       "text": "debt?",
+       "startMs": 104210.0,
+       "endMs": 104778.9
+      },
+      {
+       "text": "Who",
+       "startMs": 104778.9,
+       "endMs": 104998.1
+      },
+      {
+       "text": "you",
+       "startMs": 104998.1,
+       "endMs": 105217.4
+      },
+      {
+       "text": "owe",
+       "startMs": 105217.4,
+       "endMs": 105436.7
+      },
+      {
+       "text": "matters",
+       "startMs": 105436.7,
+       "endMs": 105875.2
+      },
+      {
+       "text": "more",
+       "startMs": 105875.2,
+       "endMs": 106149.3
+      },
+      {
+       "text": "than",
+       "startMs": 106149.3,
+       "endMs": 106423.3
+      },
+      {
+       "text": "how",
+       "startMs": 106423.3,
+       "endMs": 106642.6
+      },
+      {
+       "text": "much",
+       "startMs": 106642.6,
+       "endMs": 106916.7
+      },
+      {
+       "text": "you",
+       "startMs": 106916.7,
+       "endMs": 107135.9
+      },
+      {
+       "text": "owe.",
+       "startMs": 107135.9,
+       "endMs": 107410.0
+      }
+     ]
+    },
+    {
+     "sid": 12,
+     "id": "c2b",
+     "chapter": 2,
+     "scene": "char",
+     "clip": "ZO3",
+     "camera": "slow_push_hero",
+     "card": {
+      "type": "term",
+      "ar": "",
+      "en": "AMERICA MOSTLY OWES AMERICA",
+      "sub_ar": "",
+      "sub_en": "Who you owe matters more than how much you owe."
+     },
+     "startMs": 107760.0,
+     "endMs": 110350.0,
+     "words": [
+      {
+       "text": "The",
+       "startMs": 107850.0,
+       "endMs": 108050.0
+      },
+      {
+       "text": "surprise:",
+       "startMs": 108050.0,
+       "endMs": 108550.0
+      },
+      {
+       "text": "America",
+       "startMs": 108550.0,
+       "endMs": 108950.0
+      },
+      {
+       "text": "mostly",
+       "startMs": 108950.0,
+       "endMs": 109300.0
+      },
+      {
+       "text": "owes",
+       "startMs": 109300.0,
+       "endMs": 109550.0
+      },
+      {
+       "text": "America.",
+       "startMs": 109550.0,
+       "endMs": 110000.0
+      }
+     ]
+    },
+    {
+     "sid": 13,
+     "id": "c2c",
+     "chapter": 2,
+     "scene": "full",
+     "clip": "ZI4",
+     "camera": "push_in",
+     "card": {
+      "type": "formula",
+      "title_ar": "",
+      "title_en": "Who holds it: mostly America",
+      "formula": "$30.8T PUBLIC | $7.7T TO ITSELF",
+      "ar": "",
+      "en": "Of about $38.5T gross debt, $30.8T is held by the public — and $7.7T is owed to itself (trust funds)."
+     },
+     "startMs": 110350.0,
+     "endMs": 116960.0,
+     "words": [
+      {
+       "text": "Of",
+       "startMs": 110370.0,
+       "endMs": 110487.7
+      },
+      {
+       "text": "about",
+       "startMs": 110487.7,
+       "endMs": 110723.2
+      },
+      {
+       "text": "thirty-eight",
+       "startMs": 110723.2,
+       "endMs": 111233.4
+      },
+      {
+       "text": "and",
+       "startMs": 111233.4,
+       "endMs": 111390.4
+      },
+      {
+       "text": "a",
+       "startMs": 111390.4,
+       "endMs": 111468.9
+      },
+      {
+       "text": "half",
+       "startMs": 111468.9,
+       "endMs": 111665.1
+      },
+      {
+       "text": "trillion",
+       "startMs": 111665.1,
+       "endMs": 112018.3
+      },
+      {
+       "text": "of",
+       "startMs": 112018.3,
+       "endMs": 112136.0
+      },
+      {
+       "text": "gross",
+       "startMs": 112136.0,
+       "endMs": 112371.5
+      },
+      {
+       "text": "debt,",
+       "startMs": 112371.5,
+       "endMs": 112607.0
+      },
+      {
+       "text": "thirty",
+       "startMs": 112607.0,
+       "endMs": 112881.7
+      },
+      {
+       "text": "point",
+       "startMs": 112881.7,
+       "endMs": 113117.2
+      },
+      {
+       "text": "eight",
+       "startMs": 113117.2,
+       "endMs": 113352.6
+      },
+      {
+       "text": "trillion",
+       "startMs": 113352.6,
+       "endMs": 113705.8
+      },
+      {
+       "text": "is",
+       "startMs": 113705.8,
+       "endMs": 113823.6
+      },
+      {
+       "text": "held",
+       "startMs": 113823.6,
+       "endMs": 114019.8
+      },
+      {
+       "text": "by",
+       "startMs": 114019.8,
+       "endMs": 114137.5
+      },
+      {
+       "text": "the",
+       "startMs": 114137.5,
+       "endMs": 114294.5
+      },
+      {
+       "text": "public",
+       "startMs": 114294.5,
+       "endMs": 114569.2
+      },
+      {
+       "text": "—",
+       "startMs": 114569.2,
+       "endMs": 114647.7
+      },
+      {
+       "text": "and",
+       "startMs": 114647.7,
+       "endMs": 114804.7
+      },
+      {
+       "text": "seven",
+       "startMs": 114804.7,
+       "endMs": 115040.2
+      },
+      {
+       "text": "point",
+       "startMs": 115040.2,
+       "endMs": 115275.7
+      },
+      {
+       "text": "seven",
+       "startMs": 115275.7,
+       "endMs": 115511.1
+      },
+      {
+       "text": "trillion",
+       "startMs": 115511.1,
+       "endMs": 115864.3
+      },
+      {
+       "text": "is",
+       "startMs": 115864.3,
+       "endMs": 115982.1
+      },
+      {
+       "text": "owed",
+       "startMs": 115982.1,
+       "endMs": 116178.3
+      },
+      {
+       "text": "to",
+       "startMs": 116178.3,
+       "endMs": 116296.0
+      },
+      {
+       "text": "itself.",
+       "startMs": 116296.0,
+       "endMs": 116610.0
+      }
+     ]
+    },
+    {
+     "sid": 14,
+     "id": "c2d",
+     "chapter": 2,
+     "scene": "char",
+     "clip": "ZO5",
+     "camera": "drift_right",
+     "card": {
+      "type": "stat",
+      "big": "$9.2T",
+      "ar": "",
+      "en": "Foreigners hold about $9.2T — about 31% of the debt held by the public."
+     },
+     "startMs": 116960.0,
+     "endMs": 121480.0,
+     "words": [
+      {
+       "text": "Foreigners",
+       "startMs": 116990.0,
+       "endMs": 117399.6
+      },
+      {
+       "text": "hold",
+       "startMs": 117399.6,
+       "endMs": 117585.8
+      },
+      {
+       "text": "about",
+       "startMs": 117585.8,
+       "endMs": 117809.2
+      },
+      {
+       "text": "nine",
+       "startMs": 117809.2,
+       "endMs": 117995.4
+      },
+      {
+       "text": "point",
+       "startMs": 117995.4,
+       "endMs": 118218.9
+      },
+      {
+       "text": "two",
+       "startMs": 118218.9,
+       "endMs": 118367.8
+      },
+      {
+       "text": "trillion",
+       "startMs": 118367.8,
+       "endMs": 118703.0
+      },
+      {
+       "text": "—",
+       "startMs": 118703.0,
+       "endMs": 118777.4
+      },
+      {
+       "text": "about",
+       "startMs": 118777.4,
+       "endMs": 119230.9
+      },
+      {
+       "text": "thirty-one",
+       "startMs": 119230.9,
+       "endMs": 119640.5
+      },
+      {
+       "text": "percent",
+       "startMs": 119640.5,
+       "endMs": 119938.4
+      },
+      {
+       "text": "of",
+       "startMs": 119938.4,
+       "endMs": 120050.1
+      },
+      {
+       "text": "the",
+       "startMs": 120050.1,
+       "endMs": 120199.0
+      },
+      {
+       "text": "debt",
+       "startMs": 120199.0,
+       "endMs": 120385.2
+      },
+      {
+       "text": "held",
+       "startMs": 120385.2,
+       "endMs": 120571.4
+      },
+      {
+       "text": "by",
+       "startMs": 120571.4,
+       "endMs": 120683.1
+      },
+      {
+       "text": "the",
+       "startMs": 120683.1,
+       "endMs": 120832.1
+      },
+      {
+       "text": "public.",
+       "startMs": 120832.1,
+       "endMs": 121130.0
+      }
+     ]
+    },
+    {
+     "sid": 15,
+     "id": "c2e",
+     "chapter": 2,
+     "scene": "char",
+     "clip": "ZI5",
+     "camera": "drift_left",
+     "card": {
+      "type": "stat",
+      "big": "$1.19T",
+      "ar": "",
+      "en": "Japan $1.19T · UK $0.87T · China $0.68T · peak $1.31T (2011)."
+     },
+     "startMs": 121480.0,
+     "endMs": 133140.0,
+     "words": [
+      {
+       "text": "The",
+       "startMs": 121510.0,
+       "endMs": 121709.3
+      },
+      {
+       "text": "three",
+       "startMs": 121709.3,
+       "endMs": 122008.2
+      },
+      {
+       "text": "biggest",
+       "startMs": 122008.2,
+       "endMs": 122406.7
+      },
+      {
+       "text": "foreign",
+       "startMs": 122406.7,
+       "endMs": 122805.3
+      },
+      {
+       "text": "holders:",
+       "startMs": 122805.3,
+       "endMs": 123253.6
+      },
+      {
+       "text": "Japan,",
+       "startMs": 123253.6,
+       "endMs": 123602.4
+      },
+      {
+       "text": "about",
+       "startMs": 123602.4,
+       "endMs": 123901.3
+      },
+      {
+       "text": "one",
+       "startMs": 123901.3,
+       "endMs": 124100.5
+      },
+      {
+       "text": "point",
+       "startMs": 124100.5,
+       "endMs": 124399.5
+      },
+      {
+       "text": "one",
+       "startMs": 124399.5,
+       "endMs": 124598.7
+      },
+      {
+       "text": "nine",
+       "startMs": 124598.7,
+       "endMs": 124847.8
+      },
+      {
+       "text": "trillion;",
+       "startMs": 124847.8,
+       "endMs": 125346.0
+      },
+      {
+       "text": "the",
+       "startMs": 125346.0,
+       "endMs": 125545.3
+      },
+      {
+       "text": "United",
+       "startMs": 125545.3,
+       "endMs": 125894.0
+      },
+      {
+       "text": "Kingdom,",
+       "startMs": 125894.0,
+       "endMs": 126342.4
+      },
+      {
+       "text": "about",
+       "startMs": 126342.4,
+       "endMs": 126641.3
+      },
+      {
+       "text": "zero",
+       "startMs": 126641.3,
+       "endMs": 126890.4
+      },
+      {
+       "text": "point",
+       "startMs": 126890.4,
+       "endMs": 127189.3
+      },
+      {
+       "text": "eight",
+       "startMs": 127189.3,
+       "endMs": 127488.2
+      },
+      {
+       "text": "seven;",
+       "startMs": 127488.2,
+       "endMs": 128156.9
+      },
+      {
+       "text": "and",
+       "startMs": 128156.9,
+       "endMs": 128356.2
+      },
+      {
+       "text": "China,",
+       "startMs": 128356.2,
+       "endMs": 128704.9
+      },
+      {
+       "text": "about",
+       "startMs": 128704.9,
+       "endMs": 129003.8
+      },
+      {
+       "text": "zero",
+       "startMs": 129003.8,
+       "endMs": 129252.9
+      },
+      {
+       "text": "point",
+       "startMs": 129252.9,
+       "endMs": 129551.8
+      },
+      {
+       "text": "six",
+       "startMs": 129551.8,
+       "endMs": 129751.1
+      },
+      {
+       "text": "eight",
+       "startMs": 129751.1,
+       "endMs": 130050.0
+      },
+      {
+       "text": "—",
+       "startMs": 130050.0,
+       "endMs": 130149.6
+      },
+      {
+       "text": "from",
+       "startMs": 130149.6,
+       "endMs": 130398.7
+      },
+      {
+       "text": "a",
+       "startMs": 130398.7,
+       "endMs": 130498.4
+      },
+      {
+       "text": "peak",
+       "startMs": 130498.4,
+       "endMs": 130747.5
+      },
+      {
+       "text": "of",
+       "startMs": 130747.5,
+       "endMs": 130896.9
+      },
+      {
+       "text": "one",
+       "startMs": 130896.9,
+       "endMs": 131096.2
+      },
+      {
+       "text": "point",
+       "startMs": 131096.2,
+       "endMs": 131395.1
+      },
+      {
+       "text": "three",
+       "startMs": 131395.1,
+       "endMs": 131694.0
+      },
+      {
+       "text": "one",
+       "startMs": 131694.0,
+       "endMs": 131893.3
+      },
+      {
+       "text": "trillion",
+       "startMs": 131893.3,
+       "endMs": 132341.6
+      },
+      {
+       "text": "in",
+       "startMs": 132341.6,
+       "endMs": 132491.1
+      },
+      {
+       "text": "2011.",
+       "startMs": 132491.1,
+       "endMs": 132790.0
+      }
+     ]
+    },
+    {
+     "sid": 16,
+     "id": "c2f",
+     "chapter": 2,
+     "scene": "char",
+     "clip": "ZI1",
+     "camera": "drift_right",
+     "card": {
+      "type": "stat",
+      "big": "$4.5T",
+      "ar": "",
+      "en": "The Fed holds ~$4.5T in Treasury bonds — and sends the interest straight back to the Treasury."
+     },
+     "startMs": 133140.0,
+     "endMs": 140640.0,
+     "words": [
+      {
+       "text": "The",
+       "startMs": 133170.0,
+       "endMs": 133325.1
+      },
+      {
+       "text": "Federal",
+       "startMs": 133325.1,
+       "endMs": 133635.3
+      },
+      {
+       "text": "Reserve",
+       "startMs": 133635.3,
+       "endMs": 133945.4
+      },
+      {
+       "text": "holds",
+       "startMs": 133945.4,
+       "endMs": 134178.1
+      },
+      {
+       "text": "about",
+       "startMs": 134178.1,
+       "endMs": 134410.7
+      },
+      {
+       "text": "four",
+       "startMs": 134410.7,
+       "endMs": 134604.6
+      },
+      {
+       "text": "point",
+       "startMs": 134604.6,
+       "endMs": 134837.2
+      },
+      {
+       "text": "five",
+       "startMs": 134837.2,
+       "endMs": 135031.1
+      },
+      {
+       "text": "trillion",
+       "startMs": 135031.1,
+       "endMs": 135380.0
+      },
+      {
+       "text": "in",
+       "startMs": 135380.0,
+       "endMs": 135496.3
+      },
+      {
+       "text": "Treasury",
+       "startMs": 135496.3,
+       "endMs": 135845.3
+      },
+      {
+       "text": "bonds",
+       "startMs": 135845.3,
+       "endMs": 136077.9
+      },
+      {
+       "text": "—",
+       "startMs": 136077.9,
+       "endMs": 136155.4
+      },
+      {
+       "text": "and",
+       "startMs": 136155.4,
+       "endMs": 136310.5
+      },
+      {
+       "text": "sends",
+       "startMs": 136310.5,
+       "endMs": 136543.2
+      },
+      {
+       "text": "the",
+       "startMs": 136543.2,
+       "endMs": 136938.2
+      },
+      {
+       "text": "interest",
+       "startMs": 136938.2,
+       "endMs": 137287.2
+      },
+      {
+       "text": "straight",
+       "startMs": 137287.2,
+       "endMs": 137636.1
+      },
+      {
+       "text": "back",
+       "startMs": 137636.1,
+       "endMs": 137830.0
+      },
+      {
+       "text": "to",
+       "startMs": 137830.0,
+       "endMs": 137946.3
+      },
+      {
+       "text": "the",
+       "startMs": 137946.3,
+       "endMs": 138101.4
+      },
+      {
+       "text": "Treasury.",
+       "startMs": 138101.4,
+       "endMs": 138489.1
+      },
+      {
+       "text": "Interest",
+       "startMs": 138489.1,
+       "endMs": 139088.1
+      },
+      {
+       "text": "the",
+       "startMs": 139088.1,
+       "endMs": 139243.2
+      },
+      {
+       "text": "government",
+       "startMs": 139243.2,
+       "endMs": 139669.6
+      },
+      {
+       "text": "pays",
+       "startMs": 139669.6,
+       "endMs": 139863.5
+      },
+      {
+       "text": "to",
+       "startMs": 139863.5,
+       "endMs": 139979.8
+      },
+      {
+       "text": "itself.",
+       "startMs": 139979.8,
+       "endMs": 140290.0
+      }
+     ]
+    },
+    {
+     "sid": 17,
+     "id": "c2g",
+     "chapter": 2,
+     "scene": "char",
+     "clip": "ZI3",
+     "camera": "punch_in",
+     "card": {
+      "type": "takeaway",
+      "ar": "",
+      "en": "AMERICA MOSTLY OWES AMERICA · 31% FOREIGN"
+     },
+     "startMs": 140640.0,
+     "endMs": 147550.0,
+     "words": [
+      {
+       "text": "Domestic",
+       "startMs": 140660.0,
+       "endMs": 141087.7
+      },
+      {
+       "text": "holders",
+       "startMs": 141087.7,
+       "endMs": 141467.8
+      },
+      {
+       "text": "are",
+       "startMs": 141467.8,
+       "endMs": 141657.9
+      },
+      {
+       "text": "patient.",
+       "startMs": 141657.9,
+       "endMs": 142085.6
+      },
+      {
+       "text": "Foreign",
+       "startMs": 142085.6,
+       "endMs": 142465.7
+      },
+      {
+       "text": "holders",
+       "startMs": 142465.7,
+       "endMs": 142845.9
+      },
+      {
+       "text": "can",
+       "startMs": 142845.9,
+       "endMs": 143036.0
+      },
+      {
+       "text": "walk",
+       "startMs": 143036.0,
+       "endMs": 143273.6
+      },
+      {
+       "text": "away.",
+       "startMs": 143273.6,
+       "endMs": 143558.7
+      },
+      {
+       "text": "The",
+       "startMs": 143558.7,
+       "endMs": 143748.8
+      },
+      {
+       "text": "holder",
+       "startMs": 143748.8,
+       "endMs": 144081.4
+      },
+      {
+       "text": "list",
+       "startMs": 144081.4,
+       "endMs": 144319.0
+      },
+      {
+       "text": "—",
+       "startMs": 144319.0,
+       "endMs": 144414.0
+      },
+      {
+       "text": "not",
+       "startMs": 144414.0,
+       "endMs": 144604.1
+      },
+      {
+       "text": "the",
+       "startMs": 144604.1,
+       "endMs": 144794.2
+      },
+      {
+       "text": "total",
+       "startMs": 144794.2,
+       "endMs": 145079.3
+      },
+      {
+       "text": "—",
+       "startMs": 145079.3,
+       "endMs": 145174.3
+      },
+      {
+       "text": "is",
+       "startMs": 145174.3,
+       "endMs": 145316.9
+      },
+      {
+       "text": "the",
+       "startMs": 145316.9,
+       "endMs": 145507.0
+      },
+      {
+       "text": "first",
+       "startMs": 145507.0,
+       "endMs": 145792.1
+      },
+      {
+       "text": "vulnerability",
+       "startMs": 145792.1,
+       "endMs": 146867.4
+      },
+      {
+       "text": "check.",
+       "startMs": 146867.4,
+       "endMs": 147200.0
+      }
+     ]
+    },
+    {
+     "sid": 18,
+     "id": "c3a",
+     "chapter": 3,
+     "scene": "char",
+     "clip": "ZO4",
+     "camera": "push_in_tight",
+     "card": {
+      "type": "chapter",
+      "n": 3,
+      "ar": "",
+      "en": "Debt-to-GDP"
+     },
+     "startMs": 147550.0,
+     "endMs": 155110.0,
+     "words": [
+      {
+       "text": "Chapter",
+       "startMs": 147580.0,
+       "endMs": 147965.5
+      },
+      {
+       "text": "three:",
+       "startMs": 147965.5,
+       "endMs": 148302.8
+      },
+      {
+       "text": "the",
+       "startMs": 148302.8,
+       "endMs": 148495.6
+      },
+      {
+       "text": "one",
+       "startMs": 148495.6,
+       "endMs": 148688.3
+      },
+      {
+       "text": "ratio",
+       "startMs": 148688.3,
+       "endMs": 148977.4
+      },
+      {
+       "text": "that",
+       "startMs": 148977.4,
+       "endMs": 149218.4
+      },
+      {
+       "text": "matters",
+       "startMs": 149218.4,
+       "endMs": 149603.9
+      },
+      {
+       "text": "—",
+       "startMs": 149603.9,
+       "endMs": 149700.3
+      },
+      {
+       "text": "debt",
+       "startMs": 149700.3,
+       "endMs": 149941.2
+      },
+      {
+       "text": "divided",
+       "startMs": 149941.2,
+       "endMs": 150326.7
+      },
+      {
+       "text": "by",
+       "startMs": 150326.7,
+       "endMs": 150471.3
+      },
+      {
+       "text": "everything",
+       "startMs": 150471.3,
+       "endMs": 151001.3
+      },
+      {
+       "text": "the",
+       "startMs": 151001.3,
+       "endMs": 151194.1
+      },
+      {
+       "text": "country",
+       "startMs": 151194.1,
+       "endMs": 151579.6
+      },
+      {
+       "text": "produces",
+       "startMs": 151579.6,
+       "endMs": 152013.3
+      },
+      {
+       "text": "in",
+       "startMs": 152013.3,
+       "endMs": 152157.9
+      },
+      {
+       "text": "a",
+       "startMs": 152157.9,
+       "endMs": 152254.2
+      },
+      {
+       "text": "year.",
+       "startMs": 152254.2,
+       "endMs": 152543.4
+      },
+      {
+       "text": "How",
+       "startMs": 152543.4,
+       "endMs": 152736.1
+      },
+      {
+       "text": "many",
+       "startMs": 152736.1,
+       "endMs": 152977.0
+      },
+      {
+       "text": "years",
+       "startMs": 152977.0,
+       "endMs": 153266.2
+      },
+      {
+       "text": "of",
+       "startMs": 153266.2,
+       "endMs": 153410.7
+      },
+      {
+       "text": "output",
+       "startMs": 153410.7,
+       "endMs": 153748.1
+      },
+      {
+       "text": "to",
+       "startMs": 153748.1,
+       "endMs": 153892.6
+      },
+      {
+       "text": "repay",
+       "startMs": 153892.6,
+       "endMs": 154181.7
+      },
+      {
+       "text": "everything?",
+       "startMs": 154181.7,
+       "endMs": 154760.0
+      }
+     ]
+    },
+    {
+     "sid": 19,
+     "id": "c3b",
+     "chapter": 3,
+     "scene": "char",
+     "clip": "ZO3",
+     "camera": "drift_right",
+     "card": {
+      "type": "stat",
+      "big": "~230%",
+      "ar": "",
+      "en": "Japan ~230% gross — highest among majors · IMF Oct 2025."
+     },
+     "startMs": 155110.0,
+     "endMs": 174590.0,
+     "words": [
+      {
+       "text": "Here",
+       "startMs": 155160.0,
+       "endMs": 155655.6
+      },
+      {
+       "text": "is",
+       "startMs": 155655.6,
+       "endMs": 155952.9
+      },
+      {
+       "text": "the",
+       "startMs": 155952.9,
+       "endMs": 156349.4
+      },
+      {
+       "text": "2025",
+       "startMs": 156349.4,
+       "endMs": 156845.0
+      },
+      {
+       "text": "scoreboard,",
+       "startMs": 156845.0,
+       "endMs": 158034.4
+      },
+      {
+       "text": "from",
+       "startMs": 158034.4,
+       "endMs": 158529.9
+      },
+      {
+       "text": "the",
+       "startMs": 158529.9,
+       "endMs": 158926.4
+      },
+      {
+       "text": "International",
+       "startMs": 158926.4,
+       "endMs": 160644.0
+      },
+      {
+       "text": "Monetary",
+       "startMs": 160644.0,
+       "endMs": 161876.1
+      },
+      {
+       "text": "Fund,",
+       "startMs": 161876.1,
+       "endMs": 162470.8
+      },
+      {
+       "text": "October",
+       "startMs": 162470.8,
+       "endMs": 163263.7
+      },
+      {
+       "text": "2025",
+       "startMs": 163263.7,
+       "endMs": 163759.3
+      },
+      {
+       "text": "—",
+       "startMs": 163759.3,
+       "endMs": 163957.5
+      },
+      {
+       "text": "general",
+       "startMs": 163957.5,
+       "endMs": 165220.4
+      },
+      {
+       "text": "government",
+       "startMs": 165220.4,
+       "endMs": 166310.7
+      },
+      {
+       "text": "gross",
+       "startMs": 166310.7,
+       "endMs": 166905.4
+      },
+      {
+       "text": "debt.",
+       "startMs": 166905.4,
+       "endMs": 167500.1
+      },
+      {
+       "text": "Japan:",
+       "startMs": 167500.1,
+       "endMs": 168193.9
+      },
+      {
+       "text": "about",
+       "startMs": 168193.9,
+       "endMs": 168788.6
+      },
+      {
+       "text": "two",
+       "startMs": 168788.6,
+       "endMs": 169185.1
+      },
+      {
+       "text": "hundred",
+       "startMs": 169185.1,
+       "endMs": 169978.0
+      },
+      {
+       "text": "and",
+       "startMs": 169978.0,
+       "endMs": 170374.5
+      },
+      {
+       "text": "thirty",
+       "startMs": 170374.5,
+       "endMs": 171068.3
+      },
+      {
+       "text": "percent",
+       "startMs": 171068.3,
+       "endMs": 171861.2
+      },
+      {
+       "text": "of",
+       "startMs": 171861.2,
+       "endMs": 172158.6
+      },
+      {
+       "text": "GDP",
+       "startMs": 172158.6,
+       "endMs": 172555.0
+      },
+      {
+       "text": "—",
+       "startMs": 172555.0,
+       "endMs": 172753.3
+      },
+      {
+       "text": "and",
+       "startMs": 172753.3,
+       "endMs": 173149.7
+      },
+      {
+       "text": "no",
+       "startMs": 173149.7,
+       "endMs": 173447.1
+      },
+      {
+       "text": "crisis.",
+       "startMs": 173447.1,
+       "endMs": 174240.0
+      }
+     ]
+    },
+    {
+     "sid": 20,
+     "id": "c3c",
+     "chapter": 3,
+     "scene": "char",
+     "clip": "ZI2",
+     "camera": "punch_in",
+     "card": {
+      "type": "stat",
+      "big": "~137%",
+      "ar": "",
+      "en": "Italy ~137% · USA ~124% gross · world ~95%."
+     },
+     "startMs": 174590.0,
+     "endMs": 179990.0,
+     "words": [
+      {
+       "text": "Italy:",
+       "startMs": 174650.0,
+       "endMs": 174925.3
+      },
+      {
+       "text": "about",
+       "startMs": 174925.3,
+       "endMs": 175161.3
+      },
+      {
+       "text": "one",
+       "startMs": 175161.3,
+       "endMs": 175318.6
+      },
+      {
+       "text": "hundred",
+       "startMs": 175318.6,
+       "endMs": 175633.2
+      },
+      {
+       "text": "and",
+       "startMs": 175633.2,
+       "endMs": 175790.5
+      },
+      {
+       "text": "thirty-seven",
+       "startMs": 175790.5,
+       "endMs": 176301.8
+      },
+      {
+       "text": "percent.",
+       "startMs": 176301.8,
+       "endMs": 176655.7
+      },
+      {
+       "text": "The",
+       "startMs": 176655.7,
+       "endMs": 177123.0
+      },
+      {
+       "text": "United",
+       "startMs": 177123.0,
+       "endMs": 177398.3
+      },
+      {
+       "text": "States:",
+       "startMs": 177398.3,
+       "endMs": 177712.9
+      },
+      {
+       "text": "about",
+       "startMs": 177712.9,
+       "endMs": 177948.9
+      },
+      {
+       "text": "one",
+       "startMs": 177948.9,
+       "endMs": 178106.2
+      },
+      {
+       "text": "hundred",
+       "startMs": 178106.2,
+       "endMs": 178420.8
+      },
+      {
+       "text": "and",
+       "startMs": 178420.8,
+       "endMs": 178578.2
+      },
+      {
+       "text": "twenty-four",
+       "startMs": 178578.2,
+       "endMs": 179050.1
+      },
+      {
+       "text": "percent",
+       "startMs": 179050.1,
+       "endMs": 179364.7
+      },
+      {
+       "text": "gross.",
+       "startMs": 179364.7,
+       "endMs": 179640.0
+      }
+     ]
+    },
+    {
+     "sid": 21,
+     "id": "c3d",
+     "chapter": 3,
+     "scene": "char",
+     "clip": "ZO2",
+     "camera": "pull_back_reveal",
+     "card": {
+      "type": "term",
+      "ar": "",
+      "en": "DOMESTIC · IN YEN · HELD AT HOME",
+      "sub_ar": "",
+      "sub_en": "Japan's debt is overwhelmingly domestic, in yen, held by Japanese savers and the Bank of Japan."
+     },
+     "startMs": 179990.0,
+     "endMs": 185700.0,
+     "words": [
+      {
+       "text": "Because",
+       "startMs": 180020.0,
+       "endMs": 180409.2
+      },
+      {
+       "text": "Japan's",
+       "startMs": 180409.2,
+       "endMs": 180798.5
+      },
+      {
+       "text": "debt",
+       "startMs": 180798.5,
+       "endMs": 181041.7
+      },
+      {
+       "text": "is",
+       "startMs": 181041.7,
+       "endMs": 181187.7
+      },
+      {
+       "text": "overwhelmingly",
+       "startMs": 181187.7,
+       "endMs": 181917.5
+      },
+      {
+       "text": "domestic,",
+       "startMs": 181917.5,
+       "endMs": 182674.0
+      },
+      {
+       "text": "in",
+       "startMs": 182674.0,
+       "endMs": 182820.0
+      },
+      {
+       "text": "yen,",
+       "startMs": 182820.0,
+       "endMs": 183063.3
+      },
+      {
+       "text": "held",
+       "startMs": 183063.3,
+       "endMs": 183306.5
+      },
+      {
+       "text": "by",
+       "startMs": 183306.5,
+       "endMs": 183452.5
+      },
+      {
+       "text": "Japanese",
+       "startMs": 183452.5,
+       "endMs": 183890.4
+      },
+      {
+       "text": "savers",
+       "startMs": 183890.4,
+       "endMs": 184231.0
+      },
+      {
+       "text": "and",
+       "startMs": 184231.0,
+       "endMs": 184425.6
+      },
+      {
+       "text": "the",
+       "startMs": 184425.6,
+       "endMs": 184620.2
+      },
+      {
+       "text": "Bank",
+       "startMs": 184620.2,
+       "endMs": 184863.5
+      },
+      {
+       "text": "of",
+       "startMs": 184863.5,
+       "endMs": 185009.4
+      },
+      {
+       "text": "Japan.",
+       "startMs": 185009.4,
+       "endMs": 185350.0
+      }
+     ]
+    },
+    {
+     "sid": 22,
+     "id": "c3e",
+     "chapter": 3,
+     "scene": "char",
+     "clip": "ZO1",
+     "camera": "push_in_tight",
+     "card": {
+      "type": "stat",
+      "big": "~100%",
+      "ar": "",
+      "en": "USA ~100% public · first time since WWII · CBO ~118% by 2035."
+     },
+     "startMs": 185700.0,
+     "endMs": 191190.0,
+     "words": [
+      {
+       "text": "America's",
+       "startMs": 185730.0,
+       "endMs": 186174.5
+      },
+      {
+       "text": "debt",
+       "startMs": 186174.5,
+       "endMs": 186396.8
+      },
+      {
+       "text": "held",
+       "startMs": 186396.8,
+       "endMs": 186619.1
+      },
+      {
+       "text": "by",
+       "startMs": 186619.1,
+       "endMs": 186752.5
+      },
+      {
+       "text": "the",
+       "startMs": 186752.5,
+       "endMs": 186930.3
+      },
+      {
+       "text": "public",
+       "startMs": 186930.3,
+       "endMs": 187241.5
+      },
+      {
+       "text": "is",
+       "startMs": 187241.5,
+       "endMs": 187374.8
+      },
+      {
+       "text": "about",
+       "startMs": 187374.8,
+       "endMs": 187641.5
+      },
+      {
+       "text": "one",
+       "startMs": 187641.5,
+       "endMs": 187819.4
+      },
+      {
+       "text": "hundred",
+       "startMs": 187819.4,
+       "endMs": 188175.0
+      },
+      {
+       "text": "percent",
+       "startMs": 188175.0,
+       "endMs": 188530.6
+      },
+      {
+       "text": "of",
+       "startMs": 188530.6,
+       "endMs": 188664.0
+      },
+      {
+       "text": "GDP",
+       "startMs": 188664.0,
+       "endMs": 188841.8
+      },
+      {
+       "text": "—",
+       "startMs": 188841.8,
+       "endMs": 189150.7
+      },
+      {
+       "text": "a",
+       "startMs": 189150.7,
+       "endMs": 189239.6
+      },
+      {
+       "text": "first",
+       "startMs": 189239.6,
+       "endMs": 189506.4
+      },
+      {
+       "text": "outside",
+       "startMs": 189506.4,
+       "endMs": 189862.0
+      },
+      {
+       "text": "the",
+       "startMs": 189862.0,
+       "endMs": 190039.8
+      },
+      {
+       "text": "Second",
+       "startMs": 190039.8,
+       "endMs": 190351.0
+      },
+      {
+       "text": "World",
+       "startMs": 190351.0,
+       "endMs": 190617.7
+      },
+      {
+       "text": "War.",
+       "startMs": 190617.7,
+       "endMs": 190840.0
+      }
+     ]
+    },
+    {
+     "sid": 23,
+     "id": "c3f",
+     "chapter": 3,
+     "scene": "char",
+     "clip": "ZI4",
+     "camera": "push_in",
+     "card": {
+      "type": "takeaway",
+      "ar": "",
+      "en": "JAPAN 230% · USA ~124% · THE RATIO IS A CLUE, NOT A VERDICT"
+     },
+     "startMs": 191190.0,
+     "endMs": 193650.0,
+     "words": [
+      {
+       "text": "The",
+       "startMs": 191210.0,
+       "endMs": 191405.6
+      },
+      {
+       "text": "ratio",
+       "startMs": 191405.6,
+       "endMs": 191698.9
+      },
+      {
+       "text": "is",
+       "startMs": 191698.9,
+       "endMs": 191845.6
+      },
+      {
+       "text": "a",
+       "startMs": 191845.6,
+       "endMs": 191943.3
+      },
+      {
+       "text": "clue,",
+       "startMs": 191943.3,
+       "endMs": 192236.7
+      },
+      {
+       "text": "not",
+       "startMs": 192236.7,
+       "endMs": 192762.2
+      },
+      {
+       "text": "a",
+       "startMs": 192762.2,
+       "endMs": 192860.0
+      },
+      {
+       "text": "verdict.",
+       "startMs": 192860.0,
+       "endMs": 193300.0
+      }
+     ]
+    },
+    {
+     "sid": 24,
+     "id": "c4a",
+     "chapter": 4,
+     "scene": "char",
+     "clip": "ZI3",
+     "camera": "drift_left",
+     "card": {
+      "type": "chapter",
+      "n": 4,
+      "ar": "",
+      "en": "r vs g"
+     },
+     "startMs": 193650.0,
+     "endMs": 197620.0,
+     "words": [
+      {
+       "text": "Chapter",
+       "startMs": 193680.0,
+       "endMs": 194080.0
+      },
+      {
+       "text": "four:",
+       "startMs": 194080.0,
+       "endMs": 194670.0
+      },
+      {
+       "text": "the",
+       "startMs": 194670.0,
+       "endMs": 194870.0
+      },
+      {
+       "text": "equation",
+       "startMs": 194870.0,
+       "endMs": 195320.0
+      },
+      {
+       "text": "that",
+       "startMs": 195320.0,
+       "endMs": 195570.0
+      },
+      {
+       "text": "decides",
+       "startMs": 195570.0,
+       "endMs": 195970.0
+      },
+      {
+       "text": "everything",
+       "startMs": 195970.0,
+       "endMs": 196520.0
+      },
+      {
+       "text": "—",
+       "startMs": 196520.0,
+       "endMs": 196620.0
+      },
+      {
+       "text": "r",
+       "startMs": 196620.0,
+       "endMs": 196720.0
+      },
+      {
+       "text": "against",
+       "startMs": 196720.0,
+       "endMs": 197120.0
+      },
+      {
+       "text": "g.",
+       "startMs": 197120.0,
+       "endMs": 197270.0
+      }
+     ]
+    },
+    {
+     "sid": 25,
+     "id": "c4b",
+     "chapter": 4,
+     "scene": "char",
+     "clip": "ZO4",
+     "camera": "pull_back_reveal",
+     "card": {
+      "type": "term",
+      "ar": "",
+      "en": "r = INTEREST RATE · g = GROWTH RATE",
+      "sub_ar": "",
+      "sub_en": "The idea comes from economist Olivier Blanchard."
+     },
+     "startMs": 197620.0,
+     "endMs": 203880.0,
+     "words": [
+      {
+       "text": "The",
+       "startMs": 197650.0,
+       "endMs": 197822.3
+      },
+      {
+       "text": "idea",
+       "startMs": 197822.3,
+       "endMs": 198037.7
+      },
+      {
+       "text": "comes",
+       "startMs": 198037.7,
+       "endMs": 198296.2
+      },
+      {
+       "text": "from",
+       "startMs": 198296.2,
+       "endMs": 198511.5
+      },
+      {
+       "text": "economist",
+       "startMs": 198511.5,
+       "endMs": 198942.3
+      },
+      {
+       "text": "Olivier",
+       "startMs": 198942.3,
+       "endMs": 199286.9
+      },
+      {
+       "text": "Blanchard:",
+       "startMs": 199286.9,
+       "endMs": 199760.8
+      },
+      {
+       "text": "r",
+       "startMs": 199760.8,
+       "endMs": 200126.9
+      },
+      {
+       "text": "is",
+       "startMs": 200126.9,
+       "endMs": 200256.2
+      },
+      {
+       "text": "the",
+       "startMs": 200256.2,
+       "endMs": 200428.5
+      },
+      {
+       "text": "interest",
+       "startMs": 200428.5,
+       "endMs": 200816.2
+      },
+      {
+       "text": "rate",
+       "startMs": 200816.2,
+       "endMs": 201031.5
+      },
+      {
+       "text": "the",
+       "startMs": 201031.5,
+       "endMs": 201203.8
+      },
+      {
+       "text": "government",
+       "startMs": 201203.8,
+       "endMs": 201677.7
+      },
+      {
+       "text": "pays,",
+       "startMs": 201677.7,
+       "endMs": 201936.2
+      },
+      {
+       "text": "and",
+       "startMs": 201936.2,
+       "endMs": 202108.5
+      },
+      {
+       "text": "g",
+       "startMs": 202108.5,
+       "endMs": 202194.6
+      },
+      {
+       "text": "is",
+       "startMs": 202194.6,
+       "endMs": 202323.8
+      },
+      {
+       "text": "how",
+       "startMs": 202323.8,
+       "endMs": 202496.2
+      },
+      {
+       "text": "fast",
+       "startMs": 202496.2,
+       "endMs": 202711.5
+      },
+      {
+       "text": "the",
+       "startMs": 202711.5,
+       "endMs": 202883.8
+      },
+      {
+       "text": "economy",
+       "startMs": 202883.8,
+       "endMs": 203228.5
+      },
+      {
+       "text": "grows.",
+       "startMs": 203228.5,
+       "endMs": 203530.0
+      }
+     ]
+    },
+    {
+     "sid": 26,
+     "id": "c4c",
+     "chapter": 4,
+     "scene": "char",
+     "clip": "ZO2",
+     "camera": "slow_push_hero",
+     "card": {
+      "type": "term",
+      "ar": "",
+      "en": "r < g · THE RATIO SHRINKS ITSELF",
+      "sub_ar": "",
+      "sub_en": "If growth beats the interest rate, the debt ratio shrinks on its own, even with a deficit."
+     },
+     "startMs": 203880.0,
+     "endMs": 209790.0,
+     "words": [
+      {
+       "text": "If",
+       "startMs": 203910.0,
+       "endMs": 204053.7
+      },
+      {
+       "text": "r",
+       "startMs": 204053.7,
+       "endMs": 204149.5
+      },
+      {
+       "text": "is",
+       "startMs": 204149.5,
+       "endMs": 204293.3
+      },
+      {
+       "text": "below",
+       "startMs": 204293.3,
+       "endMs": 204580.7
+      },
+      {
+       "text": "g",
+       "startMs": 204580.7,
+       "endMs": 204676.5
+      },
+      {
+       "text": "—",
+       "startMs": 204676.5,
+       "endMs": 204772.4
+      },
+      {
+       "text": "if",
+       "startMs": 204772.4,
+       "endMs": 204916.1
+      },
+      {
+       "text": "growth",
+       "startMs": 204916.1,
+       "endMs": 205251.5
+      },
+      {
+       "text": "beats",
+       "startMs": 205251.5,
+       "endMs": 205538.9
+      },
+      {
+       "text": "the",
+       "startMs": 205538.9,
+       "endMs": 205730.5
+      },
+      {
+       "text": "interest",
+       "startMs": 205730.5,
+       "endMs": 206161.7
+      },
+      {
+       "text": "rate",
+       "startMs": 206161.7,
+       "endMs": 206401.3
+      },
+      {
+       "text": "—",
+       "startMs": 206401.3,
+       "endMs": 206497.1
+      },
+      {
+       "text": "the",
+       "startMs": 206497.1,
+       "endMs": 206688.7
+      },
+      {
+       "text": "debt",
+       "startMs": 206688.7,
+       "endMs": 206928.3
+      },
+      {
+       "text": "ratio",
+       "startMs": 206928.3,
+       "endMs": 207215.7
+      },
+      {
+       "text": "shrinks",
+       "startMs": 207215.7,
+       "endMs": 207599.0
+      },
+      {
+       "text": "on",
+       "startMs": 207599.0,
+       "endMs": 207742.7
+      },
+      {
+       "text": "its",
+       "startMs": 207742.7,
+       "endMs": 207934.4
+      },
+      {
+       "text": "own,",
+       "startMs": 207934.4,
+       "endMs": 208173.9
+      },
+      {
+       "text": "even",
+       "startMs": 208173.9,
+       "endMs": 208673.5
+      },
+      {
+       "text": "with",
+       "startMs": 208673.5,
+       "endMs": 208913.0
+      },
+      {
+       "text": "a",
+       "startMs": 208913.0,
+       "endMs": 209008.8
+      },
+      {
+       "text": "deficit.",
+       "startMs": 209008.8,
+       "endMs": 209440.0
+      }
+     ]
+    },
+    {
+     "sid": 27,
+     "id": "c4d",
+     "chapter": 4,
+     "scene": "char",
+     "clip": "ZO5",
+     "camera": "drift_right",
+     "card": {
+      "type": "term",
+      "ar": "",
+      "en": "r > g · IT COMPOUNDS UNLESS YOU SURPLUS",
+      "sub_ar": "",
+      "sub_en": "If r is above g, the ratio grows — unless the government runs a primary surplus. And the gap compounds."
+     },
+     "startMs": 209790.0,
+     "endMs": 216660.0,
+     "words": [
+      {
+       "text": "If",
+       "startMs": 209820.0,
+       "endMs": 209985.9
+      },
+      {
+       "text": "r",
+       "startMs": 209985.9,
+       "endMs": 210096.4
+      },
+      {
+       "text": "is",
+       "startMs": 210096.4,
+       "endMs": 210262.3
+      },
+      {
+       "text": "above",
+       "startMs": 210262.3,
+       "endMs": 210594.0
+      },
+      {
+       "text": "g,",
+       "startMs": 210594.0,
+       "endMs": 210759.9
+      },
+      {
+       "text": "the",
+       "startMs": 210759.9,
+       "endMs": 210981.1
+      },
+      {
+       "text": "ratio",
+       "startMs": 210981.1,
+       "endMs": 211312.8
+      },
+      {
+       "text": "grows",
+       "startMs": 211312.8,
+       "endMs": 211644.5
+      },
+      {
+       "text": "—",
+       "startMs": 211644.5,
+       "endMs": 211755.1
+      },
+      {
+       "text": "unless",
+       "startMs": 211755.1,
+       "endMs": 212372.1
+      },
+      {
+       "text": "the",
+       "startMs": 212372.1,
+       "endMs": 212593.3
+      },
+      {
+       "text": "government",
+       "startMs": 212593.3,
+       "endMs": 213201.4
+      },
+      {
+       "text": "runs",
+       "startMs": 213201.4,
+       "endMs": 213477.9
+      },
+      {
+       "text": "a",
+       "startMs": 213477.9,
+       "endMs": 213588.5
+      },
+      {
+       "text": "primary",
+       "startMs": 213588.5,
+       "endMs": 214030.8
+      },
+      {
+       "text": "surplus.",
+       "startMs": 214030.8,
+       "endMs": 214528.4
+      },
+      {
+       "text": "And",
+       "startMs": 214528.4,
+       "endMs": 214749.5
+      },
+      {
+       "text": "the",
+       "startMs": 214749.5,
+       "endMs": 214970.7
+      },
+      {
+       "text": "gap",
+       "startMs": 214970.7,
+       "endMs": 215701.8
+      },
+      {
+       "text": "compounds.",
+       "startMs": 215701.8,
+       "endMs": 216310.0
+      }
+     ]
+    },
+    {
+     "sid": 28,
+     "id": "c4e",
+     "chapter": 4,
+     "scene": "char",
+     "clip": "ZI4",
+     "camera": "slow_push_hero",
+     "card": {
+      "type": "stat",
+      "big": "$1.8T",
+      "ar": "",
+      "en": "Deficit $1.8T · 5.9% of GDP (FY2025)."
+     },
+     "startMs": 216660.0,
+     "endMs": 222230.0,
+     "words": [
+      {
+       "text": "In",
+       "startMs": 216750.0,
+       "endMs": 216895.2
+      },
+      {
+       "text": "the",
+       "startMs": 216895.2,
+       "endMs": 217088.8
+      },
+      {
+       "text": "2025",
+       "startMs": 217088.8,
+       "endMs": 217330.8
+      },
+      {
+       "text": "fiscal",
+       "startMs": 217330.8,
+       "endMs": 217669.5
+      },
+      {
+       "text": "year,",
+       "startMs": 217669.5,
+       "endMs": 217959.9
+      },
+      {
+       "text": "America's",
+       "startMs": 217959.9,
+       "endMs": 218443.9
+      },
+      {
+       "text": "deficit",
+       "startMs": 218443.9,
+       "endMs": 218831.0
+      },
+      {
+       "text": "was",
+       "startMs": 218831.0,
+       "endMs": 219024.6
+      },
+      {
+       "text": "one",
+       "startMs": 219024.6,
+       "endMs": 219218.2
+      },
+      {
+       "text": "point",
+       "startMs": 219218.2,
+       "endMs": 219508.6
+      },
+      {
+       "text": "eight",
+       "startMs": 219508.6,
+       "endMs": 219799.0
+      },
+      {
+       "text": "trillion",
+       "startMs": 219799.0,
+       "endMs": 220234.5
+      },
+      {
+       "text": "—",
+       "startMs": 220234.5,
+       "endMs": 220331.3
+      },
+      {
+       "text": "five",
+       "startMs": 220331.3,
+       "endMs": 220573.3
+      },
+      {
+       "text": "point",
+       "startMs": 220573.3,
+       "endMs": 220863.7
+      },
+      {
+       "text": "nine",
+       "startMs": 220863.7,
+       "endMs": 221105.7
+      },
+      {
+       "text": "percent",
+       "startMs": 221105.7,
+       "endMs": 221492.8
+      },
+      {
+       "text": "of",
+       "startMs": 221492.8,
+       "endMs": 221638.0
+      },
+      {
+       "text": "GDP.",
+       "startMs": 221638.0,
+       "endMs": 221880.0
+      }
+     ]
+    },
+    {
+     "sid": 29,
+     "id": "c4f",
+     "chapter": 4,
+     "scene": "full",
+     "clip": "ZI1",
+     "camera": "push_in",
+     "card": {
+      "type": "formula",
+      "title_ar": "",
+      "title_en": "Where the deficit goes",
+      "formula": "NET INTEREST ~$1T · 3.3% OF GDP",
+      "ar": "",
+      "en": "Of the $1.8T deficit, ~$1T was net interest and ~$0.8T the primary deficit. Interest alone: 3.3% of GDP — the #2 budget line after Social Security."
+     },
+     "startMs": 222230.0,
+     "endMs": 230240.0,
+     "words": [
+      {
+       "text": "Of",
+       "startMs": 222460.0,
+       "endMs": 222582.0
+      },
+      {
+       "text": "that,",
+       "startMs": 222582.0,
+       "endMs": 222825.9
+      },
+      {
+       "text": "about",
+       "startMs": 222825.9,
+       "endMs": 223069.8
+      },
+      {
+       "text": "one",
+       "startMs": 223069.8,
+       "endMs": 223232.4
+      },
+      {
+       "text": "trillion",
+       "startMs": 223232.4,
+       "endMs": 223598.3
+      },
+      {
+       "text": "was",
+       "startMs": 223598.3,
+       "endMs": 223761.0
+      },
+      {
+       "text": "net",
+       "startMs": 223761.0,
+       "endMs": 223923.6
+      },
+      {
+       "text": "interest,",
+       "startMs": 223923.6,
+       "endMs": 224330.1
+      },
+      {
+       "text": "and",
+       "startMs": 224330.1,
+       "endMs": 224762.7
+      },
+      {
+       "text": "about",
+       "startMs": 224762.7,
+       "endMs": 225006.7
+      },
+      {
+       "text": "zero",
+       "startMs": 225006.7,
+       "endMs": 225209.9
+      },
+      {
+       "text": "point",
+       "startMs": 225209.9,
+       "endMs": 225453.9
+      },
+      {
+       "text": "eight",
+       "startMs": 225453.9,
+       "endMs": 225697.8
+      },
+      {
+       "text": "trillion",
+       "startMs": 225697.8,
+       "endMs": 226063.7
+      },
+      {
+       "text": "was",
+       "startMs": 226063.7,
+       "endMs": 226226.3
+      },
+      {
+       "text": "the",
+       "startMs": 226226.3,
+       "endMs": 226388.9
+      },
+      {
+       "text": "primary",
+       "startMs": 226388.9,
+       "endMs": 226714.2
+      },
+      {
+       "text": "deficit",
+       "startMs": 226714.2,
+       "endMs": 227369.4
+      },
+      {
+       "text": "—",
+       "startMs": 227369.4,
+       "endMs": 227450.7
+      },
+      {
+       "text": "the",
+       "startMs": 227450.7,
+       "endMs": 227613.3
+      },
+      {
+       "text": "interest",
+       "startMs": 227613.3,
+       "endMs": 227979.2
+      },
+      {
+       "text": "alone,",
+       "startMs": 227979.2,
+       "endMs": 228263.8
+      },
+      {
+       "text": "about",
+       "startMs": 228263.8,
+       "endMs": 228507.7
+      },
+      {
+       "text": "three",
+       "startMs": 228507.7,
+       "endMs": 228751.7
+      },
+      {
+       "text": "point",
+       "startMs": 228751.7,
+       "endMs": 228995.6
+      },
+      {
+       "text": "three",
+       "startMs": 228995.6,
+       "endMs": 229239.5
+      },
+      {
+       "text": "percent",
+       "startMs": 229239.5,
+       "endMs": 229564.8
+      },
+      {
+       "text": "of",
+       "startMs": 229564.8,
+       "endMs": 229686.7
+      },
+      {
+       "text": "GDP.",
+       "startMs": 229686.7,
+       "endMs": 229890.0
+      }
+     ]
+    },
+    {
+     "sid": 30,
+     "id": "c4g",
+     "chapter": 4,
+     "scene": "char",
+     "clip": "ZI2",
+     "camera": "pull_back_reveal",
+     "card": {
+      "type": "stat",
+      "big": "$345B → ~$1T",
+      "ar": "",
+      "en": "Net interest 2020 → 2025 · nearly ×3 in five years."
+     },
+     "startMs": 230240.0,
+     "endMs": 238350.0,
+     "words": [
+      {
+       "text": "In",
+       "startMs": 230270.0,
+       "endMs": 230429.1
+      },
+      {
+       "text": "2020,",
+       "startMs": 230429.1,
+       "endMs": 230747.2
+      },
+      {
+       "text": "net",
+       "startMs": 230747.2,
+       "endMs": 230959.3
+      },
+      {
+       "text": "interest",
+       "startMs": 230959.3,
+       "endMs": 231436.5
+      },
+      {
+       "text": "was",
+       "startMs": 231436.5,
+       "endMs": 231648.6
+      },
+      {
+       "text": "three",
+       "startMs": 231648.6,
+       "endMs": 231966.7
+      },
+      {
+       "text": "hundred",
+       "startMs": 231966.7,
+       "endMs": 232390.9
+      },
+      {
+       "text": "and",
+       "startMs": 232390.9,
+       "endMs": 232603.0
+      },
+      {
+       "text": "forty-five",
+       "startMs": 232603.0,
+       "endMs": 233186.3
+      },
+      {
+       "text": "billion",
+       "startMs": 233186.3,
+       "endMs": 233610.5
+      },
+      {
+       "text": "dollars.",
+       "startMs": 233610.5,
+       "endMs": 234327.7
+      },
+      {
+       "text": "In",
+       "startMs": 234327.7,
+       "endMs": 234486.7
+      },
+      {
+       "text": "2025,",
+       "startMs": 234486.7,
+       "endMs": 234804.9
+      },
+      {
+       "text": "about",
+       "startMs": 234804.9,
+       "endMs": 235123.0
+      },
+      {
+       "text": "a",
+       "startMs": 235123.0,
+       "endMs": 235229.1
+      },
+      {
+       "text": "trillion.",
+       "startMs": 235229.1,
+       "endMs": 235759.3
+      },
+      {
+       "text": "Nearly",
+       "startMs": 235759.3,
+       "endMs": 236130.5
+      },
+      {
+       "text": "tripled",
+       "startMs": 236130.5,
+       "endMs": 236554.7
+      },
+      {
+       "text": "in",
+       "startMs": 236554.7,
+       "endMs": 236713.7
+      },
+      {
+       "text": "five",
+       "startMs": 236713.7,
+       "endMs": 236978.8
+      },
+      {
+       "text": "years.",
+       "startMs": 236978.8,
+       "endMs": 238000.0
+      }
+     ]
+    },
+    {
+     "sid": 31,
+     "id": "c4h",
+     "chapter": 4,
+     "scene": "char",
+     "clip": "ZO3",
+     "camera": "slow_push_hero",
+     "card": {
+      "type": "stat",
+      "big": "+$95B / YEAR",
+      "ar": "",
+      "en": "Every full percentage point of higher rates costs ~$95B more a year (BofA estimate)."
+     },
+     "startMs": 238350.0,
+     "endMs": 248380.0,
+     "words": [
+      {
+       "text": "Why?",
+       "startMs": 238380.0,
+       "endMs": 238585.9
+      },
+      {
+       "text": "Because",
+       "startMs": 238585.9,
+       "endMs": 239145.4
+      },
+      {
+       "text": "rates",
+       "startMs": 239145.4,
+       "endMs": 239392.6
+      },
+      {
+       "text": "rose",
+       "startMs": 239392.6,
+       "endMs": 239598.5
+      },
+      {
+       "text": "on",
+       "startMs": 239598.5,
+       "endMs": 239722.1
+      },
+      {
+       "text": "debt",
+       "startMs": 239722.1,
+       "endMs": 239928.0
+      },
+      {
+       "text": "that",
+       "startMs": 239928.0,
+       "endMs": 240133.9
+      },
+      {
+       "text": "must",
+       "startMs": 240133.9,
+       "endMs": 240339.9
+      },
+      {
+       "text": "be",
+       "startMs": 240339.9,
+       "endMs": 240463.4
+      },
+      {
+       "text": "refinanced",
+       "startMs": 240463.4,
+       "endMs": 240916.5
+      },
+      {
+       "text": "constantly.",
+       "startMs": 240916.5,
+       "endMs": 241810.7
+      },
+      {
+       "text": "Bank",
+       "startMs": 241810.7,
+       "endMs": 242016.7
+      },
+      {
+       "text": "of",
+       "startMs": 242016.7,
+       "endMs": 242140.2
+      },
+      {
+       "text": "America",
+       "startMs": 242140.2,
+       "endMs": 242469.7
+      },
+      {
+       "text": "analysts",
+       "startMs": 242469.7,
+       "endMs": 242840.4
+      },
+      {
+       "text": "estimate",
+       "startMs": 242840.4,
+       "endMs": 243211.1
+      },
+      {
+       "text": "that",
+       "startMs": 243211.1,
+       "endMs": 243417.0
+      },
+      {
+       "text": "every",
+       "startMs": 243417.0,
+       "endMs": 243664.2
+      },
+      {
+       "text": "full",
+       "startMs": 243664.2,
+       "endMs": 243870.1
+      },
+      {
+       "text": "percentage",
+       "startMs": 243870.1,
+       "endMs": 244323.2
+      },
+      {
+       "text": "point",
+       "startMs": 244323.2,
+       "endMs": 244570.3
+      },
+      {
+       "text": "of",
+       "startMs": 244570.3,
+       "endMs": 244693.8
+      },
+      {
+       "text": "higher",
+       "startMs": 244693.8,
+       "endMs": 244982.1
+      },
+      {
+       "text": "rates",
+       "startMs": 244982.1,
+       "endMs": 245229.3
+      },
+      {
+       "text": "costs",
+       "startMs": 245229.3,
+       "endMs": 245476.4
+      },
+      {
+       "text": "the",
+       "startMs": 245476.4,
+       "endMs": 245641.1
+      },
+      {
+       "text": "Treasury",
+       "startMs": 245641.1,
+       "endMs": 246011.8
+      },
+      {
+       "text": "roughly",
+       "startMs": 246011.8,
+       "endMs": 246341.3
+      },
+      {
+       "text": "ninety-five",
+       "startMs": 246341.3,
+       "endMs": 246835.6
+      },
+      {
+       "text": "billion",
+       "startMs": 246835.6,
+       "endMs": 247165.1
+      },
+      {
+       "text": "dollars",
+       "startMs": 247165.1,
+       "endMs": 247494.6
+      },
+      {
+       "text": "more",
+       "startMs": 247494.6,
+       "endMs": 247700.5
+      },
+      {
+       "text": "a",
+       "startMs": 247700.5,
+       "endMs": 247782.9
+      },
+      {
+       "text": "year.",
+       "startMs": 247782.9,
+       "endMs": 248030.0
+      }
+     ]
+    },
+    {
+     "sid": 32,
+     "id": "c4i",
+     "chapter": 4,
+     "scene": "char",
+     "clip": "ZI5",
+     "camera": "punch_in",
+     "card": {
+      "type": "takeaway",
+      "ar": "",
+      "en": "r < g · THE DEBT SHRINKS ITSELF — r > g · IT COMPOUNDS"
+     },
+     "startMs": 248380.0,
+     "endMs": 252210.0,
+     "words": [
+      {
+       "text": "Growth",
+       "startMs": 248440.0,
+       "endMs": 248734.0
+      },
+      {
+       "text": "against",
+       "startMs": 248734.0,
+       "endMs": 249070.0
+      },
+      {
+       "text": "interest.",
+       "startMs": 249070.0,
+       "endMs": 249490.0
+      },
+      {
+       "text": "And",
+       "startMs": 249490.0,
+       "endMs": 249658.0
+      },
+      {
+       "text": "when",
+       "startMs": 249658.0,
+       "endMs": 249868.0
+      },
+      {
+       "text": "interest",
+       "startMs": 249868.0,
+       "endMs": 250246.0
+      },
+      {
+       "text": "wins,",
+       "startMs": 250246.0,
+       "endMs": 250498.0
+      },
+      {
+       "text": "the",
+       "startMs": 250498.0,
+       "endMs": 250936.0
+      },
+      {
+       "text": "debt",
+       "startMs": 250936.0,
+       "endMs": 251146.0
+      },
+      {
+       "text": "feeds",
+       "startMs": 251146.0,
+       "endMs": 251398.0
+      },
+      {
+       "text": "on",
+       "startMs": 251398.0,
+       "endMs": 251524.0
+      },
+      {
+       "text": "itself.",
+       "startMs": 251524.0,
+       "endMs": 251860.0
+      }
+     ]
+    },
+    {
+     "sid": 33,
+     "id": "c5a",
+     "chapter": 5,
+     "scene": "char",
+     "clip": "ZO1",
+     "camera": "push_in",
+     "card": {
+      "type": "chapter",
+      "n": 5,
+      "ar": "",
+      "en": "The currency trap"
+     },
+     "startMs": 252210.0,
+     "endMs": 257880.0,
+     "words": [
+      {
+       "text": "Chapter",
+       "startMs": 252240.0,
+       "endMs": 252654.3
+      },
+      {
+       "text": "five:",
+       "startMs": 252654.3,
+       "endMs": 252965.0
+      },
+      {
+       "text": "the",
+       "startMs": 252965.0,
+       "endMs": 253172.1
+      },
+      {
+       "text": "currency",
+       "startMs": 253172.1,
+       "endMs": 253638.2
+      },
+      {
+       "text": "trap",
+       "startMs": 253638.2,
+       "endMs": 253897.1
+      },
+      {
+       "text": "—",
+       "startMs": 253897.1,
+       "endMs": 254000.7
+      },
+      {
+       "text": "borrow",
+       "startMs": 254000.7,
+       "endMs": 254363.2
+      },
+      {
+       "text": "in",
+       "startMs": 254363.2,
+       "endMs": 254518.6
+      },
+      {
+       "text": "what",
+       "startMs": 254518.6,
+       "endMs": 254777.5
+      },
+      {
+       "text": "you",
+       "startMs": 254777.5,
+       "endMs": 254984.6
+      },
+      {
+       "text": "print,",
+       "startMs": 254984.6,
+       "endMs": 255347.1
+      },
+      {
+       "text": "or",
+       "startMs": 255347.1,
+       "endMs": 255742.5
+      },
+      {
+       "text": "the",
+       "startMs": 255742.5,
+       "endMs": 255949.6
+      },
+      {
+       "text": "market",
+       "startMs": 255949.6,
+       "endMs": 256312.1
+      },
+      {
+       "text": "owns",
+       "startMs": 256312.1,
+       "endMs": 257271.1
+      },
+      {
+       "text": "you.",
+       "startMs": 257271.1,
+       "endMs": 257530.0
+      }
+     ]
+    },
+    {
+     "sid": 34,
+     "id": "c5b",
+     "chapter": 5,
+     "scene": "char",
+     "clip": "ZO4",
+     "camera": "slow_push_hero",
+     "card": {
+      "type": "term",
+      "ar": "",
+      "en": "OWN CURRENCY · YOU CAN ALWAYS PAY (NOMINALLY)",
+      "sub_ar": "",
+      "sub_en": "A country that borrows in its own currency can always pay in nominal terms. It can print."
+     },
+     "startMs": 257880.0,
+     "endMs": 262960.0,
+     "words": [
+      {
+       "text": "A",
+       "startMs": 257910.0,
+       "endMs": 258009.1
+      },
+      {
+       "text": "country",
+       "startMs": 258009.1,
+       "endMs": 258405.6
+      },
+      {
+       "text": "that",
+       "startMs": 258405.6,
+       "endMs": 258653.3
+      },
+      {
+       "text": "borrows",
+       "startMs": 258653.3,
+       "endMs": 259049.8
+      },
+      {
+       "text": "in",
+       "startMs": 259049.8,
+       "endMs": 259198.4
+      },
+      {
+       "text": "its",
+       "startMs": 259198.4,
+       "endMs": 259396.7
+      },
+      {
+       "text": "own",
+       "startMs": 259396.7,
+       "endMs": 259594.9
+      },
+      {
+       "text": "currency",
+       "startMs": 259594.9,
+       "endMs": 260040.9
+      },
+      {
+       "text": "can",
+       "startMs": 260040.9,
+       "endMs": 260239.1
+      },
+      {
+       "text": "always",
+       "startMs": 260239.1,
+       "endMs": 260586.0
+      },
+      {
+       "text": "pay",
+       "startMs": 260586.0,
+       "endMs": 260784.2
+      },
+      {
+       "text": "in",
+       "startMs": 260784.2,
+       "endMs": 260932.9
+      },
+      {
+       "text": "nominal",
+       "startMs": 260932.9,
+       "endMs": 261329.3
+      },
+      {
+       "text": "terms.",
+       "startMs": 261329.3,
+       "endMs": 261676.2
+      },
+      {
+       "text": "It",
+       "startMs": 261676.2,
+       "endMs": 262064.9
+      },
+      {
+       "text": "can",
+       "startMs": 262064.9,
+       "endMs": 262263.1
+      },
+      {
+       "text": "print.",
+       "startMs": 262263.1,
+       "endMs": 262610.0
+      }
+     ]
+    },
+    {
+     "sid": 35,
+     "id": "c5c",
+     "chapter": 5,
+     "scene": "char",
+     "clip": "ZO2",
+     "camera": "push_in_tight",
+     "card": {
+      "type": "term",
+      "ar": "",
+      "en": "DOLLAR DEBT · YOU CANNOT PRINT DOLLARS",
+      "sub_ar": "",
+      "sub_en": "A country that borrows in dollars cannot print dollars. The original sin of sovereign debt."
+     },
+     "startMs": 262960.0,
+     "endMs": 267630.0,
+     "words": [
+      {
+       "text": "A",
+       "startMs": 263070.0,
+       "endMs": 263154.2
+      },
+      {
+       "text": "country",
+       "startMs": 263154.2,
+       "endMs": 263491.0
+      },
+      {
+       "text": "that",
+       "startMs": 263491.0,
+       "endMs": 263701.5
+      },
+      {
+       "text": "borrows",
+       "startMs": 263701.5,
+       "endMs": 264038.3
+      },
+      {
+       "text": "in",
+       "startMs": 264038.3,
+       "endMs": 264164.6
+      },
+      {
+       "text": "dollars",
+       "startMs": 264164.6,
+       "endMs": 264501.4
+      },
+      {
+       "text": "cannot",
+       "startMs": 264501.4,
+       "endMs": 264796.1
+      },
+      {
+       "text": "print",
+       "startMs": 264796.1,
+       "endMs": 265048.7
+      },
+      {
+       "text": "dollars.",
+       "startMs": 265048.7,
+       "endMs": 265427.6
+      },
+      {
+       "text": "This",
+       "startMs": 265427.6,
+       "endMs": 265638.1
+      },
+      {
+       "text": "is",
+       "startMs": 265638.1,
+       "endMs": 265764.4
+      },
+      {
+       "text": "the",
+       "startMs": 265764.4,
+       "endMs": 265932.8
+      },
+      {
+       "text": "original",
+       "startMs": 265932.8,
+       "endMs": 266311.7
+      },
+      {
+       "text": "sin",
+       "startMs": 266311.7,
+       "endMs": 266480.1
+      },
+      {
+       "text": "of",
+       "startMs": 266480.1,
+       "endMs": 266606.4
+      },
+      {
+       "text": "sovereign",
+       "startMs": 266606.4,
+       "endMs": 267027.4
+      },
+      {
+       "text": "debt.",
+       "startMs": 267027.4,
+       "endMs": 267280.0
+      }
+     ]
+    },
+    {
+     "sid": 36,
+     "id": "c5d",
+     "chapter": 5,
+     "scene": "char",
+     "clip": "ZI3",
+     "camera": "punch_in",
+     "card": {
+      "type": "term",
+      "ar": "",
+      "en": "JAPAN · NEVER DEFAULTED — ARGENTINA · 9 TIMES",
+      "sub_ar": "",
+      "sub_en": "Japan borrows in yen and has never defaulted. Argentina borrowed dollars it could not print."
+     },
+     "startMs": 267630.0,
+     "endMs": 275020.0,
+     "words": [
+      {
+       "text": "Japan",
+       "startMs": 267660.0,
+       "endMs": 267927.6
+      },
+      {
+       "text": "borrows",
+       "startMs": 267927.6,
+       "endMs": 268284.5
+      },
+      {
+       "text": "in",
+       "startMs": 268284.5,
+       "endMs": 268418.3
+      },
+      {
+       "text": "yen",
+       "startMs": 268418.3,
+       "endMs": 268596.7
+      },
+      {
+       "text": "and",
+       "startMs": 268596.7,
+       "endMs": 268775.1
+      },
+      {
+       "text": "has",
+       "startMs": 268775.1,
+       "endMs": 268953.5
+      },
+      {
+       "text": "never",
+       "startMs": 268953.5,
+       "endMs": 269221.2
+      },
+      {
+       "text": "defaulted.",
+       "startMs": 269221.2,
+       "endMs": 269941.8
+      },
+      {
+       "text": "Argentina",
+       "startMs": 269941.8,
+       "endMs": 270387.8
+      },
+      {
+       "text": "borrowed",
+       "startMs": 270387.8,
+       "endMs": 270789.3
+      },
+      {
+       "text": "dollars",
+       "startMs": 270789.3,
+       "endMs": 271146.1
+      },
+      {
+       "text": "it",
+       "startMs": 271146.1,
+       "endMs": 271279.9
+      },
+      {
+       "text": "could",
+       "startMs": 271279.9,
+       "endMs": 271547.6
+      },
+      {
+       "text": "not",
+       "startMs": 271547.6,
+       "endMs": 271986.0
+      },
+      {
+       "text": "print",
+       "startMs": 271986.0,
+       "endMs": 272253.6
+      },
+      {
+       "text": "—",
+       "startMs": 272253.6,
+       "endMs": 272342.8
+      },
+      {
+       "text": "and",
+       "startMs": 272342.8,
+       "endMs": 272521.2
+      },
+      {
+       "text": "defaulted",
+       "startMs": 272521.2,
+       "endMs": 272967.3
+      },
+      {
+       "text": "nine",
+       "startMs": 272967.3,
+       "endMs": 273190.3
+      },
+      {
+       "text": "times",
+       "startMs": 273190.3,
+       "endMs": 273457.9
+      },
+      {
+       "text": "since",
+       "startMs": 273457.9,
+       "endMs": 273725.5
+      },
+      {
+       "text": "independence.",
+       "startMs": 273725.5,
+       "endMs": 274670.0
+      }
+     ]
+    },
+    {
+     "sid": 37,
+     "id": "c5e",
+     "chapter": 5,
+     "scene": "char",
+     "clip": "ZO1",
+     "camera": "slow_push_hero",
+     "card": {
+      "type": "stat",
+      "big": "9 TIMES",
+      "ar": "",
+      "en": "Argentina · 9 defaults since independence · 3 since 2001. 1827 · 1890 · 1951 · 1956 · 1982 · 1989 · 2001 · 2014 · 2020."
+     },
+     "startMs": 275020.0,
+     "endMs": 278540.0,
+     "words": [
+      {
+       "text": "Nine",
+       "startMs": 275070.0,
+       "endMs": 275353.6
+      },
+      {
+       "text": "times",
+       "startMs": 275353.6,
+       "endMs": 275694.0
+      },
+      {
+       "text": "since",
+       "startMs": 275694.0,
+       "endMs": 276034.4
+      },
+      {
+       "text": "independence,",
+       "startMs": 276034.4,
+       "endMs": 276828.5
+      },
+      {
+       "text": "three",
+       "startMs": 276828.5,
+       "endMs": 277168.9
+      },
+      {
+       "text": "since",
+       "startMs": 277168.9,
+       "endMs": 277509.3
+      },
+      {
+       "text": "2001",
+       "startMs": 277509.3,
+       "endMs": 277792.9
+      },
+      {
+       "text": "alone.",
+       "startMs": 277792.9,
+       "endMs": 278190.0
+      }
+     ]
+    },
+    {
+     "sid": 38,
+     "id": "c5f",
+     "chapter": 5,
+     "scene": "char",
+     "clip": "ZI5",
+     "camera": "pull_back_reveal",
+     "card": {
+      "type": "term",
+      "ar": "",
+      "en": "GREECE · BORROWS IN EUROS IT DOES NOT CONTROL",
+      "sub_ar": "",
+      "sub_en": "Greece borrows in euros — a currency it uses, but does not control."
+     },
+     "startMs": 278540.0,
+     "endMs": 283030.0,
+     "words": [
+      {
+       "text": "Greece",
+       "startMs": 278580.0,
+       "endMs": 278895.4
+      },
+      {
+       "text": "is",
+       "startMs": 278895.4,
+       "endMs": 279030.5
+      },
+      {
+       "text": "the",
+       "startMs": 279030.5,
+       "endMs": 279210.8
+      },
+      {
+       "text": "middle",
+       "startMs": 279210.8,
+       "endMs": 279526.2
+      },
+      {
+       "text": "case.",
+       "startMs": 279526.2,
+       "endMs": 279796.5
+      },
+      {
+       "text": "It",
+       "startMs": 279796.5,
+       "endMs": 279931.6
+      },
+      {
+       "text": "borrows",
+       "startMs": 279931.6,
+       "endMs": 280292.1
+      },
+      {
+       "text": "in",
+       "startMs": 280292.1,
+       "endMs": 280427.3
+      },
+      {
+       "text": "euros",
+       "startMs": 280427.3,
+       "endMs": 280697.6
+      },
+      {
+       "text": "—",
+       "startMs": 280697.6,
+       "endMs": 280787.7
+      },
+      {
+       "text": "a",
+       "startMs": 280787.7,
+       "endMs": 280877.8
+      },
+      {
+       "text": "currency",
+       "startMs": 280877.8,
+       "endMs": 281283.3
+      },
+      {
+       "text": "it",
+       "startMs": 281283.3,
+       "endMs": 281418.5
+      },
+      {
+       "text": "uses,",
+       "startMs": 281418.5,
+       "endMs": 281688.8
+      },
+      {
+       "text": "but",
+       "startMs": 281688.8,
+       "endMs": 281869.0
+      },
+      {
+       "text": "does",
+       "startMs": 281869.0,
+       "endMs": 282094.3
+      },
+      {
+       "text": "not",
+       "startMs": 282094.3,
+       "endMs": 282274.5
+      },
+      {
+       "text": "control.",
+       "startMs": 282274.5,
+       "endMs": 282680.0
+      }
+     ]
+    },
+    {
+     "sid": 39,
+     "id": "c5g",
+     "chapter": 5,
+     "scene": "char",
+     "clip": "ZI4",
+     "camera": "punch_in",
+     "card": {
+      "type": "term",
+      "ar": "",
+      "en": "NO PRESS · NO DEVALUATION · NO ESCAPE",
+      "sub_ar": "",
+      "sub_en": "No printing press of its own, no devaluation. That is why a euro member could face a default that a yen borrower never would."
+     },
+     "startMs": 283030.0,
+     "endMs": 289200.0,
+     "words": [
+      {
+       "text": "No",
+       "startMs": 283060.0,
+       "endMs": 283189.5
+      },
+      {
+       "text": "printing",
+       "startMs": 283189.5,
+       "endMs": 283578.1
+      },
+      {
+       "text": "press",
+       "startMs": 283578.1,
+       "endMs": 283837.1
+      },
+      {
+       "text": "of",
+       "startMs": 283837.1,
+       "endMs": 283966.7
+      },
+      {
+       "text": "its",
+       "startMs": 283966.7,
+       "endMs": 284139.4
+      },
+      {
+       "text": "own,",
+       "startMs": 284139.4,
+       "endMs": 284355.2
+      },
+      {
+       "text": "no",
+       "startMs": 284355.2,
+       "endMs": 284484.8
+      },
+      {
+       "text": "devaluation.",
+       "startMs": 284484.8,
+       "endMs": 285046.0
+      },
+      {
+       "text": "That",
+       "startMs": 285046.0,
+       "endMs": 285261.9
+      },
+      {
+       "text": "is",
+       "startMs": 285261.9,
+       "endMs": 285741.4
+      },
+      {
+       "text": "why",
+       "startMs": 285741.4,
+       "endMs": 285914.1
+      },
+      {
+       "text": "a",
+       "startMs": 285914.1,
+       "endMs": 286000.5
+      },
+      {
+       "text": "euro",
+       "startMs": 286000.5,
+       "endMs": 286216.3
+      },
+      {
+       "text": "member",
+       "startMs": 286216.3,
+       "endMs": 286518.6
+      },
+      {
+       "text": "could",
+       "startMs": 286518.6,
+       "endMs": 286777.6
+      },
+      {
+       "text": "face",
+       "startMs": 286777.6,
+       "endMs": 286993.5
+      },
+      {
+       "text": "a",
+       "startMs": 286993.5,
+       "endMs": 287079.8
+      },
+      {
+       "text": "default",
+       "startMs": 287079.8,
+       "endMs": 287425.2
+      },
+      {
+       "text": "that",
+       "startMs": 287425.2,
+       "endMs": 287641.1
+      },
+      {
+       "text": "a",
+       "startMs": 287641.1,
+       "endMs": 287727.5
+      },
+      {
+       "text": "yen",
+       "startMs": 287727.5,
+       "endMs": 287900.2
+      },
+      {
+       "text": "borrower",
+       "startMs": 287900.2,
+       "endMs": 288288.7
+      },
+      {
+       "text": "never",
+       "startMs": 288288.7,
+       "endMs": 288547.8
+      },
+      {
+       "text": "would.",
+       "startMs": 288547.8,
+       "endMs": 288850.0
+      }
+     ]
+    },
+    {
+     "sid": 40,
+     "id": "c5h",
+     "chapter": 5,
+     "scene": "char",
+     "clip": "ZI1",
+     "camera": "pull_back_reveal",
+     "card": {
+      "type": "takeaway",
+      "ar": "",
+      "en": "BORROW IN WHAT YOU PRINT — OR THE MARKET OWNS YOU"
+     },
+     "startMs": 289200.0,
+     "endMs": 293300.0,
+     "words": [
+      {
+       "text": "Same",
+       "startMs": 289230.0,
+       "endMs": 289440.7
+      },
+      {
+       "text": "problem,",
+       "startMs": 289440.7,
+       "endMs": 289819.9
+      },
+      {
+       "text": "opposite",
+       "startMs": 289819.9,
+       "endMs": 290449.1
+      },
+      {
+       "text": "outcomes.",
+       "startMs": 290449.1,
+       "endMs": 290870.4
+      },
+      {
+       "text": "The",
+       "startMs": 290870.4,
+       "endMs": 291348.9
+      },
+      {
+       "text": "currency",
+       "startMs": 291348.9,
+       "endMs": 291728.1
+      },
+      {
+       "text": "decides",
+       "startMs": 291728.1,
+       "endMs": 292065.2
+      },
+      {
+       "text": "who",
+       "startMs": 292065.2,
+       "endMs": 292233.7
+      },
+      {
+       "text": "gets",
+       "startMs": 292233.7,
+       "endMs": 292444.4
+      },
+      {
+       "text": "to",
+       "startMs": 292444.4,
+       "endMs": 292570.8
+      },
+      {
+       "text": "survive.",
+       "startMs": 292570.8,
+       "endMs": 292950.0
+      }
+     ]
+    },
+    {
+     "sid": 41,
+     "id": "c6a",
+     "chapter": 6,
+     "scene": "char",
+     "clip": "ZO3",
+     "camera": "drift_left",
+     "card": {
+      "type": "chapter",
+      "n": 6,
+      "ar": "",
+      "en": "When nations stop paying"
+     },
+     "startMs": 293300.0,
+     "endMs": 297460.0,
+     "words": [
+      {
+       "text": "Chapter",
+       "startMs": 293380.0,
+       "endMs": 293792.7
+      },
+      {
+       "text": "six:",
+       "startMs": 293792.7,
+       "endMs": 294050.6
+      },
+      {
+       "text": "when",
+       "startMs": 294050.6,
+       "endMs": 294308.6
+      },
+      {
+       "text": "nations",
+       "startMs": 294308.6,
+       "endMs": 294721.3
+      },
+      {
+       "text": "stop",
+       "startMs": 294721.3,
+       "endMs": 294979.2
+      },
+      {
+       "text": "paying",
+       "startMs": 294979.2,
+       "endMs": 295340.3
+      },
+      {
+       "text": "—",
+       "startMs": 295340.3,
+       "endMs": 295443.5
+      },
+      {
+       "text": "Greece,",
+       "startMs": 295443.5,
+       "endMs": 295856.2
+      },
+      {
+       "text": "and",
+       "startMs": 295856.2,
+       "endMs": 296062.5
+      },
+      {
+       "text": "Argentina.",
+       "startMs": 296062.5,
+       "endMs": 297110.0
+      }
+     ]
+    },
+    {
+     "sid": 42,
+     "id": "c6b",
+     "chapter": 6,
+     "scene": "char",
+     "clip": "ZI2",
+     "camera": "push_in",
+     "card": {
+      "type": "stat",
+      "big": "€206B",
+      "ar": "",
+      "en": "Greece · Mar 2012 · €206B on the table — the biggest sovereign restructuring in history."
+     },
+     "startMs": 297460.0,
+     "endMs": 303820.0,
+     "words": [
+      {
+       "text": "Greece,",
+       "startMs": 297490.0,
+       "endMs": 297897.1
+      },
+      {
+       "text": "March",
+       "startMs": 297897.1,
+       "endMs": 298202.4
+      },
+      {
+       "text": "2012",
+       "startMs": 298202.4,
+       "endMs": 298456.8
+      },
+      {
+       "text": "—",
+       "startMs": 298456.8,
+       "endMs": 298558.6
+      },
+      {
+       "text": "the",
+       "startMs": 298558.6,
+       "endMs": 298762.1
+      },
+      {
+       "text": "biggest",
+       "startMs": 298762.1,
+       "endMs": 299169.2
+      },
+      {
+       "text": "sovereign",
+       "startMs": 299169.2,
+       "endMs": 299678.1
+      },
+      {
+       "text": "restructuring",
+       "startMs": 299678.1,
+       "endMs": 300390.4
+      },
+      {
+       "text": "in",
+       "startMs": 300390.4,
+       "endMs": 300543.1
+      },
+      {
+       "text": "history:",
+       "startMs": 300543.1,
+       "endMs": 301001.1
+      },
+      {
+       "text": "two",
+       "startMs": 301001.1,
+       "endMs": 301434.6
+      },
+      {
+       "text": "hundred",
+       "startMs": 301434.6,
+       "endMs": 301841.7
+      },
+      {
+       "text": "and",
+       "startMs": 301841.7,
+       "endMs": 302045.2
+      },
+      {
+       "text": "six",
+       "startMs": 302045.2,
+       "endMs": 302248.8
+      },
+      {
+       "text": "billion",
+       "startMs": 302248.8,
+       "endMs": 302655.8
+      },
+      {
+       "text": "euros",
+       "startMs": 302655.8,
+       "endMs": 302961.2
+      },
+      {
+       "text": "of",
+       "startMs": 302961.2,
+       "endMs": 303113.8
+      },
+      {
+       "text": "bonds.",
+       "startMs": 303113.8,
+       "endMs": 303470.0
+      }
+     ]
+    },
+    {
+     "sid": 43,
+     "id": "c6c",
+     "chapter": 6,
+     "scene": "char",
+     "clip": "ZO5",
+     "camera": "pull_back_reveal",
+     "card": {
+      "type": "stat",
+      "big": "−53.5%",
+      "ar": "",
+      "en": "−53.5% haircut · ~€107B written off."
+     },
+     "startMs": 303820.0,
+     "endMs": 310190.0,
+     "words": [
+      {
+       "text": "The",
+       "startMs": 303850.0,
+       "endMs": 304036.3
+      },
+      {
+       "text": "deal:",
+       "startMs": 304036.3,
+       "endMs": 304315.8
+      },
+      {
+       "text": "a",
+       "startMs": 304315.8,
+       "endMs": 304409.0
+      },
+      {
+       "text": "fifty-three",
+       "startMs": 304409.0,
+       "endMs": 304967.9
+      },
+      {
+       "text": "point",
+       "startMs": 304967.9,
+       "endMs": 305247.4
+      },
+      {
+       "text": "five",
+       "startMs": 305247.4,
+       "endMs": 305480.3
+      },
+      {
+       "text": "percent",
+       "startMs": 305480.3,
+       "endMs": 305853.0
+      },
+      {
+       "text": "cut",
+       "startMs": 305853.0,
+       "endMs": 306039.3
+      },
+      {
+       "text": "in",
+       "startMs": 306039.3,
+       "endMs": 306179.1
+      },
+      {
+       "text": "face",
+       "startMs": 306179.1,
+       "endMs": 306412.0
+      },
+      {
+       "text": "value,",
+       "startMs": 306412.0,
+       "endMs": 306738.0
+      },
+      {
+       "text": "about",
+       "startMs": 306738.0,
+       "endMs": 307017.5
+      },
+      {
+       "text": "one",
+       "startMs": 307017.5,
+       "endMs": 307203.8
+      },
+      {
+       "text": "hundred",
+       "startMs": 307203.8,
+       "endMs": 307576.5
+      },
+      {
+       "text": "and",
+       "startMs": 307576.5,
+       "endMs": 307762.8
+      },
+      {
+       "text": "seven",
+       "startMs": 307762.8,
+       "endMs": 308042.3
+      },
+      {
+       "text": "billion",
+       "startMs": 308042.3,
+       "endMs": 308415.0
+      },
+      {
+       "text": "euros",
+       "startMs": 308415.0,
+       "endMs": 308694.4
+      },
+      {
+       "text": "written",
+       "startMs": 308694.4,
+       "endMs": 309607.1
+      },
+      {
+       "text": "off.",
+       "startMs": 309607.1,
+       "endMs": 309840.0
+      }
+     ]
+    },
+    {
+     "sid": 44,
+     "id": "c6d",
+     "chapter": 6,
+     "scene": "char",
+     "clip": "ZI4",
+     "camera": "push_in_tight",
+     "card": {
+      "type": "stat",
+      "big": "96.9%",
+      "ar": "",
+      "en": "96.9% participation · debt cut in half."
+     },
+     "startMs": 310190.0,
+     "endMs": 314240.0,
+     "words": [
+      {
+       "text": "Ninety-six",
+       "startMs": 310220.0,
+       "endMs": 310706.4
+      },
+      {
+       "text": "point",
+       "startMs": 310706.4,
+       "endMs": 310971.7
+      },
+      {
+       "text": "nine",
+       "startMs": 310971.7,
+       "endMs": 311192.8
+      },
+      {
+       "text": "percent",
+       "startMs": 311192.8,
+       "endMs": 311546.5
+      },
+      {
+       "text": "took",
+       "startMs": 311546.5,
+       "endMs": 311767.6
+      },
+      {
+       "text": "part,",
+       "startMs": 311767.6,
+       "endMs": 312032.9
+      },
+      {
+       "text": "after",
+       "startMs": 312032.9,
+       "endMs": 312298.2
+      },
+      {
+       "text": "new",
+       "startMs": 312298.2,
+       "endMs": 312475.1
+      },
+      {
+       "text": "clauses",
+       "startMs": 312475.1,
+       "endMs": 312828.8
+      },
+      {
+       "text": "forced",
+       "startMs": 312828.8,
+       "endMs": 313138.3
+      },
+      {
+       "text": "the",
+       "startMs": 313138.3,
+       "endMs": 313315.2
+      },
+      {
+       "text": "holdouts",
+       "startMs": 313315.2,
+       "endMs": 313713.1
+      },
+      {
+       "text": "in.",
+       "startMs": 313713.1,
+       "endMs": 313890.0
+      }
+     ]
+    },
+    {
+     "sid": 45,
+     "id": "c6e",
+     "chapter": 6,
+     "scene": "char",
+     "clip": "ZI3",
+     "camera": "drift_left",
+     "card": {
+      "type": "term",
+      "ar": "",
+      "en": "REAL LOSS · 59–65% IN PRESENT VALUE",
+      "sub_ar": "",
+      "sub_en": "The real loss was worse than the headline — between 59% and 65% in present-value terms."
+     },
+     "startMs": 314240.0,
+     "endMs": 319430.0,
+     "words": [
+      {
+       "text": "But",
+       "startMs": 314270.0,
+       "endMs": 314438.8
+      },
+      {
+       "text": "the",
+       "startMs": 314438.8,
+       "endMs": 314607.5
+      },
+      {
+       "text": "real",
+       "startMs": 314607.5,
+       "endMs": 314818.5
+      },
+      {
+       "text": "loss",
+       "startMs": 314818.5,
+       "endMs": 315029.5
+      },
+      {
+       "text": "was",
+       "startMs": 315029.5,
+       "endMs": 315198.2
+      },
+      {
+       "text": "worse",
+       "startMs": 315198.2,
+       "endMs": 315451.4
+      },
+      {
+       "text": "than",
+       "startMs": 315451.4,
+       "endMs": 315662.4
+      },
+      {
+       "text": "the",
+       "startMs": 315662.4,
+       "endMs": 315831.1
+      },
+      {
+       "text": "headline",
+       "startMs": 315831.1,
+       "endMs": 316210.9
+      },
+      {
+       "text": "—",
+       "startMs": 316210.9,
+       "endMs": 316295.3
+      },
+      {
+       "text": "between",
+       "startMs": 316295.3,
+       "endMs": 316632.8
+      },
+      {
+       "text": "fifty-nine",
+       "startMs": 316632.8,
+       "endMs": 317096.9
+      },
+      {
+       "text": "and",
+       "startMs": 317096.9,
+       "endMs": 317265.7
+      },
+      {
+       "text": "sixty-five",
+       "startMs": 317265.7,
+       "endMs": 317729.8
+      },
+      {
+       "text": "percent",
+       "startMs": 317729.8,
+       "endMs": 318067.4
+      },
+      {
+       "text": "in",
+       "startMs": 318067.4,
+       "endMs": 318193.9
+      },
+      {
+       "text": "present-value",
+       "startMs": 318193.9,
+       "endMs": 318784.6
+      },
+      {
+       "text": "terms.",
+       "startMs": 318784.6,
+       "endMs": 319080.0
+      }
+     ]
+    },
+    {
+     "sid": 46,
+     "id": "c6f",
+     "chapter": 6,
+     "scene": "char",
+     "clip": "ZO3",
+     "camera": "slow_push_hero",
+     "card": {
+      "type": "stat",
+      "big": "$81.8B",
+      "ar": "",
+      "en": "Argentina · Dec 2001 · $81.8B + $20.8B past-due interest."
+     },
+     "startMs": 319430.0,
+     "endMs": 325750.0,
+     "words": [
+      {
+       "text": "Argentina,",
+       "startMs": 319460.0,
+       "endMs": 320005.1
+      },
+      {
+       "text": "December",
+       "startMs": 320005.1,
+       "endMs": 320451.2
+      },
+      {
+       "text": "2001",
+       "startMs": 320451.2,
+       "endMs": 320698.9
+      },
+      {
+       "text": "—",
+       "startMs": 320698.9,
+       "endMs": 320798.1
+      },
+      {
+       "text": "then",
+       "startMs": 320798.1,
+       "endMs": 321045.8
+      },
+      {
+       "text": "the",
+       "startMs": 321045.8,
+       "endMs": 321244.1
+      },
+      {
+       "text": "largest",
+       "startMs": 321244.1,
+       "endMs": 321640.5
+      },
+      {
+       "text": "default",
+       "startMs": 321640.5,
+       "endMs": 322037.0
+      },
+      {
+       "text": "in",
+       "startMs": 322037.0,
+       "endMs": 322185.7
+      },
+      {
+       "text": "history:",
+       "startMs": 322185.7,
+       "endMs": 322631.7
+      },
+      {
+       "text": "eighty-one",
+       "startMs": 322631.7,
+       "endMs": 323516.8
+      },
+      {
+       "text": "point",
+       "startMs": 323516.8,
+       "endMs": 323814.2
+      },
+      {
+       "text": "eight",
+       "startMs": 323814.2,
+       "endMs": 324111.5
+      },
+      {
+       "text": "billion",
+       "startMs": 324111.5,
+       "endMs": 324508.0
+      },
+      {
+       "text": "dollars",
+       "startMs": 324508.0,
+       "endMs": 324904.4
+      },
+      {
+       "text": "of",
+       "startMs": 324904.4,
+       "endMs": 325053.1
+      },
+      {
+       "text": "bonds.",
+       "startMs": 325053.1,
+       "endMs": 325400.0
+      }
+     ]
+    },
+    {
+     "sid": 47,
+     "id": "c6g",
+     "chapter": 6,
+     "scene": "char",
+     "clip": "ZI1",
+     "camera": "push_in_tight",
+     "card": {
+      "type": "term",
+      "ar": "",
+      "en": "5 PRESIDENTS IN 2 WEEKS · ACCOUNTS FROZEN",
+      "sub_ar": "",
+      "sub_en": "A country that could not pay, and a people who could not get their money."
+     },
+     "startMs": 325750.0,
+     "endMs": 331640.0,
+     "words": [
+      {
+       "text": "Five",
+       "startMs": 325780.0,
+       "endMs": 325987.1
+      },
+      {
+       "text": "presidents",
+       "startMs": 325987.1,
+       "endMs": 326442.9
+      },
+      {
+       "text": "in",
+       "startMs": 326442.9,
+       "endMs": 326567.1
+      },
+      {
+       "text": "under",
+       "startMs": 326567.1,
+       "endMs": 326815.7
+      },
+      {
+       "text": "two",
+       "startMs": 326815.7,
+       "endMs": 326981.4
+      },
+      {
+       "text": "weeks,",
+       "startMs": 326981.4,
+       "endMs": 327271.4
+      },
+      {
+       "text": "bank",
+       "startMs": 327271.4,
+       "endMs": 327478.6
+      },
+      {
+       "text": "accounts",
+       "startMs": 327478.6,
+       "endMs": 327851.4
+      },
+      {
+       "text": "frozen",
+       "startMs": 327851.4,
+       "endMs": 328141.4
+      },
+      {
+       "text": "—",
+       "startMs": 328141.4,
+       "endMs": 328224.3
+      },
+      {
+       "text": "a",
+       "startMs": 328224.3,
+       "endMs": 328307.1
+      },
+      {
+       "text": "country",
+       "startMs": 328307.1,
+       "endMs": 328638.6
+      },
+      {
+       "text": "that",
+       "startMs": 328638.6,
+       "endMs": 328845.7
+      },
+      {
+       "text": "could",
+       "startMs": 328845.7,
+       "endMs": 329094.3
+      },
+      {
+       "text": "not",
+       "startMs": 329094.3,
+       "endMs": 329260.0
+      },
+      {
+       "text": "pay,",
+       "startMs": 329260.0,
+       "endMs": 329467.1
+      },
+      {
+       "text": "and",
+       "startMs": 329467.1,
+       "endMs": 329632.9
+      },
+      {
+       "text": "a",
+       "startMs": 329632.9,
+       "endMs": 329715.7
+      },
+      {
+       "text": "people",
+       "startMs": 329715.7,
+       "endMs": 330005.7
+      },
+      {
+       "text": "who",
+       "startMs": 330005.7,
+       "endMs": 330171.4
+      },
+      {
+       "text": "could",
+       "startMs": 330171.4,
+       "endMs": 330420.0
+      },
+      {
+       "text": "not",
+       "startMs": 330420.0,
+       "endMs": 330585.7
+      },
+      {
+       "text": "get",
+       "startMs": 330585.7,
+       "endMs": 330751.4
+      },
+      {
+       "text": "their",
+       "startMs": 330751.4,
+       "endMs": 331000.0
+      },
+      {
+       "text": "money.",
+       "startMs": 331000.0,
+       "endMs": 331290.0
+      }
+     ]
+    },
+    {
+     "sid": 48,
+     "id": "c6h",
+     "chapter": 6,
+     "scene": "full",
+     "clip": "ZO2",
+     "camera": "drift_left",
+     "card": {
+      "type": "timeline",
+      "title_ar": "",
+      "title_en": "Argentina: restructure, sue, default again",
+      "events": [
+       [
+        "2005",
+        "",
+        "~65% haircut"
+       ],
+       [
+        "2010",
+        "",
+        "~65% haircut"
+       ],
+       [
+        "2014",
+        "",
+        "2nd default"
+       ],
+       [
+        "2016",
+        "",
+        "Settled"
+       ],
+       [
+        "2020",
+        "",
+        "9th default"
+       ]
+      ]
+     },
+     "startMs": 331640.0,
+     "endMs": 345870.0,
+     "words": [
+      {
+       "text": "Argentina",
+       "startMs": 331670.0,
+       "endMs": 332246.4
+      },
+      {
+       "text": "restructured",
+       "startMs": 332246.4,
+       "endMs": 332995.8
+      },
+      {
+       "text": "in",
+       "startMs": 332995.8,
+       "endMs": 333168.8
+      },
+      {
+       "text": "2005",
+       "startMs": 333168.8,
+       "endMs": 333457.0
+      },
+      {
+       "text": "and",
+       "startMs": 333457.0,
+       "endMs": 333687.5
+      },
+      {
+       "text": "2010",
+       "startMs": 333687.5,
+       "endMs": 333975.8
+      },
+      {
+       "text": "at",
+       "startMs": 333975.8,
+       "endMs": 334148.7
+      },
+      {
+       "text": "cuts",
+       "startMs": 334148.7,
+       "endMs": 334686.9
+      },
+      {
+       "text": "of",
+       "startMs": 334686.9,
+       "endMs": 334859.9
+      },
+      {
+       "text": "about",
+       "startMs": 334859.9,
+       "endMs": 335205.7
+      },
+      {
+       "text": "sixty-five",
+       "startMs": 335205.7,
+       "endMs": 335839.8
+      },
+      {
+       "text": "percent.",
+       "startMs": 335839.8,
+       "endMs": 336768.6
+      },
+      {
+       "text": "Holdouts",
+       "startMs": 336768.6,
+       "endMs": 337287.4
+      },
+      {
+       "text": "sued",
+       "startMs": 337287.4,
+       "endMs": 337575.6
+      },
+      {
+       "text": "in",
+       "startMs": 337575.6,
+       "endMs": 337748.6
+      },
+      {
+       "text": "New",
+       "startMs": 337748.6,
+       "endMs": 337979.1
+      },
+      {
+       "text": "York",
+       "startMs": 337979.1,
+       "endMs": 338267.4
+      },
+      {
+       "text": "and",
+       "startMs": 338267.4,
+       "endMs": 338497.9
+      },
+      {
+       "text": "forced",
+       "startMs": 338497.9,
+       "endMs": 338901.4
+      },
+      {
+       "text": "a",
+       "startMs": 338901.4,
+       "endMs": 339016.7
+      },
+      {
+       "text": "second",
+       "startMs": 339016.7,
+       "endMs": 339420.2
+      },
+      {
+       "text": "default",
+       "startMs": 339420.2,
+       "endMs": 339881.4
+      },
+      {
+       "text": "in",
+       "startMs": 339881.4,
+       "endMs": 340054.3
+      },
+      {
+       "text": "2014",
+       "startMs": 340054.3,
+       "endMs": 340342.5
+      },
+      {
+       "text": "—",
+       "startMs": 340342.5,
+       "endMs": 340457.8
+      },
+      {
+       "text": "settled",
+       "startMs": 340457.8,
+       "endMs": 340919.0
+      },
+      {
+       "text": "in",
+       "startMs": 340919.0,
+       "endMs": 341091.9
+      },
+      {
+       "text": "2016",
+       "startMs": 341091.9,
+       "endMs": 341640.1
+      },
+      {
+       "text": "—",
+       "startMs": 341640.1,
+       "endMs": 341755.4
+      },
+      {
+       "text": "and",
+       "startMs": 341755.4,
+       "endMs": 341986.0
+      },
+      {
+       "text": "defaulted",
+       "startMs": 341986.0,
+       "endMs": 342562.5
+      },
+      {
+       "text": "again",
+       "startMs": 342562.5,
+       "endMs": 342908.3
+      },
+      {
+       "text": "in",
+       "startMs": 342908.3,
+       "endMs": 343081.3
+      },
+      {
+       "text": "May",
+       "startMs": 343081.3,
+       "endMs": 343311.8
+      },
+      {
+       "text": "2020,",
+       "startMs": 343311.8,
+       "endMs": 343657.7
+      },
+      {
+       "text": "the",
+       "startMs": 343657.7,
+       "endMs": 343888.3
+      },
+      {
+       "text": "ninth",
+       "startMs": 343888.3,
+       "endMs": 345174.1
+      },
+      {
+       "text": "time.",
+       "startMs": 345174.1,
+       "endMs": 345520.0
+      }
+     ]
+    },
+    {
+     "sid": 49,
+     "id": "c6i",
+     "chapter": 6,
+     "scene": "char",
+     "clip": "ZO4",
+     "camera": "slow_push_hero",
+     "card": {
+      "type": "stat",
+      "big": "54.8¢",
+      "ar": "",
+      "en": "2020 · ~$65B · 54.8¢ on the dollar · 99% taking part."
+     },
+     "startMs": 345870.0,
+     "endMs": 352360.0,
+     "words": [
+      {
+       "text": "The",
+       "startMs": 345990.0,
+       "endMs": 346144.6
+      },
+      {
+       "text": "ninth",
+       "startMs": 346144.6,
+       "endMs": 346376.6
+      },
+      {
+       "text": "default",
+       "startMs": 346376.6,
+       "endMs": 346685.8
+      },
+      {
+       "text": "restructured",
+       "startMs": 346685.8,
+       "endMs": 347188.4
+      },
+      {
+       "text": "about",
+       "startMs": 347188.4,
+       "endMs": 347420.3
+      },
+      {
+       "text": "sixty-five",
+       "startMs": 347420.3,
+       "endMs": 347845.6
+      },
+      {
+       "text": "billion",
+       "startMs": 347845.6,
+       "endMs": 348154.8
+      },
+      {
+       "text": "dollars",
+       "startMs": 348154.8,
+       "endMs": 348464.1
+      },
+      {
+       "text": "at",
+       "startMs": 348464.1,
+       "endMs": 348580.1
+      },
+      {
+       "text": "fifty-four",
+       "startMs": 348580.1,
+       "endMs": 349005.3
+      },
+      {
+       "text": "point",
+       "startMs": 349005.3,
+       "endMs": 349237.2
+      },
+      {
+       "text": "eight",
+       "startMs": 349237.2,
+       "endMs": 349469.2
+      },
+      {
+       "text": "cents",
+       "startMs": 349469.2,
+       "endMs": 349701.1
+      },
+      {
+       "text": "on",
+       "startMs": 349701.1,
+       "endMs": 349817.1
+      },
+      {
+       "text": "the",
+       "startMs": 349817.1,
+       "endMs": 349971.7
+      },
+      {
+       "text": "dollar,",
+       "startMs": 349971.7,
+       "endMs": 350281.0
+      },
+      {
+       "text": "with",
+       "startMs": 350281.0,
+       "endMs": 350734.3
+      },
+      {
+       "text": "ninety-nine",
+       "startMs": 350734.3,
+       "endMs": 351198.2
+      },
+      {
+       "text": "percent",
+       "startMs": 351198.2,
+       "endMs": 351507.4
+      },
+      {
+       "text": "taking",
+       "startMs": 351507.4,
+       "endMs": 351778.1
+      },
+      {
+       "text": "part.",
+       "startMs": 351778.1,
+       "endMs": 352010.0
+      }
+     ]
+    },
+    {
+     "sid": 50,
+     "id": "c6j",
+     "chapter": 6,
+     "scene": "char",
+     "clip": "ZO5",
+     "camera": "push_in",
+     "card": {
+      "type": "term",
+      "ar": "",
+      "en": "A HAIRCUT FIXES THE STOCK, NEVER THE FLOW",
+      "sub_ar": "",
+      "sub_en": "Argentina restructured — and borrowed again. Greece's ratio barely moved, because the economy shrank."
+     },
+     "startMs": 352360.0,
+     "endMs": 359550.0,
+     "words": [
+      {
+       "text": "A",
+       "startMs": 352470.0,
+       "endMs": 352551.6
+      },
+      {
+       "text": "restructuring",
+       "startMs": 352551.6,
+       "endMs": 353122.7
+      },
+      {
+       "text": "fixes",
+       "startMs": 353122.7,
+       "endMs": 353367.5
+      },
+      {
+       "text": "the",
+       "startMs": 353367.5,
+       "endMs": 353530.7
+      },
+      {
+       "text": "stock,",
+       "startMs": 353530.7,
+       "endMs": 353816.2
+      },
+      {
+       "text": "never",
+       "startMs": 353816.2,
+       "endMs": 354061.0
+      },
+      {
+       "text": "the",
+       "startMs": 354061.0,
+       "endMs": 354224.2
+      },
+      {
+       "text": "flow.",
+       "startMs": 354224.2,
+       "endMs": 354468.9
+      },
+      {
+       "text": "Argentina",
+       "startMs": 354468.9,
+       "endMs": 355126.9
+      },
+      {
+       "text": "restructured",
+       "startMs": 355126.9,
+       "endMs": 355657.2
+      },
+      {
+       "text": "—",
+       "startMs": 355657.2,
+       "endMs": 355738.8
+      },
+      {
+       "text": "and",
+       "startMs": 355738.8,
+       "endMs": 355902.0
+      },
+      {
+       "text": "borrowed",
+       "startMs": 355902.0,
+       "endMs": 356269.1
+      },
+      {
+       "text": "again.",
+       "startMs": 356269.1,
+       "endMs": 356554.7
+      },
+      {
+       "text": "Greece's",
+       "startMs": 356554.7,
+       "endMs": 357241.9
+      },
+      {
+       "text": "ratio",
+       "startMs": 357241.9,
+       "endMs": 357486.6
+      },
+      {
+       "text": "barely",
+       "startMs": 357486.6,
+       "endMs": 357772.2
+      },
+      {
+       "text": "moved,",
+       "startMs": 357772.2,
+       "endMs": 358057.7
+      },
+      {
+       "text": "because",
+       "startMs": 358057.7,
+       "endMs": 358384.1
+      },
+      {
+       "text": "the",
+       "startMs": 358384.1,
+       "endMs": 358547.3
+      },
+      {
+       "text": "economy",
+       "startMs": 358547.3,
+       "endMs": 358873.6
+      },
+      {
+       "text": "shrank.",
+       "startMs": 358873.6,
+       "endMs": 359200.0
+      }
+     ]
+    },
+    {
+     "sid": 51,
+     "id": "c6k",
+     "chapter": 6,
+     "scene": "char",
+     "clip": "ZI2",
+     "camera": "pull_back_reveal",
+     "card": {
+      "type": "takeaway",
+      "ar": "",
+      "en": "GREECE −53.5% · ARGENTINA ×9 · A HAIRCUT IS A PAUSE, NOT A CURE"
+     },
+     "startMs": 359550.0,
+     "endMs": 363780.0,
+     "words": [
+      {
+       "text": "A",
+       "startMs": 359580.0,
+       "endMs": 359682.6
+      },
+      {
+       "text": "haircut",
+       "startMs": 359682.6,
+       "endMs": 360093.1
+      },
+      {
+       "text": "without",
+       "startMs": 360093.1,
+       "endMs": 360503.6
+      },
+      {
+       "text": "fixing",
+       "startMs": 360503.6,
+       "endMs": 360862.8
+      },
+      {
+       "text": "the",
+       "startMs": 360862.8,
+       "endMs": 361068.0
+      },
+      {
+       "text": "deficit",
+       "startMs": 361068.0,
+       "endMs": 361478.5
+      },
+      {
+       "text": "is",
+       "startMs": 361478.5,
+       "endMs": 361632.5
+      },
+      {
+       "text": "a",
+       "startMs": 361632.5,
+       "endMs": 361735.1
+      },
+      {
+       "text": "pause,",
+       "startMs": 361735.1,
+       "endMs": 362094.3
+      },
+      {
+       "text": "not",
+       "startMs": 362094.3,
+       "endMs": 362299.5
+      },
+      {
+       "text": "a",
+       "startMs": 362299.5,
+       "endMs": 362402.1
+      },
+      {
+       "text": "cure.",
+       "startMs": 362402.1,
+       "endMs": 363430.0
+      }
+     ]
+    },
+    {
+     "sid": 52,
+     "id": "c7a",
+     "chapter": 7,
+     "scene": "char",
+     "clip": "ZO1",
+     "camera": "drift_right",
+     "card": {
+      "type": "chapter",
+      "n": 7,
+      "ar": "",
+      "en": "Printing: fix or trap?"
+     },
+     "startMs": 363780.0,
+     "endMs": 373490.0,
+     "words": [
+      {
+       "text": "Chapter",
+       "startMs": 363810.0,
+       "endMs": 364166.6
+      },
+      {
+       "text": "seven:",
+       "startMs": 364166.6,
+       "endMs": 364798.5
+      },
+      {
+       "text": "printing",
+       "startMs": 364798.5,
+       "endMs": 365199.7
+      },
+      {
+       "text": "—",
+       "startMs": 365199.7,
+       "endMs": 365288.8
+      },
+      {
+       "text": "fix",
+       "startMs": 365288.8,
+       "endMs": 365467.1
+      },
+      {
+       "text": "or",
+       "startMs": 365467.1,
+       "endMs": 365600.8
+      },
+      {
+       "text": "trap?",
+       "startMs": 365600.8,
+       "endMs": 365868.2
+      },
+      {
+       "text": "Printing",
+       "startMs": 365868.2,
+       "endMs": 366729.4
+      },
+      {
+       "text": "pays",
+       "startMs": 366729.4,
+       "endMs": 366952.2
+      },
+      {
+       "text": "the",
+       "startMs": 366952.2,
+       "endMs": 367130.5
+      },
+      {
+       "text": "debt",
+       "startMs": 367130.5,
+       "endMs": 367353.3
+      },
+      {
+       "text": "in",
+       "startMs": 367353.3,
+       "endMs": 367487.0
+      },
+      {
+       "text": "nominal",
+       "startMs": 367487.0,
+       "endMs": 367843.6
+      },
+      {
+       "text": "terms,",
+       "startMs": 367843.6,
+       "endMs": 368155.6
+      },
+      {
+       "text": "and",
+       "startMs": 368155.6,
+       "endMs": 368333.9
+      },
+      {
+       "text": "taxes",
+       "startMs": 368333.9,
+       "endMs": 368601.3
+      },
+      {
+       "text": "everyone",
+       "startMs": 368601.3,
+       "endMs": 369002.4
+      },
+      {
+       "text": "who",
+       "startMs": 369002.4,
+       "endMs": 369180.7
+      },
+      {
+       "text": "holds",
+       "startMs": 369180.7,
+       "endMs": 369448.1
+      },
+      {
+       "text": "the",
+       "startMs": 369448.1,
+       "endMs": 369626.4
+      },
+      {
+       "text": "currency",
+       "startMs": 369626.4,
+       "endMs": 370287.5
+      },
+      {
+       "text": "—",
+       "startMs": 370287.5,
+       "endMs": 370376.7
+      },
+      {
+       "text": "silently,",
+       "startMs": 370376.7,
+       "endMs": 370822.4
+      },
+      {
+       "text": "through",
+       "startMs": 370822.4,
+       "endMs": 371178.9
+      },
+      {
+       "text": "inflation,",
+       "startMs": 371178.9,
+       "endMs": 371669.2
+      },
+      {
+       "text": "the",
+       "startMs": 371669.2,
+       "endMs": 371847.5
+      },
+      {
+       "text": "hidden",
+       "startMs": 371847.5,
+       "endMs": 372159.5
+      },
+      {
+       "text": "tax",
+       "startMs": 372159.5,
+       "endMs": 372337.7
+      },
+      {
+       "text": "from",
+       "startMs": 372337.7,
+       "endMs": 372560.6
+      },
+      {
+       "text": "episode",
+       "startMs": 372560.6,
+       "endMs": 372917.2
+      },
+      {
+       "text": "one.",
+       "startMs": 372917.2,
+       "endMs": 373140.0
+      }
+     ]
+    },
+    {
+     "sid": 53,
+     "id": "c7b",
+     "chapter": 7,
+     "scene": "char",
+     "clip": "ZI5",
+     "camera": "pull_back_reveal",
+     "card": {
+      "type": "term",
+      "ar": "",
+      "en": "POST-WWII · DEBT >100% OF GDP · GROWN AWAY",
+      "sub_ar": "",
+      "sub_en": "After WWII, America and Britain carried debt above 100% of GDP — and inflated and grew it away over decades."
+     },
+     "startMs": 373490.0,
+     "endMs": 381970.0,
+     "words": [
+      {
+       "text": "Sometimes",
+       "startMs": 373560.0,
+       "endMs": 374063.8
+      },
+      {
+       "text": "it",
+       "startMs": 374063.8,
+       "endMs": 374214.9
+      },
+      {
+       "text": "works:",
+       "startMs": 374214.9,
+       "endMs": 374567.5
+      },
+      {
+       "text": "after",
+       "startMs": 374567.5,
+       "endMs": 374869.8
+      },
+      {
+       "text": "the",
+       "startMs": 374869.8,
+       "endMs": 375071.2
+      },
+      {
+       "text": "Second",
+       "startMs": 375071.2,
+       "endMs": 375423.9
+      },
+      {
+       "text": "World",
+       "startMs": 375423.9,
+       "endMs": 375726.1
+      },
+      {
+       "text": "War,",
+       "startMs": 375726.1,
+       "endMs": 375978.0
+      },
+      {
+       "text": "America",
+       "startMs": 375978.0,
+       "endMs": 376381.0
+      },
+      {
+       "text": "and",
+       "startMs": 376381.0,
+       "endMs": 376582.5
+      },
+      {
+       "text": "Britain",
+       "startMs": 376582.5,
+       "endMs": 376985.5
+      },
+      {
+       "text": "carried",
+       "startMs": 376985.5,
+       "endMs": 377388.5
+      },
+      {
+       "text": "debt",
+       "startMs": 377388.5,
+       "endMs": 377640.4
+      },
+      {
+       "text": "above",
+       "startMs": 377640.4,
+       "endMs": 377942.6
+      },
+      {
+       "text": "one",
+       "startMs": 377942.6,
+       "endMs": 378144.1
+      },
+      {
+       "text": "hundred",
+       "startMs": 378144.1,
+       "endMs": 378547.1
+      },
+      {
+       "text": "percent",
+       "startMs": 378547.1,
+       "endMs": 378950.1
+      },
+      {
+       "text": "of",
+       "startMs": 378950.1,
+       "endMs": 379101.3
+      },
+      {
+       "text": "GDP",
+       "startMs": 379101.3,
+       "endMs": 379302.8
+      },
+      {
+       "text": "—",
+       "startMs": 379302.8,
+       "endMs": 379403.5
+      },
+      {
+       "text": "and",
+       "startMs": 379403.5,
+       "endMs": 379605.0
+      },
+      {
+       "text": "inflated",
+       "startMs": 379605.0,
+       "endMs": 380058.4
+      },
+      {
+       "text": "and",
+       "startMs": 380058.4,
+       "endMs": 380259.9
+      },
+      {
+       "text": "grew",
+       "startMs": 380259.9,
+       "endMs": 380511.8
+      },
+      {
+       "text": "it",
+       "startMs": 380511.8,
+       "endMs": 380662.9
+      },
+      {
+       "text": "away",
+       "startMs": 380662.9,
+       "endMs": 380914.8
+      },
+      {
+       "text": "over",
+       "startMs": 380914.8,
+       "endMs": 381166.6
+      },
+      {
+       "text": "decades.",
+       "startMs": 381166.6,
+       "endMs": 381620.0
+      }
+     ]
+    },
+    {
+     "sid": 54,
+     "id": "c7c",
+     "chapter": 7,
+     "scene": "char",
+     "clip": "ZI3",
+     "camera": "punch_in",
+     "card": {
+      "type": "term",
+      "ar": "",
+      "en": "r < g · GROWTH + FINANCIAL REPRESSION · DEBT SHRINKS",
+      "sub_ar": "",
+      "sub_en": "Growth beat the interest rate. Low rates squeezed savers, and the economy grew into the debt."
+     },
+     "startMs": 381970.0,
+     "endMs": 387210.0,
+     "words": [
+      {
+       "text": "Growth",
+       "startMs": 382090.0,
+       "endMs": 382376.7
+      },
+      {
+       "text": "beat",
+       "startMs": 382376.7,
+       "endMs": 382581.5
+      },
+      {
+       "text": "the",
+       "startMs": 382581.5,
+       "endMs": 382745.3
+      },
+      {
+       "text": "interest",
+       "startMs": 382745.3,
+       "endMs": 383113.9
+      },
+      {
+       "text": "rate.",
+       "startMs": 383113.9,
+       "endMs": 383619.7
+      },
+      {
+       "text": "Low",
+       "startMs": 383619.7,
+       "endMs": 383783.5
+      },
+      {
+       "text": "rates",
+       "startMs": 383783.5,
+       "endMs": 384029.3
+      },
+      {
+       "text": "squeezed",
+       "startMs": 384029.3,
+       "endMs": 384397.9
+      },
+      {
+       "text": "savers,",
+       "startMs": 384397.9,
+       "endMs": 384725.5
+      },
+      {
+       "text": "and",
+       "startMs": 384725.5,
+       "endMs": 384889.4
+      },
+      {
+       "text": "the",
+       "startMs": 384889.4,
+       "endMs": 385053.2
+      },
+      {
+       "text": "economy",
+       "startMs": 385053.2,
+       "endMs": 385380.9
+      },
+      {
+       "text": "grew",
+       "startMs": 385380.9,
+       "endMs": 385585.6
+      },
+      {
+       "text": "into",
+       "startMs": 385585.6,
+       "endMs": 385790.4
+      },
+      {
+       "text": "the",
+       "startMs": 385790.4,
+       "endMs": 385954.3
+      },
+      {
+       "text": "debt.",
+       "startMs": 385954.3,
+       "endMs": 386860.0
+      }
+     ]
+    },
+    {
+     "sid": 55,
+     "id": "c7d",
+     "chapter": 7,
+     "scene": "char",
+     "clip": "ZO2",
+     "camera": "drift_left",
+     "card": {
+      "type": "term",
+      "ar": "",
+      "en": "PRINT IN A CURRENCY NOBODY TRUSTS · MONEY FLEES",
+      "sub_ar": "",
+      "sub_en": "Print to fund a deficit in a currency nobody trusts, and the money flees, and the exchange rate collapses."
+     },
+     "startMs": 387210.0,
+     "endMs": 394110.0,
+     "words": [
+      {
+       "text": "But",
+       "startMs": 387240.0,
+       "endMs": 387408.4
+      },
+      {
+       "text": "when",
+       "startMs": 387408.4,
+       "endMs": 387619.0
+      },
+      {
+       "text": "it",
+       "startMs": 387619.0,
+       "endMs": 387745.3
+      },
+      {
+       "text": "fails,",
+       "startMs": 387745.3,
+       "endMs": 388040.1
+      },
+      {
+       "text": "it",
+       "startMs": 388040.1,
+       "endMs": 388166.4
+      },
+      {
+       "text": "fails",
+       "startMs": 388166.4,
+       "endMs": 388419.0
+      },
+      {
+       "text": "completely:",
+       "startMs": 388419.0,
+       "endMs": 389254.4
+      },
+      {
+       "text": "print",
+       "startMs": 389254.4,
+       "endMs": 389507.0
+      },
+      {
+       "text": "to",
+       "startMs": 389507.0,
+       "endMs": 389633.3
+      },
+      {
+       "text": "fund",
+       "startMs": 389633.3,
+       "endMs": 389843.9
+      },
+      {
+       "text": "a",
+       "startMs": 389843.9,
+       "endMs": 389928.1
+      },
+      {
+       "text": "deficit",
+       "startMs": 389928.1,
+       "endMs": 390265.0
+      },
+      {
+       "text": "in",
+       "startMs": 390265.0,
+       "endMs": 390391.3
+      },
+      {
+       "text": "a",
+       "startMs": 390391.3,
+       "endMs": 390475.5
+      },
+      {
+       "text": "currency",
+       "startMs": 390475.5,
+       "endMs": 390854.5
+      },
+      {
+       "text": "nobody",
+       "startMs": 390854.5,
+       "endMs": 391149.3
+      },
+      {
+       "text": "trusts,",
+       "startMs": 391149.3,
+       "endMs": 391486.1
+      },
+      {
+       "text": "and",
+       "startMs": 391486.1,
+       "endMs": 391654.6
+      },
+      {
+       "text": "the",
+       "startMs": 391654.6,
+       "endMs": 391823.0
+      },
+      {
+       "text": "money",
+       "startMs": 391823.0,
+       "endMs": 392075.6
+      },
+      {
+       "text": "flees,",
+       "startMs": 392075.6,
+       "endMs": 392370.4
+      },
+      {
+       "text": "and",
+       "startMs": 392370.4,
+       "endMs": 392538.8
+      },
+      {
+       "text": "the",
+       "startMs": 392538.8,
+       "endMs": 392707.3
+      },
+      {
+       "text": "exchange",
+       "startMs": 392707.3,
+       "endMs": 393086.3
+      },
+      {
+       "text": "rate",
+       "startMs": 393086.3,
+       "endMs": 393296.8
+      },
+      {
+       "text": "collapses.",
+       "startMs": 393296.8,
+       "endMs": 393760.0
+      }
+     ]
+    },
+    {
+     "sid": 56,
+     "id": "c7e",
+     "chapter": 7,
+     "scene": "char",
+     "clip": "ZO1",
+     "camera": "slow_push_hero",
+     "card": {
+      "type": "term",
+      "ar": "",
+      "en": "THE ARGENTINA LOOP · NOT THE POST-WAR LOOP",
+      "sub_ar": "",
+      "sub_en": "And you get the Argentina loop — not the post-war loop."
+     },
+     "startMs": 394110.0,
+     "endMs": 398780.0,
+     "words": [
+      {
+       "text": "And",
+       "startMs": 394300.0,
+       "endMs": 394551.4
+      },
+      {
+       "text": "you",
+       "startMs": 394551.4,
+       "endMs": 394802.9
+      },
+      {
+       "text": "get",
+       "startMs": 394802.9,
+       "endMs": 395054.3
+      },
+      {
+       "text": "the",
+       "startMs": 395054.3,
+       "endMs": 395305.7
+      },
+      {
+       "text": "Argentina",
+       "startMs": 395305.7,
+       "endMs": 395934.3
+      },
+      {
+       "text": "loop",
+       "startMs": 395934.3,
+       "endMs": 396248.6
+      },
+      {
+       "text": "—",
+       "startMs": 396248.6,
+       "endMs": 396374.3
+      },
+      {
+       "text": "not",
+       "startMs": 396374.3,
+       "endMs": 396625.7
+      },
+      {
+       "text": "the",
+       "startMs": 396625.7,
+       "endMs": 396877.1
+      },
+      {
+       "text": "post-war",
+       "startMs": 396877.1,
+       "endMs": 398052.9
+      },
+      {
+       "text": "loop.",
+       "startMs": 398052.9,
+       "endMs": 398430.0
+      }
+     ]
+    },
+    {
+     "sid": 57,
+     "id": "c7f",
+     "chapter": 7,
+     "scene": "char",
+     "clip": "ZO4",
+     "camera": "drift_left",
+     "card": {
+      "type": "term",
+      "ar": "",
+      "en": "GROW · SURPLUS · INFLATE · DEFAULT",
+      "sub_ar": "",
+      "sub_en": "Four ways out of a debt mountain."
+     },
+     "startMs": 398780.0,
+     "endMs": 404170.0,
+     "words": [
+      {
+       "text": "Four",
+       "startMs": 398820.0,
+       "endMs": 399038.3
+      },
+      {
+       "text": "ways",
+       "startMs": 399038.3,
+       "endMs": 399256.7
+      },
+      {
+       "text": "out",
+       "startMs": 399256.7,
+       "endMs": 399431.4
+      },
+      {
+       "text": "of",
+       "startMs": 399431.4,
+       "endMs": 399562.4
+      },
+      {
+       "text": "a",
+       "startMs": 399562.4,
+       "endMs": 399649.7
+      },
+      {
+       "text": "debt",
+       "startMs": 399649.7,
+       "endMs": 399868.1
+      },
+      {
+       "text": "mountain.",
+       "startMs": 399868.1,
+       "endMs": 400544.8
+      },
+      {
+       "text": "Grow",
+       "startMs": 400544.8,
+       "endMs": 400763.1
+      },
+      {
+       "text": "faster",
+       "startMs": 400763.1,
+       "endMs": 401068.8
+      },
+      {
+       "text": "than",
+       "startMs": 401068.8,
+       "endMs": 401287.2
+      },
+      {
+       "text": "the",
+       "startMs": 401287.2,
+       "endMs": 401461.8
+      },
+      {
+       "text": "interest.",
+       "startMs": 401461.8,
+       "endMs": 401898.5
+      },
+      {
+       "text": "Run",
+       "startMs": 401898.5,
+       "endMs": 402073.2
+      },
+      {
+       "text": "a",
+       "startMs": 402073.2,
+       "endMs": 402160.6
+      },
+      {
+       "text": "surplus.",
+       "startMs": 402160.6,
+       "endMs": 402553.6
+      },
+      {
+       "text": "Inflate",
+       "startMs": 402553.6,
+       "endMs": 402902.9
+      },
+      {
+       "text": "it",
+       "startMs": 402902.9,
+       "endMs": 403033.9
+      },
+      {
+       "text": "away.",
+       "startMs": 403033.9,
+       "endMs": 403296.0
+      },
+      {
+       "text": "Or",
+       "startMs": 403296.0,
+       "endMs": 403427.0
+      },
+      {
+       "text": "default.",
+       "startMs": 403427.0,
+       "endMs": 403820.0
+      }
+     ]
+    },
+    {
+     "sid": 58,
+     "id": "c7g",
+     "chapter": 7,
+     "scene": "char",
+     "clip": "ZI1",
+     "camera": "push_in_tight",
+     "card": {
+      "type": "takeaway",
+      "ar": "",
+      "en": "GROW · SURPLUS · INFLATE · DEFAULT — SOMEBODY ALWAYS PAYS"
+     },
+     "startMs": 404170.0,
+     "endMs": 411490.0,
+     "words": [
+      {
+       "text": "Every",
+       "startMs": 404190.0,
+       "endMs": 404493.2
+      },
+      {
+       "text": "country",
+       "startMs": 404493.2,
+       "endMs": 404897.4
+      },
+      {
+       "text": "in",
+       "startMs": 404897.4,
+       "endMs": 405048.9
+      },
+      {
+       "text": "this",
+       "startMs": 405048.9,
+       "endMs": 405301.6
+      },
+      {
+       "text": "episode",
+       "startMs": 405301.6,
+       "endMs": 405705.8
+      },
+      {
+       "text": "chose",
+       "startMs": 405705.8,
+       "endMs": 406238.9
+      },
+      {
+       "text": "one",
+       "startMs": 406238.9,
+       "endMs": 406441.1
+      },
+      {
+       "text": "—",
+       "startMs": 406441.1,
+       "endMs": 406542.1
+      },
+      {
+       "text": "and",
+       "startMs": 406542.1,
+       "endMs": 406744.2
+      },
+      {
+       "text": "the",
+       "startMs": 406744.2,
+       "endMs": 406946.3
+      },
+      {
+       "text": "bill",
+       "startMs": 406946.3,
+       "endMs": 407198.9
+      },
+      {
+       "text": "always",
+       "startMs": 407198.9,
+       "endMs": 407552.6
+      },
+      {
+       "text": "arrived",
+       "startMs": 407552.6,
+       "endMs": 407956.8
+      },
+      {
+       "text": "somewhere:",
+       "startMs": 407956.8,
+       "endMs": 408512.6
+      },
+      {
+       "text": "in",
+       "startMs": 408512.6,
+       "endMs": 408664.2
+      },
+      {
+       "text": "taxes,",
+       "startMs": 408664.2,
+       "endMs": 409017.9
+      },
+      {
+       "text": "in",
+       "startMs": 409017.9,
+       "endMs": 409169.5
+      },
+      {
+       "text": "prices,",
+       "startMs": 409169.5,
+       "endMs": 409573.7
+      },
+      {
+       "text": "or",
+       "startMs": 409573.7,
+       "endMs": 409725.3
+      },
+      {
+       "text": "in",
+       "startMs": 409725.3,
+       "endMs": 409876.8
+      },
+      {
+       "text": "a",
+       "startMs": 409876.8,
+       "endMs": 409977.9
+      },
+      {
+       "text": "weekend",
+       "startMs": 409977.9,
+       "endMs": 410382.1
+      },
+      {
+       "text": "in",
+       "startMs": 410382.1,
+       "endMs": 410533.7
+      },
+      {
+       "text": "March",
+       "startMs": 410533.7,
+       "endMs": 410836.8
+      },
+      {
+       "text": "2012.",
+       "startMs": 410836.8,
+       "endMs": 411140.0
+      }
+     ]
+    },
+    {
+     "sid": 59,
+     "id": "take",
+     "chapter": 0,
+     "scene": "char",
+     "clip": "ZI5",
+     "camera": "push_in",
+     "card": {
+      "type": "takeaway",
+      "ar": "",
+      "en": "OWN CURRENCY · r < g · BELIEF — BREAK ONE, START THE COUNTDOWN"
+     },
+     "startMs": 411490.0,
+     "endMs": 427550.0,
+     "words": [
+      {
+       "text": "Four",
+       "startMs": 411520.0,
+       "endMs": 411746.3
+      },
+      {
+       "text": "exits,",
+       "startMs": 411746.3,
+       "endMs": 412063.2
+      },
+      {
+       "text": "one",
+       "startMs": 412063.2,
+       "endMs": 412244.3
+      },
+      {
+       "text": "rule.",
+       "startMs": 412244.3,
+       "endMs": 412515.9
+      },
+      {
+       "text": "A",
+       "startMs": 412515.9,
+       "endMs": 412606.4
+      },
+      {
+       "text": "nation",
+       "startMs": 412606.4,
+       "endMs": 412923.3
+      },
+      {
+       "text": "can",
+       "startMs": 412923.3,
+       "endMs": 413104.3
+      },
+      {
+       "text": "owe",
+       "startMs": 413104.3,
+       "endMs": 413285.4
+      },
+      {
+       "text": "a",
+       "startMs": 413285.4,
+       "endMs": 413375.9
+      },
+      {
+       "text": "fortune",
+       "startMs": 413375.9,
+       "endMs": 413738.0
+      },
+      {
+       "text": "and",
+       "startMs": 413738.0,
+       "endMs": 413919.1
+      },
+      {
+       "text": "survive",
+       "startMs": 413919.1,
+       "endMs": 414281.2
+      },
+      {
+       "text": "—",
+       "startMs": 414281.2,
+       "endMs": 414371.8
+      },
+      {
+       "text": "if",
+       "startMs": 414371.8,
+       "endMs": 414507.6
+      },
+      {
+       "text": "it",
+       "startMs": 414507.6,
+       "endMs": 414643.4
+      },
+      {
+       "text": "borrows",
+       "startMs": 414643.4,
+       "endMs": 415005.5
+      },
+      {
+       "text": "in",
+       "startMs": 415005.5,
+       "endMs": 415141.3
+      },
+      {
+       "text": "its",
+       "startMs": 415141.3,
+       "endMs": 415322.4
+      },
+      {
+       "text": "own",
+       "startMs": 415322.4,
+       "endMs": 415503.4
+      },
+      {
+       "text": "currency,",
+       "startMs": 415503.4,
+       "endMs": 415956.1
+      },
+      {
+       "text": "if",
+       "startMs": 415956.1,
+       "endMs": 416091.9
+      },
+      {
+       "text": "its",
+       "startMs": 416091.9,
+       "endMs": 416273.0
+      },
+      {
+       "text": "economy",
+       "startMs": 416273.0,
+       "endMs": 416635.1
+      },
+      {
+       "text": "grows",
+       "startMs": 416635.1,
+       "endMs": 416906.7
+      },
+      {
+       "text": "faster",
+       "startMs": 416906.7,
+       "endMs": 417223.6
+      },
+      {
+       "text": "than",
+       "startMs": 417223.6,
+       "endMs": 417449.9
+      },
+      {
+       "text": "its",
+       "startMs": 417449.9,
+       "endMs": 417630.9
+      },
+      {
+       "text": "interest,",
+       "startMs": 417630.9,
+       "endMs": 418083.6
+      },
+      {
+       "text": "and",
+       "startMs": 418083.6,
+       "endMs": 418264.7
+      },
+      {
+       "text": "if",
+       "startMs": 418264.7,
+       "endMs": 418400.5
+      },
+      {
+       "text": "the",
+       "startMs": 418400.5,
+       "endMs": 418581.5
+      },
+      {
+       "text": "people",
+       "startMs": 418581.5,
+       "endMs": 418898.4
+      },
+      {
+       "text": "who",
+       "startMs": 418898.4,
+       "endMs": 419079.5
+      },
+      {
+       "text": "hold",
+       "startMs": 419079.5,
+       "endMs": 419305.8
+      },
+      {
+       "text": "its",
+       "startMs": 419305.8,
+       "endMs": 419486.9
+      },
+      {
+       "text": "debt",
+       "startMs": 419486.9,
+       "endMs": 419713.2
+      },
+      {
+       "text": "believe",
+       "startMs": 419713.2,
+       "endMs": 420075.3
+      },
+      {
+       "text": "tomorrow",
+       "startMs": 420075.3,
+       "endMs": 420482.7
+      },
+      {
+       "text": "will",
+       "startMs": 420482.7,
+       "endMs": 420709.1
+      },
+      {
+       "text": "be",
+       "startMs": 420709.1,
+       "endMs": 420844.9
+      },
+      {
+       "text": "bigger",
+       "startMs": 420844.9,
+       "endMs": 421161.7
+      },
+      {
+       "text": "than",
+       "startMs": 421161.7,
+       "endMs": 421388.0
+      },
+      {
+       "text": "today.",
+       "startMs": 421388.0,
+       "endMs": 421704.9
+      },
+      {
+       "text": "Break",
+       "startMs": 421704.9,
+       "endMs": 421976.5
+      },
+      {
+       "text": "any",
+       "startMs": 421976.5,
+       "endMs": 422157.6
+      },
+      {
+       "text": "one",
+       "startMs": 422157.6,
+       "endMs": 422338.6
+      },
+      {
+       "text": "of",
+       "startMs": 422338.6,
+       "endMs": 422474.4
+      },
+      {
+       "text": "those",
+       "startMs": 422474.4,
+       "endMs": 422746.0
+      },
+      {
+       "text": "three,",
+       "startMs": 422746.0,
+       "endMs": 423062.9
+      },
+      {
+       "text": "and",
+       "startMs": 423062.9,
+       "endMs": 423244.0
+      },
+      {
+       "text": "the",
+       "startMs": 423244.0,
+       "endMs": 423425.0
+      },
+      {
+       "text": "number",
+       "startMs": 423425.0,
+       "endMs": 423741.9
+      },
+      {
+       "text": "on",
+       "startMs": 423741.9,
+       "endMs": 423877.7
+      },
+      {
+       "text": "the",
+       "startMs": 423877.7,
+       "endMs": 424058.8
+      },
+      {
+       "text": "screen",
+       "startMs": 424058.8,
+       "endMs": 424375.6
+      },
+      {
+       "text": "stops",
+       "startMs": 424375.6,
+       "endMs": 424647.2
+      },
+      {
+       "text": "being",
+       "startMs": 424647.2,
+       "endMs": 424918.8
+      },
+      {
+       "text": "a",
+       "startMs": 424918.8,
+       "endMs": 425009.3
+      },
+      {
+       "text": "statistic",
+       "startMs": 425009.3,
+       "endMs": 425462.0
+      },
+      {
+       "text": "and",
+       "startMs": 425462.0,
+       "endMs": 425643.1
+      },
+      {
+       "text": "starts",
+       "startMs": 425643.1,
+       "endMs": 425959.9
+      },
+      {
+       "text": "being",
+       "startMs": 425959.9,
+       "endMs": 426231.5
+      },
+      {
+       "text": "a",
+       "startMs": 426231.5,
+       "endMs": 426322.1
+      },
+      {
+       "text": "countdown.",
+       "startMs": 426322.1,
+       "endMs": 427200.0
+      }
+     ]
+    },
+    {
+     "sid": 60,
+     "id": "gift1",
+     "chapter": 0,
+     "scene": "full",
+     "clip": "ZI2",
+     "camera": "punch_in",
+     "card": {
+      "type": "formula",
+      "title_ar": "",
+      "title_en": "Tool 1: the debt-dynamics formula",
+      "formula": "r − g · THE GAP THAT DECIDES",
+      "ar": "",
+      "en": "Take the interest rate, subtract the growth rate. Negative: the ratio shrinks by itself. Positive: you need a primary surplus of exactly that gap."
+     },
+     "startMs": 427550.0,
+     "endMs": 442340.0,
+     "words": [
+      {
+       "text": "Your",
+       "startMs": 427580.0,
+       "endMs": 427803.5
+      },
+      {
+       "text": "bonus",
+       "startMs": 427803.5,
+       "endMs": 428071.7
+      },
+      {
+       "text": "for",
+       "startMs": 428071.7,
+       "endMs": 428250.5
+      },
+      {
+       "text": "staying",
+       "startMs": 428250.5,
+       "endMs": 428608.1
+      },
+      {
+       "text": "to",
+       "startMs": 428608.1,
+       "endMs": 428742.2
+      },
+      {
+       "text": "the",
+       "startMs": 428742.2,
+       "endMs": 428921.0
+      },
+      {
+       "text": "end.",
+       "startMs": 428921.0,
+       "endMs": 429144.4
+      },
+      {
+       "text": "Tool",
+       "startMs": 429144.4,
+       "endMs": 429367.9
+      },
+      {
+       "text": "one:",
+       "startMs": 429367.9,
+       "endMs": 429591.4
+      },
+      {
+       "text": "the",
+       "startMs": 429591.4,
+       "endMs": 429770.2
+      },
+      {
+       "text": "debt-dynamics",
+       "startMs": 429770.2,
+       "endMs": 430396.0
+      },
+      {
+       "text": "formula.",
+       "startMs": 430396.0,
+       "endMs": 430798.3
+      },
+      {
+       "text": "Take",
+       "startMs": 430798.3,
+       "endMs": 431021.8
+      },
+      {
+       "text": "the",
+       "startMs": 431021.8,
+       "endMs": 431200.6
+      },
+      {
+       "text": "interest",
+       "startMs": 431200.6,
+       "endMs": 431602.9
+      },
+      {
+       "text": "rate,",
+       "startMs": 431602.9,
+       "endMs": 431871.0
+      },
+      {
+       "text": "subtract",
+       "startMs": 431871.0,
+       "endMs": 432273.3
+      },
+      {
+       "text": "the",
+       "startMs": 432273.3,
+       "endMs": 432452.1
+      },
+      {
+       "text": "growth",
+       "startMs": 432452.1,
+       "endMs": 432765.0
+      },
+      {
+       "text": "rate.",
+       "startMs": 432765.0,
+       "endMs": 433033.2
+      },
+      {
+       "text": "If",
+       "startMs": 433033.2,
+       "endMs": 433167.3
+      },
+      {
+       "text": "the",
+       "startMs": 433167.3,
+       "endMs": 433346.1
+      },
+      {
+       "text": "result",
+       "startMs": 433346.1,
+       "endMs": 433659.0
+      },
+      {
+       "text": "is",
+       "startMs": 433659.0,
+       "endMs": 433793.1
+      },
+      {
+       "text": "negative,",
+       "startMs": 433793.1,
+       "endMs": 434240.1
+      },
+      {
+       "text": "the",
+       "startMs": 434240.1,
+       "endMs": 434418.9
+      },
+      {
+       "text": "debt",
+       "startMs": 434418.9,
+       "endMs": 434642.3
+      },
+      {
+       "text": "ratio",
+       "startMs": 434642.3,
+       "endMs": 434910.5
+      },
+      {
+       "text": "shrinks",
+       "startMs": 434910.5,
+       "endMs": 435268.1
+      },
+      {
+       "text": "by",
+       "startMs": 435268.1,
+       "endMs": 435402.2
+      },
+      {
+       "text": "itself.",
+       "startMs": 435402.2,
+       "endMs": 435759.8
+      },
+      {
+       "text": "If",
+       "startMs": 435759.8,
+       "endMs": 435893.9
+      },
+      {
+       "text": "it",
+       "startMs": 435893.9,
+       "endMs": 436028.0
+      },
+      {
+       "text": "is",
+       "startMs": 436028.0,
+       "endMs": 436162.1
+      },
+      {
+       "text": "positive,",
+       "startMs": 436162.1,
+       "endMs": 436609.1
+      },
+      {
+       "text": "you",
+       "startMs": 436609.1,
+       "endMs": 436787.9
+      },
+      {
+       "text": "need",
+       "startMs": 436787.9,
+       "endMs": 437011.4
+      },
+      {
+       "text": "a",
+       "startMs": 437011.4,
+       "endMs": 437100.8
+      },
+      {
+       "text": "primary",
+       "startMs": 437100.8,
+       "endMs": 437458.3
+      },
+      {
+       "text": "surplus",
+       "startMs": 437458.3,
+       "endMs": 437815.9
+      },
+      {
+       "text": "of",
+       "startMs": 437815.9,
+       "endMs": 437950.0
+      },
+      {
+       "text": "exactly",
+       "startMs": 437950.0,
+       "endMs": 438307.6
+      },
+      {
+       "text": "that",
+       "startMs": 438307.6,
+       "endMs": 438531.1
+      },
+      {
+       "text": "gap.",
+       "startMs": 438531.1,
+       "endMs": 438754.6
+      },
+      {
+       "text": "One",
+       "startMs": 438754.6,
+       "endMs": 438933.4
+      },
+      {
+       "text": "subtraction",
+       "startMs": 438933.4,
+       "endMs": 439469.8
+      },
+      {
+       "text": "tells",
+       "startMs": 439469.8,
+       "endMs": 439738.0
+      },
+      {
+       "text": "you",
+       "startMs": 439738.0,
+       "endMs": 439916.8
+      },
+      {
+       "text": "if",
+       "startMs": 439916.8,
+       "endMs": 440050.9
+      },
+      {
+       "text": "the",
+       "startMs": 440050.9,
+       "endMs": 440229.7
+      },
+      {
+       "text": "debt",
+       "startMs": 440229.7,
+       "endMs": 440453.1
+      },
+      {
+       "text": "is",
+       "startMs": 440453.1,
+       "endMs": 440587.2
+      },
+      {
+       "text": "healing",
+       "startMs": 440587.2,
+       "endMs": 441274.8
+      },
+      {
+       "text": "or",
+       "startMs": 441274.8,
+       "endMs": 441408.9
+      },
+      {
+       "text": "compounding.",
+       "startMs": 441408.9,
+       "endMs": 441990.0
+      }
+     ]
+    },
+    {
+     "sid": 61,
+     "id": "gift2",
+     "chapter": 0,
+     "scene": "full",
+     "clip": "ZO3",
+     "camera": "drift_right",
+     "card": {
+      "type": "formula",
+      "title_ar": "",
+      "title_en": "Tool 2: the interest-to-revenue ratio",
+      "formula": "~19¢ OF EVERY TAX DOLLAR",
+      "ar": "",
+      "en": "Interest divided by tax revenue. In America in 2025, about nineteen cents of every tax dollar went to interest alone."
+     },
+     "startMs": 442340.0,
+     "endMs": 453760.0,
+     "words": [
+      {
+       "text": "Tool",
+       "startMs": 442380.0,
+       "endMs": 442617.2
+      },
+      {
+       "text": "two:",
+       "startMs": 442617.2,
+       "endMs": 442854.4
+      },
+      {
+       "text": "the",
+       "startMs": 442854.4,
+       "endMs": 443044.2
+      },
+      {
+       "text": "interest-to-revenue",
+       "startMs": 443044.2,
+       "endMs": 443993.1
+      },
+      {
+       "text": "ratio",
+       "startMs": 443993.1,
+       "endMs": 444277.7
+      },
+      {
+       "text": "—",
+       "startMs": 444277.7,
+       "endMs": 444372.6
+      },
+      {
+       "text": "interest",
+       "startMs": 444372.6,
+       "endMs": 444799.6
+      },
+      {
+       "text": "divided",
+       "startMs": 444799.6,
+       "endMs": 445179.1
+      },
+      {
+       "text": "by",
+       "startMs": 445179.1,
+       "endMs": 445321.5
+      },
+      {
+       "text": "tax",
+       "startMs": 445321.5,
+       "endMs": 445511.2
+      },
+      {
+       "text": "revenue.",
+       "startMs": 445511.2,
+       "endMs": 446278.2
+      },
+      {
+       "text": "In",
+       "startMs": 446278.2,
+       "endMs": 446420.5
+      },
+      {
+       "text": "America",
+       "startMs": 446420.5,
+       "endMs": 446800.1
+      },
+      {
+       "text": "in",
+       "startMs": 446800.1,
+       "endMs": 446942.4
+      },
+      {
+       "text": "2025,",
+       "startMs": 446942.4,
+       "endMs": 447227.1
+      },
+      {
+       "text": "about",
+       "startMs": 447227.1,
+       "endMs": 447511.7
+      },
+      {
+       "text": "nineteen",
+       "startMs": 447511.7,
+       "endMs": 447938.7
+      },
+      {
+       "text": "cents",
+       "startMs": 447938.7,
+       "endMs": 448223.4
+      },
+      {
+       "text": "of",
+       "startMs": 448223.4,
+       "endMs": 448365.7
+      },
+      {
+       "text": "every",
+       "startMs": 448365.7,
+       "endMs": 448650.4
+      },
+      {
+       "text": "tax",
+       "startMs": 448650.4,
+       "endMs": 448840.1
+      },
+      {
+       "text": "dollar",
+       "startMs": 448840.1,
+       "endMs": 449172.2
+      },
+      {
+       "text": "went",
+       "startMs": 449172.2,
+       "endMs": 449409.5
+      },
+      {
+       "text": "to",
+       "startMs": 449409.5,
+       "endMs": 449551.8
+      },
+      {
+       "text": "interest",
+       "startMs": 449551.8,
+       "endMs": 449978.8
+      },
+      {
+       "text": "alone.",
+       "startMs": 449978.8,
+       "endMs": 450310.9
+      },
+      {
+       "text": "When",
+       "startMs": 450310.9,
+       "endMs": 450548.1
+      },
+      {
+       "text": "that",
+       "startMs": 450548.1,
+       "endMs": 451085.3
+      },
+      {
+       "text": "number",
+       "startMs": 451085.3,
+       "endMs": 451417.4
+      },
+      {
+       "text": "rises,",
+       "startMs": 451417.4,
+       "endMs": 451749.5
+      },
+      {
+       "text": "the",
+       "startMs": 451749.5,
+       "endMs": 451939.3
+      },
+      {
+       "text": "budget",
+       "startMs": 451939.3,
+       "endMs": 452271.4
+      },
+      {
+       "text": "belongs",
+       "startMs": 452271.4,
+       "endMs": 452650.9
+      },
+      {
+       "text": "to",
+       "startMs": 452650.9,
+       "endMs": 452793.2
+      },
+      {
+       "text": "the",
+       "startMs": 452793.2,
+       "endMs": 452983.0
+      },
+      {
+       "text": "lenders.",
+       "startMs": 452983.0,
+       "endMs": 453410.0
+      }
+     ]
+    },
+    {
+     "sid": 62,
+     "id": "gift3",
+     "chapter": 0,
+     "scene": "full",
+     "clip": "ZO5",
+     "camera": "push_in",
+     "card": {
+      "type": "formula",
+      "title_ar": "",
+      "title_en": "Tool 3: read a budget",
+      "formula": "RECEIPTS $5.2T · OUTLAYS $7.0T · DEFICIT $1.8T · PRIMARY ~$0.8T",
+      "ar": "",
+      "en": "Subtract the interest — one trillion — and the primary deficit is zero point eight trillion. If it is positive, the debt grows even before interest."
+     },
+     "startMs": 453760.0,
+     "endMs": 467330.0,
+     "words": [
+      {
+       "text": "Tool",
+       "startMs": 453790.0,
+       "endMs": 454015.1
+      },
+      {
+       "text": "three:",
+       "startMs": 454015.1,
+       "endMs": 454330.2
+      },
+      {
+       "text": "read",
+       "startMs": 454330.2,
+       "endMs": 454555.3
+      },
+      {
+       "text": "a",
+       "startMs": 454555.3,
+       "endMs": 454645.3
+      },
+      {
+       "text": "budget.",
+       "startMs": 454645.3,
+       "endMs": 455005.5
+      },
+      {
+       "text": "Receipts",
+       "startMs": 455005.5,
+       "endMs": 455410.6
+      },
+      {
+       "text": "—",
+       "startMs": 455410.6,
+       "endMs": 455500.6
+      },
+      {
+       "text": "in:",
+       "startMs": 455500.6,
+       "endMs": 455680.7
+      },
+      {
+       "text": "five",
+       "startMs": 455680.7,
+       "endMs": 455905.8
+      },
+      {
+       "text": "point",
+       "startMs": 455905.8,
+       "endMs": 456175.9
+      },
+      {
+       "text": "two",
+       "startMs": 456175.9,
+       "endMs": 456356.0
+      },
+      {
+       "text": "trillion.",
+       "startMs": 456356.0,
+       "endMs": 456806.1
+      },
+      {
+       "text": "Outlays",
+       "startMs": 456806.1,
+       "endMs": 457166.3
+      },
+      {
+       "text": "—",
+       "startMs": 457166.3,
+       "endMs": 457256.3
+      },
+      {
+       "text": "out:",
+       "startMs": 457256.3,
+       "endMs": 457481.4
+      },
+      {
+       "text": "seven",
+       "startMs": 457481.4,
+       "endMs": 457751.5
+      },
+      {
+       "text": "point",
+       "startMs": 457751.5,
+       "endMs": 458021.6
+      },
+      {
+       "text": "zero",
+       "startMs": 458021.6,
+       "endMs": 458246.7
+      },
+      {
+       "text": "trillion.",
+       "startMs": 458246.7,
+       "endMs": 458696.9
+      },
+      {
+       "text": "Deficit:",
+       "startMs": 458696.9,
+       "endMs": 459102.0
+      },
+      {
+       "text": "one",
+       "startMs": 459102.0,
+       "endMs": 459282.1
+      },
+      {
+       "text": "point",
+       "startMs": 459282.1,
+       "endMs": 459552.2
+      },
+      {
+       "text": "eight",
+       "startMs": 459552.2,
+       "endMs": 459822.3
+      },
+      {
+       "text": "trillion.",
+       "startMs": 459822.3,
+       "endMs": 460272.5
+      },
+      {
+       "text": "Subtract",
+       "startMs": 460272.5,
+       "endMs": 460677.6
+      },
+      {
+       "text": "the",
+       "startMs": 460677.6,
+       "endMs": 460857.7
+      },
+      {
+       "text": "interest",
+       "startMs": 460857.7,
+       "endMs": 461262.8
+      },
+      {
+       "text": "—",
+       "startMs": 461262.8,
+       "endMs": 461352.9
+      },
+      {
+       "text": "one",
+       "startMs": 461352.9,
+       "endMs": 461532.9
+      },
+      {
+       "text": "trillion",
+       "startMs": 461532.9,
+       "endMs": 461938.1
+      },
+      {
+       "text": "—",
+       "startMs": 461938.1,
+       "endMs": 462028.1
+      },
+      {
+       "text": "and",
+       "startMs": 462028.1,
+       "endMs": 462208.2
+      },
+      {
+       "text": "the",
+       "startMs": 462208.2,
+       "endMs": 462388.3
+      },
+      {
+       "text": "primary",
+       "startMs": 462388.3,
+       "endMs": 462748.4
+      },
+      {
+       "text": "deficit",
+       "startMs": 462748.4,
+       "endMs": 463108.5
+      },
+      {
+       "text": "is",
+       "startMs": 463108.5,
+       "endMs": 463243.6
+      },
+      {
+       "text": "zero",
+       "startMs": 463243.6,
+       "endMs": 463468.7
+      },
+      {
+       "text": "point",
+       "startMs": 463468.7,
+       "endMs": 463738.8
+      },
+      {
+       "text": "eight",
+       "startMs": 463738.8,
+       "endMs": 464008.9
+      },
+      {
+       "text": "trillion.",
+       "startMs": 464008.9,
+       "endMs": 464459.0
+      },
+      {
+       "text": "If",
+       "startMs": 464459.0,
+       "endMs": 464594.1
+      },
+      {
+       "text": "it",
+       "startMs": 464594.1,
+       "endMs": 464729.1
+      },
+      {
+       "text": "is",
+       "startMs": 464729.1,
+       "endMs": 464864.2
+      },
+      {
+       "text": "positive,",
+       "startMs": 464864.2,
+       "endMs": 465314.4
+      },
+      {
+       "text": "the",
+       "startMs": 465314.4,
+       "endMs": 465494.4
+      },
+      {
+       "text": "debt",
+       "startMs": 465494.4,
+       "endMs": 465719.5
+      },
+      {
+       "text": "grows",
+       "startMs": 465719.5,
+       "endMs": 465989.6
+      },
+      {
+       "text": "even",
+       "startMs": 465989.6,
+       "endMs": 466214.7
+      },
+      {
+       "text": "before",
+       "startMs": 466214.7,
+       "endMs": 466529.8
+      },
+      {
+       "text": "interest.",
+       "startMs": 466529.8,
+       "endMs": 466980.0
+      }
+     ]
+    },
+    {
+     "sid": 63,
+     "id": "outro",
+     "chapter": 0,
+     "scene": "char",
+     "clip": "ZI4",
+     "camera": "drift_left",
+     "card": {
+      "type": "gift",
+      "big": "EP05",
+      "ar": "",
+      "en": "Next: bubbles — how they form in the same five stages every time, from tulips to dot-com to housing 2008."
+     },
+     "startMs": 467330.0,
+     "endMs": 484633.3,
+     "words": [
+      {
+       "text": "Next",
+       "startMs": 467350.0,
+       "endMs": 467576.6
+      },
+      {
+       "text": "episode:",
+       "startMs": 467576.6,
+       "endMs": 467984.6
+      },
+      {
+       "text": "bubbles",
+       "startMs": 467984.6,
+       "endMs": 468347.2
+      },
+      {
+       "text": "—",
+       "startMs": 468347.2,
+       "endMs": 468437.9
+      },
+      {
+       "text": "how",
+       "startMs": 468437.9,
+       "endMs": 468619.2
+      },
+      {
+       "text": "they",
+       "startMs": 468619.2,
+       "endMs": 468845.8
+      },
+      {
+       "text": "form",
+       "startMs": 468845.8,
+       "endMs": 469072.4
+      },
+      {
+       "text": "in",
+       "startMs": 469072.4,
+       "endMs": 469208.4
+      },
+      {
+       "text": "the",
+       "startMs": 469208.4,
+       "endMs": 469389.7
+      },
+      {
+       "text": "same",
+       "startMs": 469389.7,
+       "endMs": 469616.4
+      },
+      {
+       "text": "five",
+       "startMs": 469616.4,
+       "endMs": 469843.0
+      },
+      {
+       "text": "stages",
+       "startMs": 469843.0,
+       "endMs": 470160.3
+      },
+      {
+       "text": "every",
+       "startMs": 470160.3,
+       "endMs": 470432.2
+      },
+      {
+       "text": "time,",
+       "startMs": 470432.2,
+       "endMs": 470704.2
+      },
+      {
+       "text": "from",
+       "startMs": 470704.2,
+       "endMs": 470930.8
+      },
+      {
+       "text": "tulips",
+       "startMs": 470930.8,
+       "endMs": 471248.1
+      },
+      {
+       "text": "to",
+       "startMs": 471248.1,
+       "endMs": 471384.1
+      },
+      {
+       "text": "dot-com",
+       "startMs": 471384.1,
+       "endMs": 471746.7
+      },
+      {
+       "text": "to",
+       "startMs": 471746.7,
+       "endMs": 471882.7
+      },
+      {
+       "text": "housing",
+       "startMs": 471882.7,
+       "endMs": 472245.3
+      },
+      {
+       "text": "2008.",
+       "startMs": 472245.3,
+       "endMs": 472517.3
+      },
+      {
+       "text": "Tell",
+       "startMs": 472517.3,
+       "endMs": 472743.9
+      },
+      {
+       "text": "me",
+       "startMs": 472743.9,
+       "endMs": 472879.9
+      },
+      {
+       "text": "in",
+       "startMs": 472879.9,
+       "endMs": 473015.9
+      },
+      {
+       "text": "the",
+       "startMs": 473015.9,
+       "endMs": 473197.2
+      },
+      {
+       "text": "comments:",
+       "startMs": 473197.2,
+       "endMs": 473650.5
+      },
+      {
+       "text": "which",
+       "startMs": 473650.5,
+       "endMs": 473922.4
+      },
+      {
+       "text": "country",
+       "startMs": 473922.4,
+       "endMs": 474285.0
+      },
+      {
+       "text": "on",
+       "startMs": 474285.0,
+       "endMs": 474421.0
+      },
+      {
+       "text": "today's",
+       "startMs": 474421.0,
+       "endMs": 474783.6
+      },
+      {
+       "text": "list",
+       "startMs": 474783.6,
+       "endMs": 475010.3
+      },
+      {
+       "text": "would",
+       "startMs": 475010.3,
+       "endMs": 475282.2
+      },
+      {
+       "text": "you",
+       "startMs": 475282.2,
+       "endMs": 475463.6
+      },
+      {
+       "text": "lend",
+       "startMs": 475463.6,
+       "endMs": 475690.2
+      },
+      {
+       "text": "to",
+       "startMs": 475690.2,
+       "endMs": 475826.2
+      },
+      {
+       "text": "—",
+       "startMs": 475826.2,
+       "endMs": 475916.8
+      },
+      {
+       "text": "and",
+       "startMs": 475916.8,
+       "endMs": 476098.1
+      },
+      {
+       "text": "which",
+       "startMs": 476098.1,
+       "endMs": 476370.1
+      },
+      {
+       "text": "one",
+       "startMs": 476370.1,
+       "endMs": 476551.4
+      },
+      {
+       "text": "would",
+       "startMs": 476551.4,
+       "endMs": 476823.4
+      },
+      {
+       "text": "you",
+       "startMs": 476823.4,
+       "endMs": 477004.7
+      },
+      {
+       "text": "never",
+       "startMs": 477004.7,
+       "endMs": 477276.6
+      },
+      {
+       "text": "lend",
+       "startMs": 477276.6,
+       "endMs": 477503.3
+      },
+      {
+       "text": "to",
+       "startMs": 477503.3,
+       "endMs": 477639.3
+      },
+      {
+       "text": "again?",
+       "startMs": 477639.3,
+       "endMs": 477956.5
+      },
+      {
+       "text": "Remember,",
+       "startMs": 477956.5,
+       "endMs": 478409.8
+      },
+      {
+       "text": "this",
+       "startMs": 478409.8,
+       "endMs": 478636.4
+      },
+      {
+       "text": "is",
+       "startMs": 478636.4,
+       "endMs": 478772.4
+      },
+      {
+       "text": "educational",
+       "startMs": 478772.4,
+       "endMs": 479316.4
+      },
+      {
+       "text": "content,",
+       "startMs": 479316.4,
+       "endMs": 479724.3
+      },
+      {
+       "text": "not",
+       "startMs": 479724.3,
+       "endMs": 479905.6
+      },
+      {
+       "text": "financial",
+       "startMs": 479905.6,
+       "endMs": 480358.9
+      },
+      {
+       "text": "advice.",
+       "startMs": 480358.9,
+       "endMs": 480721.5
+      },
+      {
+       "text": "Follow",
+       "startMs": 480721.5,
+       "endMs": 481038.8
+      },
+      {
+       "text": "Captain",
+       "startMs": 481038.8,
+       "endMs": 482261.4
+      },
+      {
+       "text": "Gentleman.",
+       "startMs": 482261.4,
+       "endMs": 482760.0
+      }
+     ]
+    }
+   ],
+   "n_frames": 14539,
+   "dur": 484.6333333333333
+  }
+ },
+ "flash": {
+  "en": [
+   0,
+   10,
+   30,
+   56,
+   87
+  ]
+ }
+}

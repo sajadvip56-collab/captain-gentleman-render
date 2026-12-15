@@ -1,0 +1,33 @@
+الولايات المتحدة مدينة بثمانية وثلاثين تريليون دولار، واليابان مدينة بأكثر من ضعف كل ما تنتجه في عام — ومع ذلك لم تُفلس أي منهما. هذه قصة الديون السيادية: لماذا لا تنهار الدول كما ينهار الأفراد، والطرق الثلاث التي تنكسر بها فعلًا.
+في نحو 8 دقائق: 7 فصول من دين الدولة، إلى من يملك الدين، والنسبة الوحيدة التي تهم، والمعادلة التي تقرر كل شيء، وفخ العملة، وحالات التعثر عبر التاريخ، والطباعة — حلّ أم فخ؟ — ثم هديتك: 3 أدوات عملية (معادلة ديناميكيات الدين، ونسبة الفائدة إلى الإيرادات، وقراءة الميزانية).
+
+الفصول:
+0:00 المقدمة: الحجم لم يكن هو القضية أبدًا
+0:20 خريطة الحلقة
+1:01 الفصل 1: دين الدولة ليس كدين الفرد
+1:42 الفصل 2: من يملك الدين؟
+2:27 الفصل 3: الدين إلى الناتج
+3:13 الفصل 4: معادلة r مقابل g
+4:12 الفصل 5: العملة المحلية مقابل الدين بالدولار
+4:53 الفصل 6: حالات التعثر عبر التاريخ
+6:03 الفصل 7: الطباعة: حلّ أم فخ؟
+6:51 الخلاصة الكبرى
+7:07 هديتك: 3 أدوات عملية (معادلة ديناميكيات الدين، نسبة الفائدة إلى الإيرادات، قراءة الميزانية)
+
+المصادر:
+• US debt & interest: CBO Monthly Budget Review FY2025 (cbo.gov/publication/61307) via EconoFact — receipts $5.2T, outlays $7.0T, deficit $1.8T (5.9% of GDP), net interest ~$1T (3.3% of GDP), primary deficit ~$0.8T; gross interest $970.4B (FRED FYOINT); gross debt $38T crossed 21 Oct 2025 (Treasury, via AP/RAND); debt held by the public $30.3–30.8T, ~100% of GDP; CBO baseline: 118% by 2035.
+• Who holds it: CRS RS22331 "Foreign Holdings of Federal Debt" (updated 22 Apr 2026) — foreigners $9.2T, 31% of publicly held debt, Dec 2025; Japan $1,185.5B (12.8% of foreign), UK $866.0B, China $683.5B (peak ~$1.31T, June 2011 survey); interest paid to foreigners 2025: $282.4B. Fed SOMA ~$4.5T.
+• Japan: IMF World Economic Outlook Oct 2025 — general government gross debt ~230% of GDP, highest among major economies; Italy ~137%, US ~124% gross. (Note: some IMF series show Japan at ~205% on a different definition — the script uses the 230% gross figure, labelled "gross, IMF Oct 2025".)
+• Greece PSI: Reserve Bank of Australia, Statement on Monetary Policy May 2012 Box B; ESM history — €206B eligible (€177B Greek-law + €29B foreign-law), 53.5% nominal haircut, ~€107B relief, 96.9% participation, Mar 2012; NPV losses 59–65%.
+• Argentina: CRS figures via RiskHub summary — 2001 default $81.8B principal + $20.8B past-due interest; 2005/2010 restructurings ~65% haircut; 2014 selective default ($539M missed payment, NML pari passu ruling); 2016 settlement ~$9.3B; 2020 ninth default, ~$65B restructured at ~54.8 cents, 99% participation. Nine defaults since independence (1827–2020) on the broad count; Reinhart & Rogoff count five up to 2002 on a narrower definition — the script says "nine times since independence" (broad count) and "three times since 2001".
+• r vs g: Blanchard's debt-dynamics framework (r − g); US FY2025 interest $345B (2020, net) → ~$1T (2025, net); rate sensitivity: Bank of America analysts estimate ~$95B a year for every 100 basis points (one full percentage point) of Fed hikes (Fortune, 20 Oct 2026) — see Flags #4.
+• Interest-to-revenue ~19 cents: arithmetic from the outline's own verified figures — net interest ~$1T ÷ receipts $5.2T = 19.2%. No new source needed.
+
+قناة Quantum Gentleman: https://www.youtube.com/@quantumgentleman
+كل الحلقات: https://www.youtube.com/@quantumgentleman/videos
+
+إخلاء مسؤولية: هذا المحتوى تحليل اقتصادي تعليمي ولا يُعد نصيحة مالية أو استثمارية.
+إفصاح الشفافية: يحتوي هذا الفيديو على مشاهد وصوت مولّدين بالذكاء الاصطناعي (شخصية كابتن جنتلمان وتعليق صوتي بتقنية Chatterbox Multilingual V3) لأغراض تعليمية وتوضيحية.
+الموسيقى والمؤثرات: أصلية مولّدة محلياً بالكود ومُتاحة CC0.
+
+#اقتصاد #الديون_السيادية #الدين_العام #كابتن_جنتلمان #SovereignDebt #DebtExplained #CaptainGentleman

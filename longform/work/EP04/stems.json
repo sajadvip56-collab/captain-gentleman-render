@@ -1,0 +1,39 @@
+{
+ "n_frames": {
+  "en": 14539
+ },
+ "tl_hash": "76d9df6842d0d3f3111f76d41f818a02",
+ "stems": {
+  "en": {
+   "voice": {
+    "I": -14.1,
+    "TP": -1.3,
+    "LRA": 2.4
+   },
+   "sfx": {
+    "I": -26.1,
+    "TP": -6.0,
+    "LRA": 12.4
+   },
+   "music_ducked": {
+    "I": -37.1,
+    "TP": -15.2,
+    "LRA": 6.6
+   },
+   "final": {
+    "I": -14.0,
+    "TP": -2.8,
+    "LRA": 2.3
+   },
+   "final_astats": {
+    "peak_dbfs": -2.880089,
+    "flat_factor": 0.0,
+    "peak_count": 2.0,
+    "clipped": false
+   }
+  }
+ },
+ "finals": {
+  "en": "/workspace/captain-gentleman-longform/work/EP04/final_audio_en.wav"
+ }
+}
