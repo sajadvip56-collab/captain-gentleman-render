@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Captain Gentleman LONG-FORM production (13–16 min, 1920x1080, AR + EN) — same ZI1 editing style.
 Steps: timeline (from Gemini TTS segments) -> Remotion LongForm render (AR, EN) -> voice chain -14 LUFS,
-SFX 25% (-12.04 dB), CC0 music topmost (-23 dB, sidechain ducked) -> camera-realism pass -> mux -> QA + verification pack.
+SFX per-sound -2..-4 dB under voice (SFX Kit), CC0 music topmost (-23 dB, sidechain ducked) -> camera-realism pass -> mux -> QA + verification pack.
 Usage: /workspace/captain-gentleman-remotion/.venv/bin/python lf_produce.py EP01 [--day N] [--skip-render] [--only-lang ar|en] [--finish]
   --only-lang L : render + camera-realism for one language, then exit (CI matrix job)
   --finish      : no render; use existing video_<lang>_real.mp4 from the render jobs, then audio, mux, QA
@@ -119,7 +119,7 @@ tl_hash = hashlib.md5(open(tl_p, "rb").read()).hexdigest()
 if os.path.exists(stems_p) and json.load(open(stems_p)).get("tl_hash") == tl_hash and "--redo-audio" not in sys.argv and all(os.path.exists(p) for p in json.load(open(stems_p)).get('finals',{}).values()):
     _s = json.load(open(stems_p)); stems = _s["stems"]; finals = _s["finals"]; log("audio: cached")
 else:
-    log("audio: voice chain -14 LUFS, SFX 25%, CC0 music topmost ducked")
+    log("audio: voice chain -14 LUFS, SFX per-sound -2..-4 dB under voice, CC0 music topmost ducked")
     def voice_track(lang):
         n_l = int(round(TL[lang]["dur"] * SR))
         buf = np.zeros(n_l, np.float32)
@@ -136,18 +136,18 @@ else:
             if abs(I - A.VOICE_I) <= 0.1: break
             g += A.VOICE_I - I
         return out
-    voice = {l: voice_track(l) for l in LANGS}; vI = {l: A.ebur(voice[l])["I"] for l in voice}
+    voice = {l: voice_track(l) for l in LANGS}; vI = {l: A.ebur(voice[l])["I"] for l in voice}; SFX_KIT = {"impact": {"under_voiceover_db": -3.0, "sync_offset_s": 0.0}, "whoosh": {"under_voiceover_db": -2.0, "sync_offset_s": 0.275}, "zap": {"under_voiceover_db": -4.0, "sync_offset_s": 0.0}, "ding": {"under_voiceover_db": -3.0, "sync_offset_s": 0.0}, "paper": {"under_voiceover_db": -2.0, "sync_offset_s": 0.11}}  # SFX Kit (EP05+): per-sound level under the voice and start->peak sync offset; no blanket -12.04 dB duck
     def sfx_events(lang):
         segs_l = TL[lang]["segs"]; hw = segs_l[0]["words"]
-        ev = [("impact", max(0.05, hw[0]["startMs"] / 1000 if hw else 0.1))] + [("zap", fr / FPS) for fr in flash[lang]]
+        ev = [("impact", max(0.05, hw[0]["startMs"] / 1000 if hw else 0.1) - SFX_KIT["impact"]["sync_offset_s"], SFX_KIT["impact"]["under_voiceover_db"])] + [("zap", fr / FPS - SFX_KIT["zap"]["sync_offset_s"], SFX_KIT["zap"]["under_voiceover_db"]) for fr in flash[lang]]
         for s in segs_l[1:]:
-            ev.append(("whoosh", s["startMs"] / 1000 - 0.30)); ct = s["card"]["type"]; pop = s["startMs"] / 1000 + 0.45
-            ev.append(("ding", pop) if ct in ("stat", "gift", "bars", "line") else ("paper", pop - 0.1))
+            ev.append(("whoosh", max(0.0, s["startMs"] / 1000 - SFX_KIT["whoosh"]["sync_offset_s"]), SFX_KIT["whoosh"]["under_voiceover_db"])); ct = s["card"]["type"]; pop = s["startMs"] / 1000 + 0.45
+            ev.append(("ding", pop - SFX_KIT["ding"]["sync_offset_s"], SFX_KIT["ding"]["under_voiceover_db"]) if ct in ("stat", "gift", "bars", "line") else ("paper", pop - SFX_KIT["paper"]["sync_offset_s"], SFX_KIT["paper"]["under_voiceo
         return ev
-    sfx, music = {}, {}
+    sfx, music = {}, {}; sfx_track_per_sound = lambda events, n, wd, voice_I: sum((A.sfx_track([(nm, t) for nm, t, _ in events if nm == name], n, wd, voice_I + SFX_KIT[name]["under_voiceover_db"] - A.SFX_REL_DB)[0] for name in SFX_KIT if any(nm == name for nm, _, _ in events)), np.zeros(n, dtype=np.float32))  # SFX Kit mixer: each sound at its own under_voiceover_db, never the blanket -12.04 dB duck
     for l in LANGS:
         n_l = int(round(TL[l]["dur"] * SR))
-        sfx[l], _ = A.sfx_track(sfx_events(l), n_l, wd, vI[l]); music[l] = A.music_track(n_l, wd)
+        sfx[l] = sfx_track_per_sound(sfx_events(l), n_l, wd, vI[l]); music[l] = A.music_track(n_l, wd)
     finals, stems = {}, {}
     for l in LANGS:
         mont = os.path.join(wd, f"montage_audio_{l}.wav"); A.montage_mix(voice[l], sfx[l], mont)
@@ -203,7 +203,7 @@ for l, p in outs.items():
     ok &= all(ch.values())
 for l in stems:
     st = stems[l]; st["sfx_rel_to_voice_dB"] = round(st["sfx"]["I"] - st["voice"]["I"], 2); st["music_rel_to_voice_dB"] = round(st["music_ducked"]["I"] - st["voice"]["I"], 2)
-    st["sfx_ok"] = abs(st["sfx_rel_to_voice_dB"] + 12.04) <= 0.6; st["music_ok"] = -26 <= st["music_rel_to_voice_dB"] <= -20; ok &= st["sfx_ok"] and st["music_ok"]
+    st["sfx_ok"] = -4.5 <= st["sfx_rel_to_voice_dB"] <= -1.5; st["music_ok"] = -26 <= st["music_rel_to_voice_dB"] <= -20; ok &= st["sfx_ok"] and st["music_ok"]
 qa["stems"] = stems
 def _shots(lang):
     segs_l = TL[lang]["segs"]; nf = TL[lang]["n_frames"]
