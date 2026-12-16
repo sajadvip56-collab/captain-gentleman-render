@@ -144,7 +144,21 @@ else:
             ev.append(("whoosh", max(0.0, s["startMs"] / 1000 - SFX_KIT["whoosh"]["sync_offset_s"]), SFX_KIT["whoosh"]["under_voiceover_db"])); ct = s["card"]["type"]; pop = s["startMs"] / 1000 + 0.45
             ev.append(("ding", pop - SFX_KIT["ding"]["sync_offset_s"], SFX_KIT["ding"]["under_voiceover_db"]) if ct in ("stat", "gift", "bars", "line") else ("paper", pop - SFX_KIT["paper"]["sync_offset_s"], SFX_KIT["paper"]["under_voiceover_db"]))
         return ev
-    sfx, music = {}, {}; sfx_track_per_sound = lambda events, n, wd, voice_I: sum((A.sfx_track([(nm, t) for nm, t, _ in events if nm == name], n, wd, voice_I + SFX_KIT[name]["under_voiceover_db"] - A.SFX_REL_DB)[0] for name in SFX_KIT if any(nm == name for nm, _, _ in events)), np.zeros(n, dtype=np.float32))  # SFX Kit mixer: each sound at its own under_voiceover_db, never the blanket -12.04 dB duck
+    sfx, music = {}, {}
+    def sfx_track_per_sound(events, n, wd, voice_I):
+        # SFX Kit mixer: each sound at its own under_voiceover_db, never the blanket -12.04 dB duck.
+        # A.sfx_track returns (path, events): [0] is the wav path string, not audio, so read
+        # each per-sound wav back (before the next call overwrites wd/sfx.wav) and mix arrays.
+        mix = np.zeros(n, dtype=np.float32)
+        for name in SFX_KIT:
+            ev = [(nm, t) for nm, t, _ in events if nm == name]
+            if not ev: continue
+            path, _ = A.sfx_track(ev, n, wd, voice_I + SFX_KIT[name]["under_voiceover_db"] - A.SFX_REL_DB)
+            stem = np.asarray(wavfile.read(path)[1], dtype=np.float32).reshape(-1)
+            stem = np.pad(stem, (0, max(0, n - len(stem))))[:n]
+            mix += stem
+        out = os.path.join(wd, "sfx.wav"); wavfile.write(out, SR, mix.astype(np.float32))
+        return out
     for l in LANGS:
         n_l = int(round(TL[l]["dur"] * SR))
         sfx[l] = sfx_track_per_sound(sfx_events(l), n_l, wd, vI[l]); music[l] = A.music_track(n_l, wd)
