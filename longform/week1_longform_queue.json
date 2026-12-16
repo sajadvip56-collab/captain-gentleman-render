@@ -88,7 +88,7 @@
    ],
    "bonus_toolkit": "PPP check · import-price pass-through estimate · real exchange rate formula",
    "script": "longform/ep03_script.json",
-   "status": "outline_only_script_not_written"
+   "status": "ready"
   },
   {
    "id": "EP04",
@@ -129,8 +129,8 @@
     "علامات الإنذار المبكر|Early warning signs"
    ],
    "bonus_toolkit": "price-to-income & price-to-rent ratios · leverage stress test (educational)",
-   "script": "longform/ep05_script.json",
-   "status": "outline_only_script_not_written"
+   "script": "longform/ep05_script.md", "voice_release": "ep05-voice",
+   "status": "ready"
   },
   {
    "id": "EP06",
