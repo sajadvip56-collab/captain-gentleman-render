@@ -1,32 +1,32 @@
 {
  "n_frames": {
-  "en": 14539
+  "en": 14233
  },
- "tl_hash": "76d9df6842d0d3f3111f76d41f818a02",
+ "tl_hash": "561623e54f04170bc76c14ab0c4ddcd4",
  "stems": {
   "en": {
    "voice": {
-    "I": -14.1,
+    "I": -14.0,
     "TP": -1.3,
-    "LRA": 2.4
+    "LRA": 2.1
    },
    "sfx": {
     "I": -26.1,
-    "TP": -6.0,
+    "TP": -5.9,
     "LRA": 12.4
    },
    "music_ducked": {
-    "I": -37.1,
-    "TP": -15.2,
-    "LRA": 6.6
+    "I": -37.0,
+    "TP": -15.4,
+    "LRA": 7.2
    },
    "final": {
     "I": -14.0,
     "TP": -2.8,
-    "LRA": 2.3
+    "LRA": 2.1
    },
    "final_astats": {
-    "peak_dbfs": -2.880089,
+    "peak_dbfs": -2.869849,
     "flat_factor": 0.0,
     "peak_count": 2.0,
     "clipped": false

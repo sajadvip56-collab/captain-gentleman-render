@@ -5,14 +5,14 @@ Chapters:
 0:00 Intro: the size was never the point
 0:20 Episode map
 1:01 Chapter 1: State debt ≠ household debt
-1:42 Chapter 2: Who holds the debt?
-2:27 Chapter 3: Debt-to-GDP
-3:13 Chapter 4: r vs g
-4:12 Chapter 5: The currency trap
-4:53 Chapter 6: When nations stop paying
-6:03 Chapter 7: Printing: fix or trap?
-6:51 The big takeaway
-7:07 Bonus toolkit: the debt-dynamics formula, the interest-to-revenue ratio, reading a budget
+1:41 Chapter 2: Who holds the debt?
+2:25 Chapter 3: Debt-to-GDP
+3:09 Chapter 4: r vs g
+4:07 Chapter 5: The currency trap
+4:47 Chapter 6: When nations stop paying
+5:55 Chapter 7: Printing: fix or trap?
+6:42 The big takeaway
+6:57 Bonus toolkit: the debt-dynamics formula, the interest-to-revenue ratio, reading a budget
 
 Sources:
 • US debt & interest: CBO Monthly Budget Review FY2025 (cbo.gov/publication/61307) via EconoFact — receipts $5.2T, outlays $7.0T, deficit $1.8T (5.9% of GDP), net interest ~$1T (3.3% of GDP), primary deficit ~$0.8T; gross interest $970.4B (FRED FYOINT); gross debt $38T crossed 21 Oct 2025 (Treasury, via AP/RAND); debt held by the public $30.3–30.8T, ~100% of GDP; CBO baseline: 118% by 2035.
