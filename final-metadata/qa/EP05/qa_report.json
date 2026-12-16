@@ -1,0 +1,140 @@
+{
+ "id": "EP05",
+ "expected_duration_s": {
+  "en": 555.767
+ },
+ "duration_min": {
+  "en": 9.26
+ },
+ "files": {
+  "EP05_longform_EN.mp4": {
+   "duration_s": 555.767,
+   "video": "h264 1920x1080 30/1 frames=16673",
+   "I_LUFS": -14.0,
+   "TP_dBTP": -1.6,
+   "LRA": 1.9,
+   "peak_dBFS": -2.147328,
+   "checks": {
+    "h264": true,
+    "1920x1080": true,
+    "30fps": true,
+    "aac": true,
+    "duration": true,
+    "loudness_-14": true,
+    "truepeak_<=-1": true,
+    "no_clip": true
+   }
+  }
+ },
+ "duration_gate": {
+  "en": {
+   "duration_s": 555.77,
+   "silence_s": 2.47,
+   "speech_coverage": 0.996,
+   "pass": true
+  }
+ },
+ "stems": {
+  "en": {
+   "voice": {
+    "I": -14.0,
+    "TP": -1.3,
+    "LRA": 2.3
+   },
+   "sfx": {
+    "I": -15.6,
+    "TP": 7.5,
+    "LRA": 6.9
+   },
+   "music_ducked": {
+    "I": -37.0,
+    "TP": -13.8,
+    "LRA": 8.0
+   },
+   "final": {
+    "I": -14.0,
+    "TP": -1.6,
+    "LRA": 1.9
+   },
+   "final_astats": {
+    "peak_dbfs": -2.227457,
+    "flat_factor": 0.0,
+    "peak_count": 35.5,
+    "clipped": false
+   },
+   "sfx_rel_to_voice_dB": -1.6,
+   "music_rel_to_voice_dB": -23.0,
+   "sfx_ok": true,
+   "music_ok": true
+  }
+ },
+ "xray_check": {
+  "stats": {
+   "xray_even_f30": {
+    "subject_cyan": 153.4,
+    "bg_cyan": -2.0
+   },
+   "xray_odd_f31": {
+    "subject_cyan": -4.4,
+    "bg_cyan": -68.9
+   },
+   "after_f106": {
+    "subject_cyan": -0.5,
+    "bg_cyan": -51.5
+   },
+   "after_f107": {
+    "subject_cyan": -0.5,
+    "bg_cyan": -49.8
+   }
+  },
+  "pass": false
+ },
+ "clips_used": [
+  "ZI1",
+  "ZI2",
+  "ZI3",
+  "ZI4",
+  "ZI5",
+  "ZO1",
+  "ZO2",
+  "ZO3",
+  "ZO4",
+  "ZO5"
+ ],
+ "scene_mix": {
+  "char": 50,
+  "full_motion_graphics": 4
+ },
+ "lighting_day": {
+  "day": 5,
+  "corners_rgb": [
+   60,
+   110,
+   255
+  ],
+  "background_rgb": [
+   255,
+   60,
+   200
+  ],
+  "key_rgb": [
+   255,
+   255,
+   255
+  ]
+ },
+ "voice": {
+  "voices": {
+   "ar": "Chatterbox Multilingual V3 (dub — voice TBD)",
+   "en": "Chatterbox Multilingual V3 (master)"
+  },
+  "voice_status": {
+   "en": "Chatterbox Multilingual V3, approved",
+   "ar": "unresolved — needs a new option (another Chatterbox voice/settings, or a different engine)"
+  },
+  "tts_model": null,
+  "tts_voice": null
+ },
+ "auto_pass": false,
+ "visual_review": "pending (agent must view PNGs in /workspace/captain-gentleman-final/qa/EP05)"
+}

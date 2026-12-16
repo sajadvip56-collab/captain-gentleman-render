@@ -1,0 +1,35 @@
+The same mistake, made four times. In 1637 the Dutch traded flower bulbs at the price of a house. In 2000 the Nasdaq peaked at 5,048 — and then lost 78 percent. In 2006 American house prices peaked, and Lehman Brothers, with 639 billion dollars of assets, was gone in a weekend two years later. Different centuries. Different assets. The same five stages.
+In about 9 minutes: 7 chapters from the five stages every bubble follows, to tulip mania — the legend versus the archive, the dot-com crash, the 2008 housing crash, Japan 1990, leverage and credit — why the debt underneath sets the blast radius — and the early warning signs — then your bonus: 3 practical tools (the price-to-income ratio, the price-to-rent ratio, the leverage stress test).
+
+Chapters:
+0:00 Intro: the same mistake, made four times
+0:28 Episode map
+0:46 Chapter 1: The five stages
+1:46 Chapter 2: Tulip mania
+3:06 Chapter 3: Dot-com
+4:01 Chapter 4: The 2008 housing crash
+5:08 Chapter 5: Japan 1990
+6:07 Chapter 6: Leverage & credit
+7:05 Chapter 7: Early warning signs
+8:05 The big takeaway
+8:19 Bonus toolkit: the price-to-income ratio, the price-to-rent ratio, the leverage stress test
+
+Sources:
+• Five stages: Kindleberger, Manias, Panics, and Crashes (1978), building on Minsky's financial-instability hypothesis — displacement, boom, euphoria, distress/profit-taking, revulsion/panic. The model describes shape, not timing. Stage-4 label used on screen throughout this script: PROFIT-TAKING.
+• Tulip mania: Anne Goldgar, Tulipmania: Money, Honor, and Knowledge in the Dutch Golden Age (2007) — ~350 identifiable traders; 37 people documented over 300 guilders (≈ a master craftsman's annual wage of ~300 guilders); dearest bulbs ~5,000 guilders (≈ a well-appointed house); no bankruptcy wave, little macroeconomic damage. Peter Garber's price data — Switser contracts peaking 5 Feb 1637 after a near-fivefold rise in under two weeks, back down in deals dated 6 and 9 Feb (kept on the render card research file, not voiced — see Flags #7). Mackay (1841) as the source of the exaggerated legend, itself drawn from 1637 satirical pamphlets.
+• Dot-com: Nasdaq Composite close 5,048.62 (10 Mar 2000) → 1,114.11 (9 Oct 2002), −77.9% (FRED NASDAQCOM / Nasdaq closing levels); +86% in 1999; about fivefold Aug 1995 → peak; S&P 500 −49.1% peak-to-trough; Nasdaq back above the 2000 peak 23 Apr 2015.
+• Housing: S&P Dow Jones Indices, S&P CoreLogic Case-Shiller peak/trough table — National 184.61 (Jul 2006) → 133.99 (Feb 2012), −27.4%; 20-City −35.1%; 10-City −35.3% (the voice says "about thirty-five percent" for the big-city composites collectively; the split lives on the chapter research card, not in the voice — see Flags #8).
+• Household leverage: US household debt-to-GDP peak 98.0% in Q1 2008, from 68.4% in early 2000 (Federal Reserve Z.1 CMDEBT ÷ GDP, via FRED).
+• Lehman: bankruptcy 15 Sep 2008, ~$639B assets / ~$613B liabilities (liabilities on the research card; voice uses assets only, as in the hook), largest US bankruptcy at the time (Britannica; PwC lessons-learned report, Aug 2009).
+• Japan: Nikkei 225 close 38,915.87 on 29 Dec 1989, ~3.1× Plaza-era level (voice says "about three times its level of four years earlier"); ~14,309 by Aug 1992 (voice: "more than sixty percent" below the peak); six-city commercial land peak Sep 1990 at almost 4× Sep 1985, ~80% below peak by 1999 (Bank of Japan IMES review, Okina/Shirakawa/Shiratsuka 2001, drawing on Japan Real Estate Institute Urban Land Price Index); Nikkei back above the 1989 high Feb 2024 (34 years).
+• Early warning: BIS early-warning indicators (BIS Quarterly Review) — credit-to-GDP gap, residential property-price gap, debt-service ratio, each read against its long-term trend/average.
+• Toolkit ratios: OECD house-price indicators / Affordable Housing Database HM1.2 — price-to-income = nominal house-price index ÷ nominal disposable income per head; price-to-rent = nominal house-price index ÷ rent price index; read against long-term averages.
+
+Quantum Gentleman channel: https://www.youtube.com/@quantumgentleman
+All episodes: https://www.youtube.com/@quantumgentleman/videos
+
+Disclaimer: Educational economic analysis only. Not financial or investment advice.
+Disclosure: This video contains altered or synthetic (AI-generated) visuals and voice (the Captain Gentleman character and Chatterbox Multilingual V3 narration) for educational purposes.
+Music & SFX: original, generated locally in code, released CC0.
+
+#اقتصاد #فقاعات #انهيار_2008 #كابتن_جنتلمان #Bubbles #FinancialCrisis #CaptainGentleman

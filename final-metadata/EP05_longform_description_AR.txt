@@ -1,0 +1,35 @@
+الخطأ نفسه تكرر أربع مرات: في 1637 بيعت بصيلات التوليب بسعر بيت، وفي 2000 بلغ الناسداك 5,048 ثم خسر 78%، وفي 2006 بلغت أسعار البيوت الأمريكية ذروتها، ثم اختفى ليمان براذرز بأصول 639 مليار دولار في عطلة نهاية أسبوع واحدة. قرون مختلفة، وأصول مختلفة — والمراحل الخمس نفسها.
+في نحو 9 دقائق: 7 فصول من المراحل الخمس التي تتبعها كل فقاعة، إلى هوس التوليب — الأسطورة مقابل الأرشيف، وانهيار الدوت-كوم، وانهيار الإسكان 2008، واليابان 1990، والرافعة والائتمان — ولماذا يحدد الدين الكامن تحت الأصل حجم الانفجار — وعلامات الإنذار المبكر — ثم هديتك: 3 أدوات عملية (نسبة السعر إلى الدخل، ونسبة السعر إلى الإيجار، واختبار ضغط الرافعة).
+
+الفصول:
+0:00 المقدمة: الخطأ نفسه، أربع مرات
+0:28 خريطة الحلقة
+0:46 الفصل 1: المراحل الخمس
+1:46 الفصل 2: هوس التوليب
+3:06 الفصل 3: الدوت-كوم
+4:01 الفصل 4: انهيار الإسكان 2008
+5:08 الفصل 5: اليابان 1990
+6:07 الفصل 6: الرافعة والائتمان
+7:05 الفصل 7: علامات الإنذار المبكر
+8:05 الخلاصة الكبرى
+8:19 هديتك: 3 أدوات عملية (نسبة السعر إلى الدخل، نسبة السعر إلى الإيجار، اختبار ضغط الرافعة)
+
+المصادر:
+• Five stages: Kindleberger, Manias, Panics, and Crashes (1978), building on Minsky's financial-instability hypothesis — displacement, boom, euphoria, distress/profit-taking, revulsion/panic. The model describes shape, not timing. Stage-4 label used on screen throughout this script: PROFIT-TAKING.
+• Tulip mania: Anne Goldgar, Tulipmania: Money, Honor, and Knowledge in the Dutch Golden Age (2007) — ~350 identifiable traders; 37 people documented over 300 guilders (≈ a master craftsman's annual wage of ~300 guilders); dearest bulbs ~5,000 guilders (≈ a well-appointed house); no bankruptcy wave, little macroeconomic damage. Peter Garber's price data — Switser contracts peaking 5 Feb 1637 after a near-fivefold rise in under two weeks, back down in deals dated 6 and 9 Feb (kept on the render card research file, not voiced — see Flags #7). Mackay (1841) as the source of the exaggerated legend, itself drawn from 1637 satirical pamphlets.
+• Dot-com: Nasdaq Composite close 5,048.62 (10 Mar 2000) → 1,114.11 (9 Oct 2002), −77.9% (FRED NASDAQCOM / Nasdaq closing levels); +86% in 1999; about fivefold Aug 1995 → peak; S&P 500 −49.1% peak-to-trough; Nasdaq back above the 2000 peak 23 Apr 2015.
+• Housing: S&P Dow Jones Indices, S&P CoreLogic Case-Shiller peak/trough table — National 184.61 (Jul 2006) → 133.99 (Feb 2012), −27.4%; 20-City −35.1%; 10-City −35.3% (the voice says "about thirty-five percent" for the big-city composites collectively; the split lives on the chapter research card, not in the voice — see Flags #8).
+• Household leverage: US household debt-to-GDP peak 98.0% in Q1 2008, from 68.4% in early 2000 (Federal Reserve Z.1 CMDEBT ÷ GDP, via FRED).
+• Lehman: bankruptcy 15 Sep 2008, ~$639B assets / ~$613B liabilities (liabilities on the research card; voice uses assets only, as in the hook), largest US bankruptcy at the time (Britannica; PwC lessons-learned report, Aug 2009).
+• Japan: Nikkei 225 close 38,915.87 on 29 Dec 1989, ~3.1× Plaza-era level (voice says "about three times its level of four years earlier"); ~14,309 by Aug 1992 (voice: "more than sixty percent" below the peak); six-city commercial land peak Sep 1990 at almost 4× Sep 1985, ~80% below peak by 1999 (Bank of Japan IMES review, Okina/Shirakawa/Shiratsuka 2001, drawing on Japan Real Estate Institute Urban Land Price Index); Nikkei back above the 1989 high Feb 2024 (34 years).
+• Early warning: BIS early-warning indicators (BIS Quarterly Review) — credit-to-GDP gap, residential property-price gap, debt-service ratio, each read against its long-term trend/average.
+• Toolkit ratios: OECD house-price indicators / Affordable Housing Database HM1.2 — price-to-income = nominal house-price index ÷ nominal disposable income per head; price-to-rent = nominal house-price index ÷ rent price index; read against long-term averages.
+
+قناة Quantum Gentleman: https://www.youtube.com/@quantumgentleman
+كل الحلقات: https://www.youtube.com/@quantumgentleman/videos
+
+إخلاء مسؤولية: هذا المحتوى تحليل اقتصادي تعليمي ولا يُعد نصيحة مالية أو استثمارية.
+إفصاح الشفافية: يحتوي هذا الفيديو على مشاهد وصوت مولّدين بالذكاء الاصطناعي (شخصية كابتن جنتلمان وتعليق صوتي بتقنية Chatterbox Multilingual V3) لأغراض تعليمية وتوضيحية.
+الموسيقى والمؤثرات: أصلية مولّدة محلياً بالكود ومُتاحة CC0.
+
+#اقتصاد #فقاعات #انهيار_2008 #كابتن_جنتلمان #Bubbles #FinancialCrisis #CaptainGentleman
