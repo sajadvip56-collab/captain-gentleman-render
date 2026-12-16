@@ -142,7 +142,7 @@ else:
         ev = [("impact", max(0.05, hw[0]["startMs"] / 1000 if hw else 0.1) - SFX_KIT["impact"]["sync_offset_s"], SFX_KIT["impact"]["under_voiceover_db"])] + [("zap", fr / FPS - SFX_KIT["zap"]["sync_offset_s"], SFX_KIT["zap"]["under_voiceover_db"]) for fr in flash[lang]]
         for s in segs_l[1:]:
             ev.append(("whoosh", max(0.0, s["startMs"] / 1000 - SFX_KIT["whoosh"]["sync_offset_s"]), SFX_KIT["whoosh"]["under_voiceover_db"])); ct = s["card"]["type"]; pop = s["startMs"] / 1000 + 0.45
-            ev.append(("ding", pop - SFX_KIT["ding"]["sync_offset_s"], SFX_KIT["ding"]["under_voiceover_db"]) if ct in ("stat", "gift", "bars", "line") else ("paper", pop - SFX_KIT["paper"]["sync_offset_s"], SFX_KIT["paper"]["under_voiceo
+            ev.append(("ding", pop - SFX_KIT["ding"]["sync_offset_s"], SFX_KIT["ding"]["under_voiceover_db"]) if ct in ("stat", "gift", "bars", "line") else ("paper", pop - SFX_KIT["paper"]["sync_offset_s"], SFX_KIT["paper"]["under_voiceover_db"]))
         return ev
     sfx, music = {}, {}; sfx_track_per_sound = lambda events, n, wd, voice_I: sum((A.sfx_track([(nm, t) for nm, t, _ in events if nm == name], n, wd, voice_I + SFX_KIT[name]["under_voiceover_db"] - A.SFX_REL_DB)[0] for name in SFX_KIT if any(nm == name for nm, _, _ in events)), np.zeros(n, dtype=np.float32))  # SFX Kit mixer: each sound at its own under_voiceover_db, never the blanket -12.04 dB duck
     for l in LANGS:
