@@ -299,7 +299,7 @@
    "sid": 14,
    "id": "c2d",
    "chapter": 2,
-   "scene": "full",
+   "scene": "char",
    "clip": "ZO5",
    "camera": "drift_right",
    "card": {
@@ -403,7 +403,7 @@
    "sid": 20,
    "id": "c3c",
    "chapter": 3,
-   "scene": "full",
+   "scene": "char",
    "clip": "ZI2",
    "camera": "punch_in",
    "card": {
@@ -420,7 +420,7 @@
    "sid": 21,
    "id": "c3d",
    "chapter": 3,
-   "scene": "full",
+   "scene": "char",
    "clip": "ZO2",
    "camera": "pull_back_reveal",
    "card": {
@@ -505,7 +505,7 @@
    "sid": 26,
    "id": "c4c",
    "chapter": 4,
-   "scene": "full",
+   "scene": "char",
    "clip": "ZO2",
    "camera": "slow_push_hero",
    "card": {
@@ -522,7 +522,7 @@
    "sid": 27,
    "id": "c4d",
    "chapter": 4,
-   "scene": "full",
+   "scene": "char",
    "clip": "ZO5",
    "camera": "drift_right",
    "card": {
@@ -557,7 +557,7 @@
    "sid": 29,
    "id": "c4f",
    "chapter": 4,
-   "scene": "full",
+   "scene": "char",
    "clip": "ZI1",
    "camera": "push_in",
    "card": {
@@ -625,7 +625,7 @@
    "sid": 33,
    "id": "c5c",
    "chapter": 5,
-   "scene": "full",
+   "scene": "char",
    "clip": "ZO2",
    "camera": "push_in_tight",
    "card": {
@@ -642,7 +642,7 @@
    "sid": 34,
    "id": "c5d",
    "chapter": 5,
-   "scene": "full",
+   "scene": "char",
    "clip": "ZI3",
    "camera": "punch_in",
    "card": {
@@ -710,7 +710,7 @@
    "sid": 38,
    "id": "c6b",
    "chapter": 6,
-   "scene": "full",
+   "scene": "char",
    "clip": "ZI2",
    "camera": "push_in",
    "card": {
@@ -763,7 +763,7 @@
    "sid": 41,
    "id": "c6e",
    "chapter": 6,
-   "scene": "full",
+   "scene": "char",
    "clip": "ZI3",
    "camera": "drift_left",
    "card": {
@@ -831,7 +831,7 @@
    "sid": 45,
    "id": "c7c",
    "chapter": 7,
-   "scene": "full",
+   "scene": "char",
    "clip": "ZI3",
    "camera": "punch_in",
    "card": {
